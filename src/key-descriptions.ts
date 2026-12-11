@@ -717,7 +717,7 @@ export const keyDescriptions: Record<string, KeyDescriptionValue> = {
   "base.os":
     "Operating system for the base container layer. Currently supported values are 'ubuntu 24.04' and 'ubuntu 22.04'. The OS version determines available system packages and affects tool cache compatibility.",
   "base.image":
-    "Docker image to use as the base container layer (e.g., 'ubuntu:24.04'). When specified, the task runs on this image instead of an RWX-managed OS. Cannot be combined with 'os'.",
+    "Docker image to use as the base container layer (e.g., 'ubuntu:24.04'). When specified, the task runs on this image instead of an RWX-managed OS. Cannot be combined with 'os'. Use 'scratch' for an empty image; 'config' then defaults to 'none'.",
   "base.config":
     "RWX base configuration package to apply on top of the image (e.g., 'rwx/base 1.0.0'). Provides pre-configured system tools and dependencies. Typically used together with 'image'.",
   "base.tag":
