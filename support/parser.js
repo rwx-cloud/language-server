@@ -45369,11 +45369,11 @@ var TTimestamps = Object2({
 });
 var TTaskOrGroupId = TBrandedString();
 var TDateString = TBrandedString();
-var Severity = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity || {});
 var TProblemMatcherPattern = Object2({
   regexp: String2(),
@@ -45464,17 +45464,17 @@ var TExportedImage = Object2({
   // Ordered bottom to top
   layers: Array2(TExportedImageLayer)
 });
-var BackgroundProcessResultStatus = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus || {});
-var BackgroundProcessResultFinishedSubStatus = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus || {});
 var TBackgroundProcessResult = Object2({
   key: String2(),
@@ -45522,10 +45522,10 @@ var TTestResults = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey || {});
 var TEnvironmentVariables = Record(
   String2(),
@@ -47312,11 +47312,11 @@ var TTimestamps2 = Object2({
 });
 var TTaskOrGroupId2 = TBrandedString();
 var TDateString2 = TBrandedString();
-var Severity2 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity2 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity2 || {});
 var TProblemMatcherPattern2 = Object2({
   regexp: String2(),
@@ -47364,17 +47364,17 @@ var TLayerWithManifest2 = Object2({
   associatedWithTaskId: TTaskOrGroupId2,
   associatedWithTaskKey: String2()
 });
-var BackgroundProcessResultStatus2 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus2 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus2 || {});
-var BackgroundProcessResultFinishedSubStatus2 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus2 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus2 || {});
 var TBackgroundProcessResult2 = Object2({
   key: String2(),
@@ -47424,10 +47424,10 @@ var TTestResults2 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask2 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey2 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey2 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey2 || {});
 var TEnvironmentVariables2 = Record(
   String2(),
@@ -47580,11 +47580,11 @@ var TTimestamps3 = Object2({
 });
 var TTaskOrGroupId3 = TBrandedString();
 var TDateString3 = TBrandedString();
-var Severity3 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity3 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity3 || {});
 var TProblemMatcherPattern3 = Object2({
   regexp: String2(),
@@ -47632,17 +47632,17 @@ var TLayerWithManifest3 = Object2({
   associatedWithTaskId: TTaskOrGroupId3,
   associatedWithTaskKey: String2()
 });
-var BackgroundProcessResultStatus3 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus3 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus3 || {});
-var BackgroundProcessResultFinishedSubStatus3 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus3 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus3 || {});
 var TBackgroundProcessResult3 = Object2({
   key: String2(),
@@ -47692,10 +47692,10 @@ var TTestResults3 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask3 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey3 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey3 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey3 || {});
 var TEnvironmentVariables3 = Record(
   String2(),
@@ -47848,11 +47848,11 @@ var TTimestamps4 = Object2({
 });
 var TTaskOrGroupId4 = TBrandedString();
 var TDateString4 = TBrandedString();
-var Severity4 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity4 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity4 || {});
 var TProblemMatcherPattern4 = Object2({
   regexp: String2(),
@@ -47900,17 +47900,17 @@ var TLayerWithManifest4 = Object2({
   associatedWithTaskId: TTaskOrGroupId4,
   associatedWithTaskKey: String2()
 });
-var BackgroundProcessResultStatus4 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus4 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus4 || {});
-var BackgroundProcessResultFinishedSubStatus4 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus4 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus4 || {});
 var TBackgroundProcessResult4 = Object2({
   key: String2(),
@@ -47960,10 +47960,10 @@ var TTestResults4 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask4 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey4 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey4 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey4 || {});
 var TEnvironmentVariables4 = Record(
   String2(),
@@ -48117,11 +48117,11 @@ var TTimestamps5 = Object2({
 });
 var TTaskOrGroupId5 = TBrandedString();
 var TDateString5 = TBrandedString();
-var Severity5 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity5 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity5 || {});
 var TProblemMatcherPattern5 = Object2({
   regexp: String2(),
@@ -48169,17 +48169,17 @@ var TLayerWithManifest5 = Object2({
   associatedWithTaskId: TTaskOrGroupId5,
   associatedWithTaskKey: String2()
 });
-var BackgroundProcessResultStatus5 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus5 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus5 || {});
-var BackgroundProcessResultFinishedSubStatus5 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus5 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus5 || {});
 var TBackgroundProcessResult5 = Object2({
   key: String2(),
@@ -48229,10 +48229,10 @@ var TTestResults5 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask5 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey5 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey5 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey5 || {});
 var TEnvironmentVariables5 = Record(
   String2(),
@@ -48398,11 +48398,11 @@ var TTimestamps6 = Object2({
 });
 var TTaskOrGroupId6 = TBrandedString();
 var TDateString6 = TBrandedString();
-var Severity6 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity6 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity6 || {});
 var TProblemMatcherPattern6 = Object2({
   regexp: String2(),
@@ -48450,17 +48450,17 @@ var TLayerWithManifest6 = Object2({
   associatedWithTaskId: TTaskOrGroupId6,
   associatedWithTaskKey: String2()
 });
-var BackgroundProcessResultStatus6 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus6 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus6 || {});
-var BackgroundProcessResultFinishedSubStatus6 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus6 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus6 || {});
 var TBackgroundProcessResult6 = Object2({
   key: String2(),
@@ -48510,10 +48510,10 @@ var TTestResults6 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask6 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey6 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey6 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey6 || {});
 var TEnvironmentVariables6 = Record(
   String2(),
@@ -48679,11 +48679,11 @@ var TTimestamps7 = Object2({
 });
 var TTaskOrGroupId7 = TBrandedString();
 var TDateString7 = TBrandedString();
-var Severity7 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity7 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity7 || {});
 var TProblemMatcherPattern7 = Object2({
   regexp: String2(),
@@ -48731,17 +48731,17 @@ var TLayerWithManifest7 = Object2({
   associatedWithTaskId: TTaskOrGroupId7,
   associatedWithTaskKey: String2()
 });
-var BackgroundProcessResultStatus7 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus7 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus7 || {});
-var BackgroundProcessResultFinishedSubStatus7 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus7 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus7 || {});
 var TBackgroundProcessResult7 = Object2({
   key: String2(),
@@ -48791,10 +48791,10 @@ var TTestResults7 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask7 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey7 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey7 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey7 || {});
 var TEnvironmentVariables7 = Record(
   String2(),
@@ -48960,11 +48960,11 @@ var TTimestamps8 = Object2({
 });
 var TTaskOrGroupId8 = TBrandedString();
 var TDateString8 = TBrandedString();
-var Severity8 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity8 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity8 || {});
 var TProblemMatcherPattern8 = Object2({
   regexp: String2(),
@@ -49012,17 +49012,17 @@ var TLayerWithManifest8 = Object2({
   associatedWithTaskId: TTaskOrGroupId8,
   associatedWithTaskKey: String2()
 });
-var BackgroundProcessResultStatus8 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus8 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus8 || {});
-var BackgroundProcessResultFinishedSubStatus8 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus8 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus8 || {});
 var TBackgroundProcessResult8 = Object2({
   key: String2(),
@@ -49070,10 +49070,10 @@ var TTestResults8 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask8 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey8 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey8 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey8 || {});
 var TEnvironmentVariables8 = Record(
   String2(),
@@ -49240,11 +49240,11 @@ var TTimestamps9 = Object2({
 });
 var TTaskOrGroupId9 = TBrandedString();
 var TDateString9 = TBrandedString();
-var Severity9 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity9 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity9 || {});
 var TProblemMatcherPattern9 = Object2({
   regexp: String2(),
@@ -49293,17 +49293,17 @@ var TLayerWithManifest9 = Object2({
   associatedWithTaskId: TTaskOrGroupId9,
   associatedWithTaskKey: String2()
 });
-var BackgroundProcessResultStatus9 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus9 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus9 || {});
-var BackgroundProcessResultFinishedSubStatus9 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus9 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus9 || {});
 var TBackgroundProcessResult9 = Object2({
   key: String2(),
@@ -49351,10 +49351,10 @@ var TTestResults9 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask9 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey9 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey9 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey9 || {});
 var TEnvironmentVariables9 = Record(
   String2(),
@@ -49521,11 +49521,11 @@ var TTimestamps10 = Object2({
 });
 var TTaskOrGroupId10 = TBrandedString();
 var TDateString10 = TBrandedString();
-var Severity10 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity10 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity10 || {});
 var TProblemMatcherPattern10 = Object2({
   regexp: String2(),
@@ -49608,17 +49608,17 @@ var TExportedImage2 = Object2({
   // Ordered bottom to top
   layers: Array2(TExportedImageLayer2)
 });
-var BackgroundProcessResultStatus10 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus10 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus10 || {});
-var BackgroundProcessResultFinishedSubStatus10 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus10 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus10 || {});
 var TBackgroundProcessResult10 = Object2({
   key: String2(),
@@ -49666,10 +49666,10 @@ var TTestResults10 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask10 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey10 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey10 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey10 || {});
 var TEnvironmentVariables10 = Record(
   String2(),
@@ -49836,11 +49836,11 @@ var TTimestamps11 = Object2({
 });
 var TTaskOrGroupId11 = TBrandedString();
 var TDateString11 = TBrandedString();
-var Severity11 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity11 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity11 || {});
 var TProblemMatcherPattern11 = Object2({
   regexp: String2(),
@@ -49923,17 +49923,17 @@ var TExportedImage3 = Object2({
   // Ordered bottom to top
   layers: Array2(TExportedImageLayer3)
 });
-var BackgroundProcessResultStatus11 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus11 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus11 || {});
-var BackgroundProcessResultFinishedSubStatus11 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus11 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus11 || {});
 var TBackgroundProcessResult11 = Object2({
   key: String2(),
@@ -49981,10 +49981,10 @@ var TTestResults11 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask11 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey11 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey11 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey11 || {});
 var TEnvironmentVariables11 = Record(
   String2(),
@@ -50151,11 +50151,11 @@ var TTimestamps12 = Object2({
 });
 var TTaskOrGroupId12 = TBrandedString();
 var TDateString12 = TBrandedString();
-var Severity12 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity12 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity12 || {});
 var TProblemMatcherPattern12 = Object2({
   regexp: String2(),
@@ -50238,17 +50238,17 @@ var TExportedImage4 = Object2({
   // Ordered bottom to top
   layers: Array2(TExportedImageLayer4)
 });
-var BackgroundProcessResultStatus12 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus12 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus12 || {});
-var BackgroundProcessResultFinishedSubStatus12 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus12 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus12 || {});
 var TBackgroundProcessResult12 = Object2({
   key: String2(),
@@ -50296,10 +50296,10 @@ var TTestResults12 = Object2({
   errorMessage: Optional(String2())
 });
 var TTaskGeneratedDynamicTask12 = Object2({ sourceFilePath: String2(), source: String2() });
-var EnvironmentVariableCacheKey12 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey12 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey12 || {});
 var TEnvironmentVariables12 = Record(
   String2(),
@@ -50414,7 +50414,7 @@ var TScopedTaskKey = TBrandedString();
 var TInitializationParameters = Type.Record(Type.String(), TEvaluatedString);
 
 // packages/schema/persisted/versioned/latest.ts
-var ThisSchemaVersion = "v163" /* V163 */;
+var ThisSchemaVersion = "v165" /* V165 */;
 var TTaskOrGroupId14 = TBrandedString();
 var TGraphNodeId2 = TBrandedString();
 var TDebugSessionId = TBrandedString({ pattern: "^[0-9a-f]{32}$" });
@@ -50423,104 +50423,104 @@ var TEvaluatedString2 = TBrandedString();
 var TDateString14 = TBrandedString();
 var TEpochSeconds2 = TBrandedNumber();
 var TScopedTaskKey2 = TBrandedString();
-var TaskType = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType || {});
-var TaskResultStatus = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus || {});
-var TaskResultFailedSubStatus = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus || {});
-var TaskExecutionStatus = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus || {});
-var TaskExecutionWaitingSubStatus = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus || {});
-var TaskExecutionAbortedSubStatus = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus || {});
-var TaskExecutionFinishedSubStatus = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus || {});
-var TaskAttemptReason = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason || {});
-var DebugSessionOrigin = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin || {});
-var DebugSessionEndReason = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason || {});
 var TDebugSession = Object2({
   id: TDebugSessionId,
@@ -50534,62 +50534,62 @@ var TDebugSession = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus13 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus13 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus13 || {});
-var BackgroundProcessResultFinishedSubStatus13 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus13 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus13 || {});
-var RunResultStatus = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus || {});
-var RunExecutionStatus = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus || {});
-var RunExecutionWaitingSubStatus = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus || {});
-var RunExecutionAbortedSubStatus = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus || {});
-var RunExecutionFinishedSubStatus = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus || {});
-var GitClonePatchStatus = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus || {});
 var TSource = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey13 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey13 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey13 || {});
 var TExpandedEnvDescriptor = Object2({ value: Optional(TTemplateString2), cacheKey: Enum(EnvironmentVariableCacheKey13) });
 var TEnvMergeStrategy = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -50605,11 +50605,11 @@ var TProblemMatcherPattern13 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity13 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity13 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity13 || {});
 var TProblemMatcher13 = Object2({ owner: String2(), severity: Optional(Enum(Severity13)), pattern: Array2(TProblemMatcherPattern13) });
 var TProblemPath13 = Object2({
@@ -50626,11 +50626,11 @@ var TBackgroundProcess = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType || {});
 var TParallelismValue = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification = Object2({
@@ -50994,18 +50994,18 @@ var TCustomStatusCheck = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow || {});
 var TConcurrencyPool = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow) });
-var LeaseState = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState || {});
 var TTiming13 = Object2({
   startTimestamp: Optional(Number2()),
@@ -51229,11 +51229,11 @@ var TArchiveStorageEntitlement = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit || {});
 var TTTL = Object2({
   value: Number2(),
@@ -51492,12 +51492,12 @@ var TConcurrencyPoolState = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState)
 });
-var ApprovalRequestState = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState || {});
 var TApprovalRequest = Object2({
   id: String2(),
@@ -51600,12 +51600,14 @@ var TRun = Object2({
   baseConfig: Optional(TResolvedBaseConfig),
   crossRunSource: TCrossRunSource,
   triggerContextId: String2(),
+  sourceRun: Optional(Object2({ runId: String2(), userId: Optional(String2()), identityId: Optional(String2()), identityName: Optional(String2()) })),
   kickoffMetadata: Optional(
     Object2({
       kickoffRequestId: String2(),
       vcsProvider: Optional(String2()),
       userId: Optional(String2()),
       identityId: Optional(String2()),
+      identityName: Optional(String2()),
       billable: Boolean2(),
       publiclyAccessible: Boolean2(),
       cronScheduleKey: Optional(String2()),
@@ -51641,102 +51643,102 @@ var TEvaluatedString3 = TBrandedString();
 var TDateString15 = TBrandedString();
 var TEpochSeconds3 = TBrandedNumber();
 var TScopedTaskKey3 = TBrandedString();
-var TaskType2 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType2 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType2 || {});
-var TaskResultStatus2 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus2 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus2 || {});
-var TaskResultFailedSubStatus2 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus2 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus2 || {});
-var TaskExecutionStatus2 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus2 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus2 || {});
-var TaskExecutionWaitingSubStatus2 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus2 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus2 || {});
-var TaskExecutionAbortedSubStatus2 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus2 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus2 || {});
-var TaskExecutionFinishedSubStatus2 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus2 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus2 || {});
-var TaskAttemptReason2 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason2 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason2 || {});
-var DebugSessionOrigin2 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin2 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin2 || {});
-var DebugSessionEndReason2 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason2 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason2 || {});
 var TDebugSession2 = Object2({
   id: TDebugSessionId2,
@@ -51750,62 +51752,62 @@ var TDebugSession2 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus14 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus14 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus14 || {});
-var BackgroundProcessResultFinishedSubStatus14 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus14 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus14 || {});
-var RunResultStatus2 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus2 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus2 || {});
-var RunExecutionStatus2 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus2 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus2 || {});
-var RunExecutionWaitingSubStatus2 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus2 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus2 || {});
-var RunExecutionAbortedSubStatus2 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus2 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus2 || {});
-var RunExecutionFinishedSubStatus2 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus2 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus2 || {});
-var GitClonePatchStatus2 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus2 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus2 || {});
 var TSource2 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey14 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey14 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey14 || {});
 var TExpandedEnvDescriptor2 = Object2({ value: Optional(TTemplateString3), cacheKey: Enum(EnvironmentVariableCacheKey14) });
 var TEnvMergeStrategy2 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -51821,11 +51823,11 @@ var TProblemMatcherPattern14 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity14 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity14 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity14 || {});
 var TProblemMatcher14 = Object2({ owner: String2(), severity: Optional(Enum(Severity14)), pattern: Array2(TProblemMatcherPattern14) });
 var TProblemPath14 = Object2({
@@ -51842,11 +51844,11 @@ var TBackgroundProcess2 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType2 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType2 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType2 || {});
 var TParallelismValue2 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification2 = Object2({
@@ -52141,18 +52143,18 @@ var TCustomStatusCheck2 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration2 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow2 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow2 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow2 || {});
 var TConcurrencyPool2 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow2) });
-var LeaseState2 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState2 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState2 || {});
 var TTiming14 = Object2({
   startTimestamp: Optional(Number2()),
@@ -52349,11 +52351,11 @@ var TArchiveStorageEntitlement2 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit2 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit2 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit2 || {});
 var TTTL2 = Object2({
   value: Number2(),
@@ -52590,12 +52592,12 @@ var TConcurrencyPoolState2 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState2)
 });
-var ApprovalRequestState2 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState2 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState2 || {});
 var TApprovalRequest2 = Object2({
   id: String2(),
@@ -52707,102 +52709,102 @@ var TEvaluatedString4 = TBrandedString();
 var TDateString16 = TBrandedString();
 var TEpochSeconds4 = TBrandedNumber();
 var TScopedTaskKey4 = TBrandedString();
-var TaskType3 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType3 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType3 || {});
-var TaskResultStatus3 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus3 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus3 || {});
-var TaskResultFailedSubStatus3 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus3 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus3 || {});
-var TaskExecutionStatus3 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus3 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus3 || {});
-var TaskExecutionWaitingSubStatus3 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus3 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus3 || {});
-var TaskExecutionAbortedSubStatus3 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus3 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus3 || {});
-var TaskExecutionFinishedSubStatus3 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus3 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus3 || {});
-var TaskAttemptReason3 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason3 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason3 || {});
-var DebugSessionOrigin3 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin3 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin3 || {});
-var DebugSessionEndReason3 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason3 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason3 || {});
 var TDebugSession3 = Object2({
   id: TDebugSessionId3,
@@ -52816,62 +52818,62 @@ var TDebugSession3 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus15 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus15 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus15 || {});
-var BackgroundProcessResultFinishedSubStatus15 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus15 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus15 || {});
-var RunResultStatus3 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus3 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus3 || {});
-var RunExecutionStatus3 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus3 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus3 || {});
-var RunExecutionWaitingSubStatus3 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus3 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus3 || {});
-var RunExecutionAbortedSubStatus3 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus3 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus3 || {});
-var RunExecutionFinishedSubStatus3 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus3 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus3 || {});
-var GitClonePatchStatus3 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus3 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus3 || {});
 var TSource3 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey15 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey15 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey15 || {});
 var TExpandedEnvDescriptor3 = Object2({ value: Optional(TTemplateString4), cacheKey: Enum(EnvironmentVariableCacheKey15) });
 var TEnvMergeStrategy3 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -52887,11 +52889,11 @@ var TProblemMatcherPattern15 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity15 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity15 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity15 || {});
 var TProblemMatcher15 = Object2({ owner: String2(), severity: Optional(Enum(Severity15)), pattern: Array2(TProblemMatcherPattern15) });
 var TProblemPath15 = Object2({
@@ -52908,11 +52910,11 @@ var TBackgroundProcess3 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType3 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType3 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType3 || {});
 var TParallelismValue3 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification3 = Object2({
@@ -53204,18 +53206,18 @@ var TCustomStatusCheck3 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration3 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow3 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow3 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow3 || {});
 var TConcurrencyPool3 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow3) });
-var LeaseState3 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState3 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState3 || {});
 var TTiming15 = Object2({
   startTimestamp: Optional(Number2()),
@@ -53412,11 +53414,11 @@ var TArchiveStorageEntitlement3 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit3 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit3 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit3 || {});
 var TTTL3 = Object2({
   value: Number2(),
@@ -53653,12 +53655,12 @@ var TConcurrencyPoolState3 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState3)
 });
-var ApprovalRequestState3 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState3 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState3 || {});
 var TApprovalRequest3 = Object2({
   id: String2(),
@@ -53770,102 +53772,102 @@ var TEvaluatedString5 = TBrandedString();
 var TDateString17 = TBrandedString();
 var TEpochSeconds5 = TBrandedNumber();
 var TScopedTaskKey5 = TBrandedString();
-var TaskType4 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType4 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType4 || {});
-var TaskResultStatus4 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus4 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus4 || {});
-var TaskResultFailedSubStatus4 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus4 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus4 || {});
-var TaskExecutionStatus4 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus4 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus4 || {});
-var TaskExecutionWaitingSubStatus4 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus4 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus4 || {});
-var TaskExecutionAbortedSubStatus4 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus4 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus4 || {});
-var TaskExecutionFinishedSubStatus4 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus4 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus4 || {});
-var TaskAttemptReason4 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason4 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason4 || {});
-var DebugSessionOrigin4 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin4 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin4 || {});
-var DebugSessionEndReason4 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason4 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason4 || {});
 var TDebugSession4 = Object2({
   id: TDebugSessionId4,
@@ -53879,62 +53881,62 @@ var TDebugSession4 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus16 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus16 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus16 || {});
-var BackgroundProcessResultFinishedSubStatus16 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus16 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus16 || {});
-var RunResultStatus4 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus4 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus4 || {});
-var RunExecutionStatus4 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus4 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus4 || {});
-var RunExecutionWaitingSubStatus4 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus4 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus4 || {});
-var RunExecutionAbortedSubStatus4 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus4 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus4 || {});
-var RunExecutionFinishedSubStatus4 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus4 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus4 || {});
-var GitClonePatchStatus4 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus4 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus4 || {});
 var TSource4 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey16 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey16 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey16 || {});
 var TExpandedEnvDescriptor4 = Object2({ value: Optional(TTemplateString5), cacheKey: Enum(EnvironmentVariableCacheKey16) });
 var TEnvMergeStrategy4 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -53950,11 +53952,11 @@ var TProblemMatcherPattern16 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity16 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity16 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity16 || {});
 var TProblemMatcher16 = Object2({ owner: String2(), severity: Optional(Enum(Severity16)), pattern: Array2(TProblemMatcherPattern16) });
 var TProblemPath16 = Object2({
@@ -53971,11 +53973,11 @@ var TBackgroundProcess4 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType4 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType4 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType4 || {});
 var TParallelismValue4 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification4 = Object2({
@@ -54267,18 +54269,18 @@ var TCustomStatusCheck4 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration4 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow4 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow4 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow4 || {});
 var TConcurrencyPool4 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow4) });
-var LeaseState4 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState4 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState4 || {});
 var TTiming16 = Object2({
   startTimestamp: Optional(Number2()),
@@ -54495,11 +54497,11 @@ var TArchiveStorageEntitlement4 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit4 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit4 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit4 || {});
 var TTTL4 = Object2({
   value: Number2(),
@@ -54736,12 +54738,12 @@ var TConcurrencyPoolState4 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState4)
 });
-var ApprovalRequestState4 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState4 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState4 || {});
 var TApprovalRequest4 = Object2({
   id: String2(),
@@ -54853,102 +54855,102 @@ var TEvaluatedString6 = TBrandedString();
 var TDateString18 = TBrandedString();
 var TEpochSeconds6 = TBrandedNumber();
 var TScopedTaskKey6 = TBrandedString();
-var TaskType5 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType5 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType5 || {});
-var TaskResultStatus5 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus5 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus5 || {});
-var TaskResultFailedSubStatus5 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus5 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus5 || {});
-var TaskExecutionStatus5 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus5 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus5 || {});
-var TaskExecutionWaitingSubStatus5 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus5 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus5 || {});
-var TaskExecutionAbortedSubStatus5 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus5 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus5 || {});
-var TaskExecutionFinishedSubStatus5 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus5 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus5 || {});
-var TaskAttemptReason5 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason5 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason5 || {});
-var DebugSessionOrigin5 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin5 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin5 || {});
-var DebugSessionEndReason5 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason5 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason5 || {});
 var TDebugSession5 = Object2({
   id: TDebugSessionId5,
@@ -54962,62 +54964,62 @@ var TDebugSession5 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus17 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus17 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus17 || {});
-var BackgroundProcessResultFinishedSubStatus17 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus17 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus17 || {});
-var RunResultStatus5 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus5 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus5 || {});
-var RunExecutionStatus5 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus5 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus5 || {});
-var RunExecutionWaitingSubStatus5 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus5 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus5 || {});
-var RunExecutionAbortedSubStatus5 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus5 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus5 || {});
-var RunExecutionFinishedSubStatus5 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus5 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus5 || {});
-var GitClonePatchStatus5 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus5 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus5 || {});
 var TSource5 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey17 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey17 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey17 || {});
 var TExpandedEnvDescriptor5 = Object2({ value: Optional(TTemplateString6), cacheKey: Enum(EnvironmentVariableCacheKey17) });
 var TEnvMergeStrategy5 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -55033,11 +55035,11 @@ var TProblemMatcherPattern17 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity17 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity17 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity17 || {});
 var TProblemMatcher17 = Object2({ owner: String2(), severity: Optional(Enum(Severity17)), pattern: Array2(TProblemMatcherPattern17) });
 var TProblemPath17 = Object2({
@@ -55054,11 +55056,11 @@ var TBackgroundProcess5 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType5 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType5 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType5 || {});
 var TParallelismValue5 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification5 = Object2({
@@ -55351,18 +55353,18 @@ var TCustomStatusCheck5 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration5 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow5 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow5 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow5 || {});
 var TConcurrencyPool5 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow5) });
-var LeaseState5 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState5 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState5 || {});
 var TTiming17 = Object2({
   startTimestamp: Optional(Number2()),
@@ -55580,11 +55582,11 @@ var TArchiveStorageEntitlement5 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit5 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit5 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit5 || {});
 var TTTL5 = Object2({
   value: Number2(),
@@ -55821,12 +55823,12 @@ var TConcurrencyPoolState5 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState5)
 });
-var ApprovalRequestState5 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState5 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState5 || {});
 var TApprovalRequest5 = Object2({
   id: String2(),
@@ -55938,102 +55940,102 @@ var TEvaluatedString7 = TBrandedString();
 var TDateString19 = TBrandedString();
 var TEpochSeconds7 = TBrandedNumber();
 var TScopedTaskKey7 = TBrandedString();
-var TaskType6 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType6 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType6 || {});
-var TaskResultStatus6 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus6 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus6 || {});
-var TaskResultFailedSubStatus6 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus6 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus6 || {});
-var TaskExecutionStatus6 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus6 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus6 || {});
-var TaskExecutionWaitingSubStatus6 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus6 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus6 || {});
-var TaskExecutionAbortedSubStatus6 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus6 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus6 || {});
-var TaskExecutionFinishedSubStatus6 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus6 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus6 || {});
-var TaskAttemptReason6 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason6 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason6 || {});
-var DebugSessionOrigin6 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin6 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin6 || {});
-var DebugSessionEndReason6 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason6 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason6 || {});
 var TDebugSession6 = Object2({
   id: TDebugSessionId6,
@@ -56047,62 +56049,62 @@ var TDebugSession6 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus18 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus18 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus18 || {});
-var BackgroundProcessResultFinishedSubStatus18 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus18 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus18 || {});
-var RunResultStatus6 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus6 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus6 || {});
-var RunExecutionStatus6 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus6 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus6 || {});
-var RunExecutionWaitingSubStatus6 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus6 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus6 || {});
-var RunExecutionAbortedSubStatus6 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus6 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus6 || {});
-var RunExecutionFinishedSubStatus6 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus6 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus6 || {});
-var GitClonePatchStatus6 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus6 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus6 || {});
 var TSource6 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey18 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey18 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey18 || {});
 var TExpandedEnvDescriptor6 = Object2({ value: Optional(TTemplateString7), cacheKey: Enum(EnvironmentVariableCacheKey18) });
 var TEnvMergeStrategy6 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -56118,11 +56120,11 @@ var TProblemMatcherPattern18 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity18 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity18 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity18 || {});
 var TProblemMatcher18 = Object2({ owner: String2(), severity: Optional(Enum(Severity18)), pattern: Array2(TProblemMatcherPattern18) });
 var TProblemPath18 = Object2({
@@ -56139,11 +56141,11 @@ var TBackgroundProcess6 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType6 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType6 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType6 || {});
 var TParallelismValue6 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification6 = Object2({
@@ -56438,18 +56440,18 @@ var TCustomStatusCheck6 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration6 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow6 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow6 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow6 || {});
 var TConcurrencyPool6 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow6) });
-var LeaseState6 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState6 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState6 || {});
 var TTiming18 = Object2({
   startTimestamp: Optional(Number2()),
@@ -56667,11 +56669,11 @@ var TArchiveStorageEntitlement6 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit6 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit6 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit6 || {});
 var TTTL6 = Object2({
   value: Number2(),
@@ -56908,12 +56910,12 @@ var TConcurrencyPoolState6 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState6)
 });
-var ApprovalRequestState6 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState6 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState6 || {});
 var TApprovalRequest6 = Object2({
   id: String2(),
@@ -57025,102 +57027,102 @@ var TEvaluatedString8 = TBrandedString();
 var TDateString20 = TBrandedString();
 var TEpochSeconds8 = TBrandedNumber();
 var TScopedTaskKey8 = TBrandedString();
-var TaskType7 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType7 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType7 || {});
-var TaskResultStatus7 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus7 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus7 || {});
-var TaskResultFailedSubStatus7 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus7 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus7 || {});
-var TaskExecutionStatus7 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus7 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus7 || {});
-var TaskExecutionWaitingSubStatus7 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus7 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus7 || {});
-var TaskExecutionAbortedSubStatus7 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus7 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus7 || {});
-var TaskExecutionFinishedSubStatus7 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus7 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus7 || {});
-var TaskAttemptReason7 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason7 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason7 || {});
-var DebugSessionOrigin7 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin7 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin7 || {});
-var DebugSessionEndReason7 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason7 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason7 || {});
 var TDebugSession7 = Object2({
   id: TDebugSessionId7,
@@ -57134,62 +57136,62 @@ var TDebugSession7 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus19 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus19 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus19 || {});
-var BackgroundProcessResultFinishedSubStatus19 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus19 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus19 || {});
-var RunResultStatus7 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus7 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus7 || {});
-var RunExecutionStatus7 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus7 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus7 || {});
-var RunExecutionWaitingSubStatus7 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus7 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus7 || {});
-var RunExecutionAbortedSubStatus7 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus7 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus7 || {});
-var RunExecutionFinishedSubStatus7 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus7 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus7 || {});
-var GitClonePatchStatus7 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus7 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus7 || {});
 var TSource7 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey19 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey19 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey19 || {});
 var TExpandedEnvDescriptor7 = Object2({ value: Optional(TTemplateString8), cacheKey: Enum(EnvironmentVariableCacheKey19) });
 var TEnvMergeStrategy7 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -57205,11 +57207,11 @@ var TProblemMatcherPattern19 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity19 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity19 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity19 || {});
 var TProblemMatcher19 = Object2({ owner: String2(), severity: Optional(Enum(Severity19)), pattern: Array2(TProblemMatcherPattern19) });
 var TProblemPath19 = Object2({
@@ -57226,11 +57228,11 @@ var TBackgroundProcess7 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType7 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType7 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType7 || {});
 var TParallelismValue7 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification7 = Object2({
@@ -57560,18 +57562,18 @@ var TCustomStatusCheck7 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration7 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow7 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow7 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow7 || {});
 var TConcurrencyPool7 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow7) });
-var LeaseState7 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState7 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState7 || {});
 var TTiming19 = Object2({
   startTimestamp: Optional(Number2()),
@@ -57789,11 +57791,11 @@ var TArchiveStorageEntitlement7 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit7 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit7 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit7 || {});
 var TTTL7 = Object2({
   value: Number2(),
@@ -58031,12 +58033,12 @@ var TConcurrencyPoolState7 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState7)
 });
-var ApprovalRequestState7 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState7 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState7 || {});
 var TApprovalRequest7 = Object2({
   id: String2(),
@@ -58148,102 +58150,102 @@ var TEvaluatedString9 = TBrandedString();
 var TDateString21 = TBrandedString();
 var TEpochSeconds9 = TBrandedNumber();
 var TScopedTaskKey9 = TBrandedString();
-var TaskType8 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType8 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType8 || {});
-var TaskResultStatus8 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus8 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus8 || {});
-var TaskResultFailedSubStatus8 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus8 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus8 || {});
-var TaskExecutionStatus8 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus8 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus8 || {});
-var TaskExecutionWaitingSubStatus8 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus8 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus8 || {});
-var TaskExecutionAbortedSubStatus8 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus8 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus8 || {});
-var TaskExecutionFinishedSubStatus8 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus8 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus8 || {});
-var TaskAttemptReason8 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason8 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason8 || {});
-var DebugSessionOrigin8 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin8 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin8 || {});
-var DebugSessionEndReason8 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason8 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason8 || {});
 var TDebugSession8 = Object2({
   id: TDebugSessionId8,
@@ -58257,62 +58259,62 @@ var TDebugSession8 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus20 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus20 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus20 || {});
-var BackgroundProcessResultFinishedSubStatus20 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus20 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus20 || {});
-var RunResultStatus8 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus8 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus8 || {});
-var RunExecutionStatus8 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus8 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus8 || {});
-var RunExecutionWaitingSubStatus8 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus8 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus8 || {});
-var RunExecutionAbortedSubStatus8 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus8 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus8 || {});
-var RunExecutionFinishedSubStatus8 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus8 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus8 || {});
-var GitClonePatchStatus8 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus8 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus8 || {});
 var TSource8 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey20 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey20 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey20 || {});
 var TExpandedEnvDescriptor8 = Object2({ value: Optional(TTemplateString9), cacheKey: Enum(EnvironmentVariableCacheKey20) });
 var TEnvMergeStrategy8 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -58328,11 +58330,11 @@ var TProblemMatcherPattern20 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity20 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity20 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity20 || {});
 var TProblemMatcher20 = Object2({ owner: String2(), severity: Optional(Enum(Severity20)), pattern: Array2(TProblemMatcherPattern20) });
 var TProblemPath20 = Object2({
@@ -58349,11 +58351,11 @@ var TBackgroundProcess8 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType8 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType8 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType8 || {});
 var TParallelismValue8 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification8 = Object2({
@@ -58683,18 +58685,18 @@ var TCustomStatusCheck8 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration8 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow8 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow8 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow8 || {});
 var TConcurrencyPool8 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow8) });
-var LeaseState8 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState8 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState8 || {});
 var TTiming20 = Object2({
   startTimestamp: Optional(Number2()),
@@ -58912,11 +58914,11 @@ var TArchiveStorageEntitlement8 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit8 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit8 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit8 || {});
 var TTTL8 = Object2({
   value: Number2(),
@@ -59160,12 +59162,12 @@ var TConcurrencyPoolState8 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState8)
 });
-var ApprovalRequestState8 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState8 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState8 || {});
 var TApprovalRequest8 = Object2({
   id: String2(),
@@ -59277,102 +59279,102 @@ var TEvaluatedString10 = TBrandedString();
 var TDateString22 = TBrandedString();
 var TEpochSeconds10 = TBrandedNumber();
 var TScopedTaskKey10 = TBrandedString();
-var TaskType9 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType9 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType9 || {});
-var TaskResultStatus9 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus9 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus9 || {});
-var TaskResultFailedSubStatus9 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus9 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus9 || {});
-var TaskExecutionStatus9 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus9 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus9 || {});
-var TaskExecutionWaitingSubStatus9 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus9 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus9 || {});
-var TaskExecutionAbortedSubStatus9 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus9 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus9 || {});
-var TaskExecutionFinishedSubStatus9 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus9 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus9 || {});
-var TaskAttemptReason9 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason9 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason9 || {});
-var DebugSessionOrigin9 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin9 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin9 || {});
-var DebugSessionEndReason9 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason9 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason9 || {});
 var TDebugSession9 = Object2({
   id: TDebugSessionId9,
@@ -59386,62 +59388,62 @@ var TDebugSession9 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus21 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus21 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus21 || {});
-var BackgroundProcessResultFinishedSubStatus21 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus21 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus21 || {});
-var RunResultStatus9 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus9 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus9 || {});
-var RunExecutionStatus9 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus9 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus9 || {});
-var RunExecutionWaitingSubStatus9 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus9 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus9 || {});
-var RunExecutionAbortedSubStatus9 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus9 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus9 || {});
-var RunExecutionFinishedSubStatus9 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus9 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus9 || {});
-var GitClonePatchStatus9 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus9 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus9 || {});
 var TSource9 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey21 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey21 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey21 || {});
 var TExpandedEnvDescriptor9 = Object2({ value: Optional(TTemplateString10), cacheKey: Enum(EnvironmentVariableCacheKey21) });
 var TEnvMergeStrategy9 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -59457,11 +59459,11 @@ var TProblemMatcherPattern21 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity21 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity21 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity21 || {});
 var TProblemMatcher21 = Object2({ owner: String2(), severity: Optional(Enum(Severity21)), pattern: Array2(TProblemMatcherPattern21) });
 var TProblemPath21 = Object2({
@@ -59478,11 +59480,11 @@ var TBackgroundProcess9 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType9 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType9 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType9 || {});
 var TParallelismValue9 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification9 = Object2({
@@ -59812,18 +59814,18 @@ var TCustomStatusCheck9 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration9 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow9 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow9 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow9 || {});
 var TConcurrencyPool9 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow9) });
-var LeaseState9 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState9 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState9 || {});
 var TTiming21 = Object2({
   startTimestamp: Optional(Number2()),
@@ -60041,11 +60043,11 @@ var TArchiveStorageEntitlement9 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit9 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit9 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit9 || {});
 var TTTL9 = Object2({
   value: Number2(),
@@ -60289,12 +60291,12 @@ var TConcurrencyPoolState9 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState9)
 });
-var ApprovalRequestState9 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState9 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState9 || {});
 var TApprovalRequest9 = Object2({
   id: String2(),
@@ -60413,102 +60415,102 @@ var TEvaluatedString11 = TBrandedString();
 var TDateString23 = TBrandedString();
 var TEpochSeconds11 = TBrandedNumber();
 var TScopedTaskKey11 = TBrandedString();
-var TaskType10 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType10 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType10 || {});
-var TaskResultStatus10 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus10 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus10 || {});
-var TaskResultFailedSubStatus10 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus10 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus10 || {});
-var TaskExecutionStatus10 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus10 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus10 || {});
-var TaskExecutionWaitingSubStatus10 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus10 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus10 || {});
-var TaskExecutionAbortedSubStatus10 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus10 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus10 || {});
-var TaskExecutionFinishedSubStatus10 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus10 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus10 || {});
-var TaskAttemptReason10 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason10 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason10 || {});
-var DebugSessionOrigin10 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin10 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin10 || {});
-var DebugSessionEndReason10 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason10 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason10 || {});
 var TDebugSession10 = Object2({
   id: TDebugSessionId10,
@@ -60522,62 +60524,62 @@ var TDebugSession10 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus22 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus22 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus22 || {});
-var BackgroundProcessResultFinishedSubStatus22 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus22 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus22 || {});
-var RunResultStatus10 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus10 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus10 || {});
-var RunExecutionStatus10 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus10 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus10 || {});
-var RunExecutionWaitingSubStatus10 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus10 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus10 || {});
-var RunExecutionAbortedSubStatus10 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus10 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus10 || {});
-var RunExecutionFinishedSubStatus10 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus10 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus10 || {});
-var GitClonePatchStatus10 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus10 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus10 || {});
 var TSource10 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey22 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey22 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey22 || {});
 var TExpandedEnvDescriptor10 = Object2({ value: Optional(TTemplateString11), cacheKey: Enum(EnvironmentVariableCacheKey22) });
 var TEnvMergeStrategy10 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -60593,11 +60595,11 @@ var TProblemMatcherPattern22 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity22 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity22 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity22 || {});
 var TProblemMatcher22 = Object2({ owner: String2(), severity: Optional(Enum(Severity22)), pattern: Array2(TProblemMatcherPattern22) });
 var TProblemPath22 = Object2({
@@ -60614,11 +60616,11 @@ var TBackgroundProcess10 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType10 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType10 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType10 || {});
 var TParallelismValue10 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification10 = Object2({
@@ -60948,18 +60950,18 @@ var TCustomStatusCheck10 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration10 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow10 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow10 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow10 || {});
 var TConcurrencyPool10 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow10) });
-var LeaseState10 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState10 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState10 || {});
 var TTiming22 = Object2({
   startTimestamp: Optional(Number2()),
@@ -61177,11 +61179,11 @@ var TArchiveStorageEntitlement10 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit10 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit10 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit10 || {});
 var TTTL10 = Object2({
   value: Number2(),
@@ -61426,12 +61428,12 @@ var TConcurrencyPoolState10 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState10)
 });
-var ApprovalRequestState10 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState10 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState10 || {});
 var TApprovalRequest10 = Object2({
   id: String2(),
@@ -61550,102 +61552,102 @@ var TEvaluatedString12 = TBrandedString();
 var TDateString24 = TBrandedString();
 var TEpochSeconds12 = TBrandedNumber();
 var TScopedTaskKey12 = TBrandedString();
-var TaskType11 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType11 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType11 || {});
-var TaskResultStatus11 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus11 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus11 || {});
-var TaskResultFailedSubStatus11 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus11 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus11 || {});
-var TaskExecutionStatus11 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus11 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus11 || {});
-var TaskExecutionWaitingSubStatus11 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus11 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus11 || {});
-var TaskExecutionAbortedSubStatus11 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus11 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus11 || {});
-var TaskExecutionFinishedSubStatus11 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus11 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus11 || {});
-var TaskAttemptReason11 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason11 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason11 || {});
-var DebugSessionOrigin11 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin11 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin11 || {});
-var DebugSessionEndReason11 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason11 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason11 || {});
 var TDebugSession11 = Object2({
   id: TDebugSessionId11,
@@ -61659,62 +61661,62 @@ var TDebugSession11 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus23 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus23 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus23 || {});
-var BackgroundProcessResultFinishedSubStatus23 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus23 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus23 || {});
-var RunResultStatus11 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus11 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus11 || {});
-var RunExecutionStatus11 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus11 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus11 || {});
-var RunExecutionWaitingSubStatus11 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus11 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus11 || {});
-var RunExecutionAbortedSubStatus11 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus11 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus11 || {});
-var RunExecutionFinishedSubStatus11 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus11 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus11 || {});
-var GitClonePatchStatus11 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus11 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus11 || {});
 var TSource11 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey23 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey23 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey23 || {});
 var TExpandedEnvDescriptor11 = Object2({ value: Optional(TTemplateString12), cacheKey: Enum(EnvironmentVariableCacheKey23) });
 var TEnvMergeStrategy11 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -61730,11 +61732,11 @@ var TProblemMatcherPattern23 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity23 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity23 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity23 || {});
 var TProblemMatcher23 = Object2({ owner: String2(), severity: Optional(Enum(Severity23)), pattern: Array2(TProblemMatcherPattern23) });
 var TProblemPath23 = Object2({
@@ -61751,11 +61753,11 @@ var TBackgroundProcess11 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType11 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType11 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType11 || {});
 var TParallelismValue11 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification11 = Object2({
@@ -62087,18 +62089,18 @@ var TCustomStatusCheck11 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration11 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow11 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow11 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow11 || {});
 var TConcurrencyPool11 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow11) });
-var LeaseState11 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState11 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState11 || {});
 var TTiming23 = Object2({
   startTimestamp: Optional(Number2()),
@@ -62316,11 +62318,11 @@ var TArchiveStorageEntitlement11 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit11 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit11 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit11 || {});
 var TTTL11 = Object2({
   value: Number2(),
@@ -62565,12 +62567,12 @@ var TConcurrencyPoolState11 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState11)
 });
-var ApprovalRequestState11 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState11 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState11 || {});
 var TApprovalRequest11 = Object2({
   id: String2(),
@@ -62689,103 +62691,103 @@ var TEvaluatedString13 = TBrandedString();
 var TDateString25 = TBrandedString();
 var TEpochSeconds13 = TBrandedNumber();
 var TScopedTaskKey13 = TBrandedString();
-var TaskType12 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType12 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType12 || {});
-var TaskResultStatus12 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus12 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus12 || {});
-var TaskResultFailedSubStatus12 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus12 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus12 || {});
-var TaskExecutionStatus12 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus12 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus12 || {});
-var TaskExecutionWaitingSubStatus12 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus12 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus12 || {});
-var TaskExecutionAbortedSubStatus12 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus12 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus12 || {});
-var TaskExecutionFinishedSubStatus12 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus12 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus12 || {});
-var TaskAttemptReason12 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason12 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason12 || {});
-var DebugSessionOrigin12 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin12 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin12 || {});
-var DebugSessionEndReason12 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason12 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason12 || {});
 var TDebugSession12 = Object2({
   id: TDebugSessionId12,
@@ -62799,62 +62801,62 @@ var TDebugSession12 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus24 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus24 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus24 || {});
-var BackgroundProcessResultFinishedSubStatus24 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus24 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus24 || {});
-var RunResultStatus12 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus12 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus12 || {});
-var RunExecutionStatus12 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus12 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus12 || {});
-var RunExecutionWaitingSubStatus12 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus12 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus12 || {});
-var RunExecutionAbortedSubStatus12 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus12 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus12 || {});
-var RunExecutionFinishedSubStatus12 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus12 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus12 || {});
-var GitClonePatchStatus12 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus12 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus12 || {});
 var TSource12 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey24 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey24 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey24 || {});
 var TExpandedEnvDescriptor12 = Object2({ value: Optional(TTemplateString13), cacheKey: Enum(EnvironmentVariableCacheKey24) });
 var TEnvMergeStrategy12 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -62870,11 +62872,11 @@ var TProblemMatcherPattern24 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity24 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity24 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity24 || {});
 var TProblemMatcher24 = Object2({ owner: String2(), severity: Optional(Enum(Severity24)), pattern: Array2(TProblemMatcherPattern24) });
 var TProblemPath24 = Object2({
@@ -62891,11 +62893,11 @@ var TBackgroundProcess12 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType12 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType12 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType12 || {});
 var TParallelismValue12 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification12 = Object2({
@@ -63230,18 +63232,18 @@ var TCustomStatusCheck12 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration12 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow12 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow12 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow12 || {});
 var TConcurrencyPool12 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow12) });
-var LeaseState12 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState12 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState12 || {});
 var TTiming24 = Object2({
   startTimestamp: Optional(Number2()),
@@ -63459,11 +63461,11 @@ var TArchiveStorageEntitlement12 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit12 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit12 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit12 || {});
 var TTTL12 = Object2({
   value: Number2(),
@@ -63710,12 +63712,12 @@ var TConcurrencyPoolState12 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState12)
 });
-var ApprovalRequestState12 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState12 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState12 || {});
 var TApprovalRequest12 = Object2({
   id: String2(),
@@ -63834,104 +63836,104 @@ var TEvaluatedString14 = TBrandedString();
 var TDateString26 = TBrandedString();
 var TEpochSeconds14 = TBrandedNumber();
 var TScopedTaskKey14 = TBrandedString();
-var TaskType13 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType13 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType13 || {});
-var TaskResultStatus13 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus13 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus13 || {});
-var TaskResultFailedSubStatus13 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus13 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus13 || {});
-var TaskExecutionStatus13 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus13 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus13 || {});
-var TaskExecutionWaitingSubStatus13 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus13 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus13 || {});
-var TaskExecutionAbortedSubStatus13 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus13 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus13 || {});
-var TaskExecutionFinishedSubStatus13 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus13 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus13 || {});
-var TaskAttemptReason13 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason13 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason13 || {});
-var DebugSessionOrigin13 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin13 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin13 || {});
-var DebugSessionEndReason13 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason13 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason13 || {});
 var TDebugSession13 = Object2({
   id: TDebugSessionId13,
@@ -63945,62 +63947,62 @@ var TDebugSession13 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus25 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus25 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus25 || {});
-var BackgroundProcessResultFinishedSubStatus25 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus25 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus25 || {});
-var RunResultStatus13 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus13 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus13 || {});
-var RunExecutionStatus13 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus13 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus13 || {});
-var RunExecutionWaitingSubStatus13 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus13 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus13 || {});
-var RunExecutionAbortedSubStatus13 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus13 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus13 || {});
-var RunExecutionFinishedSubStatus13 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus13 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus13 || {});
-var GitClonePatchStatus13 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus13 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus13 || {});
 var TSource13 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey25 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey25 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey25 || {});
 var TExpandedEnvDescriptor13 = Object2({ value: Optional(TTemplateString14), cacheKey: Enum(EnvironmentVariableCacheKey25) });
 var TEnvMergeStrategy13 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -64016,11 +64018,11 @@ var TProblemMatcherPattern25 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity25 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity25 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity25 || {});
 var TProblemMatcher25 = Object2({ owner: String2(), severity: Optional(Enum(Severity25)), pattern: Array2(TProblemMatcherPattern25) });
 var TProblemPath25 = Object2({
@@ -64037,11 +64039,11 @@ var TBackgroundProcess13 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType13 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType13 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType13 || {});
 var TParallelismValue13 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification13 = Object2({
@@ -64376,18 +64378,18 @@ var TCustomStatusCheck13 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration13 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow13 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow13 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow13 || {});
 var TConcurrencyPool13 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow13) });
-var LeaseState13 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState13 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState13 || {});
 var TTiming25 = Object2({
   startTimestamp: Optional(Number2()),
@@ -64605,11 +64607,11 @@ var TArchiveStorageEntitlement13 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit13 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit13 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit13 || {});
 var TTTL13 = Object2({
   value: Number2(),
@@ -64856,12 +64858,12 @@ var TConcurrencyPoolState13 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState13)
 });
-var ApprovalRequestState13 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState13 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState13 || {});
 var TApprovalRequest13 = Object2({
   id: String2(),
@@ -64980,104 +64982,104 @@ var TEvaluatedString15 = TBrandedString();
 var TDateString27 = TBrandedString();
 var TEpochSeconds15 = TBrandedNumber();
 var TScopedTaskKey15 = TBrandedString();
-var TaskType14 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType14 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType14 || {});
-var TaskResultStatus14 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus14 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus14 || {});
-var TaskResultFailedSubStatus14 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus14 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus14 || {});
-var TaskExecutionStatus14 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus14 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus14 || {});
-var TaskExecutionWaitingSubStatus14 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus14 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus14 || {});
-var TaskExecutionAbortedSubStatus14 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus14 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus14 || {});
-var TaskExecutionFinishedSubStatus14 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus14 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus14 || {});
-var TaskAttemptReason14 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason14 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason14 || {});
-var DebugSessionOrigin14 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin14 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin14 || {});
-var DebugSessionEndReason14 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason14 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason14 || {});
 var TDebugSession14 = Object2({
   id: TDebugSessionId14,
@@ -65091,62 +65093,62 @@ var TDebugSession14 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus26 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus26 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus26 || {});
-var BackgroundProcessResultFinishedSubStatus26 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus26 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus26 || {});
-var RunResultStatus14 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus14 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus14 || {});
-var RunExecutionStatus14 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus14 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus14 || {});
-var RunExecutionWaitingSubStatus14 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus14 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus14 || {});
-var RunExecutionAbortedSubStatus14 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus14 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus14 || {});
-var RunExecutionFinishedSubStatus14 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus14 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus14 || {});
-var GitClonePatchStatus14 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus14 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus14 || {});
 var TSource14 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey26 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey26 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey26 || {});
 var TExpandedEnvDescriptor14 = Object2({ value: Optional(TTemplateString15), cacheKey: Enum(EnvironmentVariableCacheKey26) });
 var TEnvMergeStrategy14 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -65162,11 +65164,11 @@ var TProblemMatcherPattern26 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity26 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity26 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity26 || {});
 var TProblemMatcher26 = Object2({ owner: String2(), severity: Optional(Enum(Severity26)), pattern: Array2(TProblemMatcherPattern26) });
 var TProblemPath26 = Object2({
@@ -65183,11 +65185,11 @@ var TBackgroundProcess14 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType14 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType14 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType14 || {});
 var TParallelismValue14 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification14 = Object2({
@@ -65523,18 +65525,18 @@ var TCustomStatusCheck14 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration14 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow14 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow14 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow14 || {});
 var TConcurrencyPool14 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow14) });
-var LeaseState14 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState14 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState14 || {});
 var TTiming26 = Object2({
   startTimestamp: Optional(Number2()),
@@ -65752,11 +65754,11 @@ var TArchiveStorageEntitlement14 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit14 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit14 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit14 || {});
 var TTTL14 = Object2({
   value: Number2(),
@@ -66003,12 +66005,12 @@ var TConcurrencyPoolState14 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState14)
 });
-var ApprovalRequestState14 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState14 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState14 || {});
 var TApprovalRequest14 = Object2({
   id: String2(),
@@ -66127,104 +66129,104 @@ var TEvaluatedString16 = TBrandedString();
 var TDateString28 = TBrandedString();
 var TEpochSeconds16 = TBrandedNumber();
 var TScopedTaskKey16 = TBrandedString();
-var TaskType15 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType15 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType15 || {});
-var TaskResultStatus15 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus15 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus15 || {});
-var TaskResultFailedSubStatus15 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus15 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus15 || {});
-var TaskExecutionStatus15 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus15 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus15 || {});
-var TaskExecutionWaitingSubStatus15 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus15 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus15 || {});
-var TaskExecutionAbortedSubStatus15 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus15 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus15 || {});
-var TaskExecutionFinishedSubStatus15 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus15 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus15 || {});
-var TaskAttemptReason15 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason15 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason15 || {});
-var DebugSessionOrigin15 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin15 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin15 || {});
-var DebugSessionEndReason15 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason15 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason15 || {});
 var TDebugSession15 = Object2({
   id: TDebugSessionId15,
@@ -66238,62 +66240,62 @@ var TDebugSession15 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus27 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus27 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus27 || {});
-var BackgroundProcessResultFinishedSubStatus27 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus27 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus27 || {});
-var RunResultStatus15 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus15 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus15 || {});
-var RunExecutionStatus15 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus15 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus15 || {});
-var RunExecutionWaitingSubStatus15 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus15 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus15 || {});
-var RunExecutionAbortedSubStatus15 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus15 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus15 || {});
-var RunExecutionFinishedSubStatus15 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus15 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus15 || {});
-var GitClonePatchStatus15 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus15 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus15 || {});
 var TSource15 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey27 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey27 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey27 || {});
 var TExpandedEnvDescriptor15 = Object2({ value: Optional(TTemplateString16), cacheKey: Enum(EnvironmentVariableCacheKey27) });
 var TEnvMergeStrategy15 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -66309,11 +66311,11 @@ var TProblemMatcherPattern27 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity27 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity27 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity27 || {});
 var TProblemMatcher27 = Object2({ owner: String2(), severity: Optional(Enum(Severity27)), pattern: Array2(TProblemMatcherPattern27) });
 var TProblemPath27 = Object2({
@@ -66330,11 +66332,11 @@ var TBackgroundProcess15 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType15 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType15 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType15 || {});
 var TParallelismValue15 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification15 = Object2({
@@ -66671,18 +66673,18 @@ var TCustomStatusCheck15 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration15 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow15 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow15 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow15 || {});
 var TConcurrencyPool15 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow15) });
-var LeaseState15 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState15 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState15 || {});
 var TTiming27 = Object2({
   startTimestamp: Optional(Number2()),
@@ -66900,11 +66902,11 @@ var TArchiveStorageEntitlement15 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit15 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit15 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit15 || {});
 var TTTL15 = Object2({
   value: Number2(),
@@ -67151,12 +67153,12 @@ var TConcurrencyPoolState15 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState15)
 });
-var ApprovalRequestState15 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState15 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState15 || {});
 var TApprovalRequest15 = Object2({
   id: String2(),
@@ -67286,104 +67288,104 @@ var TEvaluatedString17 = TBrandedString();
 var TDateString29 = TBrandedString();
 var TEpochSeconds17 = TBrandedNumber();
 var TScopedTaskKey17 = TBrandedString();
-var TaskType16 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType16 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType16 || {});
-var TaskResultStatus16 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus16 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus16 || {});
-var TaskResultFailedSubStatus16 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus16 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus16 || {});
-var TaskExecutionStatus16 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus16 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus16 || {});
-var TaskExecutionWaitingSubStatus16 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus16 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus16 || {});
-var TaskExecutionAbortedSubStatus16 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus16 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus16 || {});
-var TaskExecutionFinishedSubStatus16 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus16 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus16 || {});
-var TaskAttemptReason16 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason16 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason16 || {});
-var DebugSessionOrigin16 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin16 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin16 || {});
-var DebugSessionEndReason16 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason16 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason16 || {});
 var TDebugSession16 = Object2({
   id: TDebugSessionId16,
@@ -67397,62 +67399,62 @@ var TDebugSession16 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus28 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus28 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus28 || {});
-var BackgroundProcessResultFinishedSubStatus28 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus28 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus28 || {});
-var RunResultStatus16 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus16 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus16 || {});
-var RunExecutionStatus16 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus16 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus16 || {});
-var RunExecutionWaitingSubStatus16 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus16 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus16 || {});
-var RunExecutionAbortedSubStatus16 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus16 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus16 || {});
-var RunExecutionFinishedSubStatus16 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus16 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus16 || {});
-var GitClonePatchStatus16 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus16 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus16 || {});
 var TSource16 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey28 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey28 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey28 || {});
 var TExpandedEnvDescriptor16 = Object2({ value: Optional(TTemplateString17), cacheKey: Enum(EnvironmentVariableCacheKey28) });
 var TEnvMergeStrategy16 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -67468,11 +67470,11 @@ var TProblemMatcherPattern28 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity28 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity28 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity28 || {});
 var TProblemMatcher28 = Object2({ owner: String2(), severity: Optional(Enum(Severity28)), pattern: Array2(TProblemMatcherPattern28) });
 var TProblemPath28 = Object2({
@@ -67489,11 +67491,11 @@ var TBackgroundProcess16 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType16 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType16 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType16 || {});
 var TParallelismValue16 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification16 = Object2({
@@ -67830,18 +67832,18 @@ var TCustomStatusCheck16 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration16 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow16 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow16 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow16 || {});
 var TConcurrencyPool16 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow16) });
-var LeaseState16 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState16 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState16 || {});
 var TTiming28 = Object2({
   startTimestamp: Optional(Number2()),
@@ -68059,11 +68061,11 @@ var TArchiveStorageEntitlement16 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit16 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit16 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit16 || {});
 var TTTL16 = Object2({
   value: Number2(),
@@ -68310,12 +68312,12 @@ var TConcurrencyPoolState16 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState16)
 });
-var ApprovalRequestState16 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState16 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState16 || {});
 var TApprovalRequest16 = Object2({
   id: String2(),
@@ -68459,104 +68461,104 @@ var TEvaluatedString18 = TBrandedString();
 var TDateString30 = TBrandedString();
 var TEpochSeconds18 = TBrandedNumber();
 var TScopedTaskKey18 = TBrandedString();
-var TaskType17 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType17 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType17 || {});
-var TaskResultStatus17 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus17 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus17 || {});
-var TaskResultFailedSubStatus17 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus17 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus17 || {});
-var TaskExecutionStatus17 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus17 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus17 || {});
-var TaskExecutionWaitingSubStatus17 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus17 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus17 || {});
-var TaskExecutionAbortedSubStatus17 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus17 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus17 || {});
-var TaskExecutionFinishedSubStatus17 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus17 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus17 || {});
-var TaskAttemptReason17 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason17 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason17 || {});
-var DebugSessionOrigin17 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin17 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin17 || {});
-var DebugSessionEndReason17 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason17 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason17 || {});
 var TDebugSession17 = Object2({
   id: TDebugSessionId17,
@@ -68570,62 +68572,62 @@ var TDebugSession17 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus29 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus29 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus29 || {});
-var BackgroundProcessResultFinishedSubStatus29 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus29 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus29 || {});
-var RunResultStatus17 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus17 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus17 || {});
-var RunExecutionStatus17 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus17 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus17 || {});
-var RunExecutionWaitingSubStatus17 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus17 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus17 || {});
-var RunExecutionAbortedSubStatus17 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus17 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus17 || {});
-var RunExecutionFinishedSubStatus17 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus17 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus17 || {});
-var GitClonePatchStatus17 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus17 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus17 || {});
 var TSource17 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey29 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey29 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey29 || {});
 var TExpandedEnvDescriptor17 = Object2({ value: Optional(TTemplateString18), cacheKey: Enum(EnvironmentVariableCacheKey29) });
 var TEnvMergeStrategy17 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -68641,11 +68643,11 @@ var TProblemMatcherPattern29 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity29 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity29 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity29 || {});
 var TProblemMatcher29 = Object2({ owner: String2(), severity: Optional(Enum(Severity29)), pattern: Array2(TProblemMatcherPattern29) });
 var TProblemPath29 = Object2({
@@ -68662,11 +68664,11 @@ var TBackgroundProcess17 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType17 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType17 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType17 || {});
 var TParallelismValue17 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification17 = Object2({
@@ -69007,18 +69009,18 @@ var TCustomStatusCheck17 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration17 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow17 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow17 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow17 || {});
 var TConcurrencyPool17 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow17) });
-var LeaseState17 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState17 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState17 || {});
 var TTiming29 = Object2({
   startTimestamp: Optional(Number2()),
@@ -69236,11 +69238,11 @@ var TArchiveStorageEntitlement17 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit17 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit17 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit17 || {});
 var TTTL17 = Object2({
   value: Number2(),
@@ -69488,12 +69490,12 @@ var TConcurrencyPoolState17 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState17)
 });
-var ApprovalRequestState17 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState17 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState17 || {});
 var TApprovalRequest17 = Object2({
   id: String2(),
@@ -69637,104 +69639,104 @@ var TEvaluatedString19 = TBrandedString();
 var TDateString31 = TBrandedString();
 var TEpochSeconds19 = TBrandedNumber();
 var TScopedTaskKey19 = TBrandedString();
-var TaskType18 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType18 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType18 || {});
-var TaskResultStatus18 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus18 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus18 || {});
-var TaskResultFailedSubStatus18 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus18 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus18 || {});
-var TaskExecutionStatus18 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus18 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus18 || {});
-var TaskExecutionWaitingSubStatus18 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus18 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus18 || {});
-var TaskExecutionAbortedSubStatus18 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus18 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus18 || {});
-var TaskExecutionFinishedSubStatus18 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus18 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus18 || {});
-var TaskAttemptReason18 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason18 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason18 || {});
-var DebugSessionOrigin18 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin18 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin18 || {});
-var DebugSessionEndReason18 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason18 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason18 || {});
 var TDebugSession18 = Object2({
   id: TDebugSessionId18,
@@ -69748,62 +69750,62 @@ var TDebugSession18 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus30 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus30 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus30 || {});
-var BackgroundProcessResultFinishedSubStatus30 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus30 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus30 || {});
-var RunResultStatus18 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus18 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus18 || {});
-var RunExecutionStatus18 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus18 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus18 || {});
-var RunExecutionWaitingSubStatus18 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus18 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus18 || {});
-var RunExecutionAbortedSubStatus18 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus18 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus18 || {});
-var RunExecutionFinishedSubStatus18 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus18 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus18 || {});
-var GitClonePatchStatus18 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus18 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus18 || {});
 var TSource18 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey30 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey30 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey30 || {});
 var TExpandedEnvDescriptor18 = Object2({ value: Optional(TTemplateString19), cacheKey: Enum(EnvironmentVariableCacheKey30) });
 var TEnvMergeStrategy18 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -69819,11 +69821,11 @@ var TProblemMatcherPattern30 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity30 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity30 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity30 || {});
 var TProblemMatcher30 = Object2({ owner: String2(), severity: Optional(Enum(Severity30)), pattern: Array2(TProblemMatcherPattern30) });
 var TProblemPath30 = Object2({
@@ -69840,11 +69842,11 @@ var TBackgroundProcess18 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType18 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType18 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType18 || {});
 var TParallelismValue18 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification18 = Object2({
@@ -70191,18 +70193,18 @@ var TCustomStatusCheck18 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration18 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow18 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow18 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow18 || {});
 var TConcurrencyPool18 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow18) });
-var LeaseState18 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState18 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState18 || {});
 var TTiming30 = Object2({
   startTimestamp: Optional(Number2()),
@@ -70420,11 +70422,11 @@ var TArchiveStorageEntitlement18 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit18 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit18 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit18 || {});
 var TTTL18 = Object2({
   value: Number2(),
@@ -70672,12 +70674,12 @@ var TConcurrencyPoolState18 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState18)
 });
-var ApprovalRequestState18 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState18 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState18 || {});
 var TApprovalRequest18 = Object2({
   id: String2(),
@@ -70821,104 +70823,104 @@ var TEvaluatedString20 = TBrandedString();
 var TDateString32 = TBrandedString();
 var TEpochSeconds20 = TBrandedNumber();
 var TScopedTaskKey20 = TBrandedString();
-var TaskType19 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType19 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType19 || {});
-var TaskResultStatus19 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus19 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus19 || {});
-var TaskResultFailedSubStatus19 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus19 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus19 || {});
-var TaskExecutionStatus19 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus19 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus19 || {});
-var TaskExecutionWaitingSubStatus19 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus19 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus19 || {});
-var TaskExecutionAbortedSubStatus19 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus19 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus19 || {});
-var TaskExecutionFinishedSubStatus19 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus19 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus19 || {});
-var TaskAttemptReason19 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason19 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason19 || {});
-var DebugSessionOrigin19 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin19 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin19 || {});
-var DebugSessionEndReason19 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason19 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason19 || {});
 var TDebugSession19 = Object2({
   id: TDebugSessionId19,
@@ -70932,62 +70934,62 @@ var TDebugSession19 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus31 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus31 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus31 || {});
-var BackgroundProcessResultFinishedSubStatus31 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus31 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus31 || {});
-var RunResultStatus19 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus19 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus19 || {});
-var RunExecutionStatus19 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus19 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus19 || {});
-var RunExecutionWaitingSubStatus19 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus19 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus19 || {});
-var RunExecutionAbortedSubStatus19 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus19 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus19 || {});
-var RunExecutionFinishedSubStatus19 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus19 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus19 || {});
-var GitClonePatchStatus19 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus19 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus19 || {});
 var TSource19 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey31 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey31 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey31 || {});
 var TExpandedEnvDescriptor19 = Object2({ value: Optional(TTemplateString20), cacheKey: Enum(EnvironmentVariableCacheKey31) });
 var TEnvMergeStrategy19 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -71003,11 +71005,11 @@ var TProblemMatcherPattern31 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity31 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity31 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity31 || {});
 var TProblemMatcher31 = Object2({ owner: String2(), severity: Optional(Enum(Severity31)), pattern: Array2(TProblemMatcherPattern31) });
 var TProblemPath31 = Object2({
@@ -71024,11 +71026,11 @@ var TBackgroundProcess19 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType19 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType19 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType19 || {});
 var TParallelismValue19 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification19 = Object2({
@@ -71375,18 +71377,18 @@ var TCustomStatusCheck19 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration19 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow19 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow19 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow19 || {});
 var TConcurrencyPool19 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow19) });
-var LeaseState19 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState19 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState19 || {});
 var TTiming31 = Object2({
   startTimestamp: Optional(Number2()),
@@ -71609,11 +71611,11 @@ var TArchiveStorageEntitlement19 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit19 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit19 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit19 || {});
 var TTTL19 = Object2({
   value: Number2(),
@@ -71861,12 +71863,12 @@ var TConcurrencyPoolState19 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState19)
 });
-var ApprovalRequestState19 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState19 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState19 || {});
 var TApprovalRequest19 = Object2({
   id: String2(),
@@ -72010,104 +72012,104 @@ var TEvaluatedString21 = TBrandedString();
 var TDateString33 = TBrandedString();
 var TEpochSeconds21 = TBrandedNumber();
 var TScopedTaskKey21 = TBrandedString();
-var TaskType20 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType20 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType20 || {});
-var TaskResultStatus20 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus20 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus20 || {});
-var TaskResultFailedSubStatus20 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus20 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus20 || {});
-var TaskExecutionStatus20 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus20 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus20 || {});
-var TaskExecutionWaitingSubStatus20 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus20 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus20 || {});
-var TaskExecutionAbortedSubStatus20 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus20 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus20 || {});
-var TaskExecutionFinishedSubStatus20 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus20 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus20 || {});
-var TaskAttemptReason20 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason20 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason20 || {});
-var DebugSessionOrigin20 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin20 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin20 || {});
-var DebugSessionEndReason20 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason20 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason20 || {});
 var TDebugSession20 = Object2({
   id: TDebugSessionId20,
@@ -72121,62 +72123,62 @@ var TDebugSession20 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus32 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus32 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus32 || {});
-var BackgroundProcessResultFinishedSubStatus32 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus32 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus32 || {});
-var RunResultStatus20 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus20 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus20 || {});
-var RunExecutionStatus20 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus20 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus20 || {});
-var RunExecutionWaitingSubStatus20 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus20 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus20 || {});
-var RunExecutionAbortedSubStatus20 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus20 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus20 || {});
-var RunExecutionFinishedSubStatus20 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus20 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus20 || {});
-var GitClonePatchStatus20 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus20 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus20 || {});
 var TSource20 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey32 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey32 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey32 || {});
 var TExpandedEnvDescriptor20 = Object2({ value: Optional(TTemplateString21), cacheKey: Enum(EnvironmentVariableCacheKey32) });
 var TEnvMergeStrategy20 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -72192,11 +72194,11 @@ var TProblemMatcherPattern32 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity32 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity32 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity32 || {});
 var TProblemMatcher32 = Object2({ owner: String2(), severity: Optional(Enum(Severity32)), pattern: Array2(TProblemMatcherPattern32) });
 var TProblemPath32 = Object2({
@@ -72213,11 +72215,11 @@ var TBackgroundProcess20 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType20 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType20 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType20 || {});
 var TParallelismValue20 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification20 = Object2({
@@ -72569,18 +72571,18 @@ var TCustomStatusCheck20 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration20 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow20 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow20 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow20 || {});
 var TConcurrencyPool20 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow20) });
-var LeaseState20 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState20 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState20 || {});
 var TTiming32 = Object2({
   startTimestamp: Optional(Number2()),
@@ -72803,11 +72805,11 @@ var TArchiveStorageEntitlement20 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit20 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit20 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit20 || {});
 var TTTL20 = Object2({
   value: Number2(),
@@ -73056,12 +73058,12 @@ var TConcurrencyPoolState20 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState20)
 });
-var ApprovalRequestState20 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState20 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState20 || {});
 var TApprovalRequest20 = Object2({
   id: String2(),
@@ -73205,104 +73207,104 @@ var TEvaluatedString22 = TBrandedString();
 var TDateString34 = TBrandedString();
 var TEpochSeconds22 = TBrandedNumber();
 var TScopedTaskKey22 = TBrandedString();
-var TaskType21 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType21 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType21 || {});
-var TaskResultStatus21 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus21 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus21 || {});
-var TaskResultFailedSubStatus21 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus21 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus21 || {});
-var TaskExecutionStatus21 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus21 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus21 || {});
-var TaskExecutionWaitingSubStatus21 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus21 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus21 || {});
-var TaskExecutionAbortedSubStatus21 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus21 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus21 || {});
-var TaskExecutionFinishedSubStatus21 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus21 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus21 || {});
-var TaskAttemptReason21 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason21 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason21 || {});
-var DebugSessionOrigin21 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin21 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin21 || {});
-var DebugSessionEndReason21 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason21 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason21 || {});
 var TDebugSession21 = Object2({
   id: TDebugSessionId21,
@@ -73316,62 +73318,62 @@ var TDebugSession21 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus33 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus33 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus33 || {});
-var BackgroundProcessResultFinishedSubStatus33 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus33 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus33 || {});
-var RunResultStatus21 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus21 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus21 || {});
-var RunExecutionStatus21 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus21 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus21 || {});
-var RunExecutionWaitingSubStatus21 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus21 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus21 || {});
-var RunExecutionAbortedSubStatus21 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus21 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus21 || {});
-var RunExecutionFinishedSubStatus21 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus21 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus21 || {});
-var GitClonePatchStatus21 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus21 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus21 || {});
 var TSource21 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey33 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey33 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey33 || {});
 var TExpandedEnvDescriptor21 = Object2({ value: Optional(TTemplateString22), cacheKey: Enum(EnvironmentVariableCacheKey33) });
 var TEnvMergeStrategy21 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -73387,11 +73389,11 @@ var TProblemMatcherPattern33 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity33 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity33 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity33 || {});
 var TProblemMatcher33 = Object2({ owner: String2(), severity: Optional(Enum(Severity33)), pattern: Array2(TProblemMatcherPattern33) });
 var TProblemPath33 = Object2({
@@ -73408,11 +73410,11 @@ var TBackgroundProcess21 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType21 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType21 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType21 || {});
 var TParallelismValue21 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification21 = Object2({
@@ -73764,18 +73766,18 @@ var TCustomStatusCheck21 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration21 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow21 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow21 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow21 || {});
 var TConcurrencyPool21 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow21) });
-var LeaseState21 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState21 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState21 || {});
 var TTiming33 = Object2({
   startTimestamp: Optional(Number2()),
@@ -73999,11 +74001,11 @@ var TArchiveStorageEntitlement21 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit21 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit21 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit21 || {});
 var TTTL21 = Object2({
   value: Number2(),
@@ -74252,12 +74254,12 @@ var TConcurrencyPoolState21 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState21)
 });
-var ApprovalRequestState21 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState21 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState21 || {});
 var TApprovalRequest21 = Object2({
   id: String2(),
@@ -74401,104 +74403,104 @@ var TEvaluatedString23 = TBrandedString();
 var TDateString35 = TBrandedString();
 var TEpochSeconds23 = TBrandedNumber();
 var TScopedTaskKey23 = TBrandedString();
-var TaskType22 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType22 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType22 || {});
-var TaskResultStatus22 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus22 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus22 || {});
-var TaskResultFailedSubStatus22 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus22 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus22 || {});
-var TaskExecutionStatus22 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus22 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus22 || {});
-var TaskExecutionWaitingSubStatus22 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus22 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus22 || {});
-var TaskExecutionAbortedSubStatus22 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus22 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus22 || {});
-var TaskExecutionFinishedSubStatus22 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus22 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus22 || {});
-var TaskAttemptReason22 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason22 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason22 || {});
-var DebugSessionOrigin22 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin22 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin22 || {});
-var DebugSessionEndReason22 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason22 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason22 || {});
 var TDebugSession22 = Object2({
   id: TDebugSessionId22,
@@ -74512,62 +74514,62 @@ var TDebugSession22 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus34 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus34 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus34 || {});
-var BackgroundProcessResultFinishedSubStatus34 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus34 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus34 || {});
-var RunResultStatus22 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus22 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus22 || {});
-var RunExecutionStatus22 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus22 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus22 || {});
-var RunExecutionWaitingSubStatus22 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus22 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus22 || {});
-var RunExecutionAbortedSubStatus22 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus22 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus22 || {});
-var RunExecutionFinishedSubStatus22 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus22 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus22 || {});
-var GitClonePatchStatus22 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus22 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus22 || {});
 var TSource22 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey34 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey34 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey34 || {});
 var TExpandedEnvDescriptor22 = Object2({ value: Optional(TTemplateString23), cacheKey: Enum(EnvironmentVariableCacheKey34) });
 var TEnvMergeStrategy22 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -74583,11 +74585,11 @@ var TProblemMatcherPattern34 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity34 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity34 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity34 || {});
 var TProblemMatcher34 = Object2({ owner: String2(), severity: Optional(Enum(Severity34)), pattern: Array2(TProblemMatcherPattern34) });
 var TProblemPath34 = Object2({
@@ -74604,11 +74606,11 @@ var TBackgroundProcess22 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType22 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType22 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType22 || {});
 var TParallelismValue22 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification22 = Object2({
@@ -74960,18 +74962,18 @@ var TCustomStatusCheck22 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration22 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow22 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow22 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow22 || {});
 var TConcurrencyPool22 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow22) });
-var LeaseState22 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState22 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState22 || {});
 var TTiming34 = Object2({
   startTimestamp: Optional(Number2()),
@@ -75195,11 +75197,11 @@ var TArchiveStorageEntitlement22 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit22 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit22 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit22 || {});
 var TTTL22 = Object2({
   value: Number2(),
@@ -75449,12 +75451,12 @@ var TConcurrencyPoolState22 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState22)
 });
-var ApprovalRequestState22 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState22 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState22 || {});
 var TApprovalRequest22 = Object2({
   id: String2(),
@@ -75598,104 +75600,104 @@ var TEvaluatedString24 = TBrandedString();
 var TDateString36 = TBrandedString();
 var TEpochSeconds24 = TBrandedNumber();
 var TScopedTaskKey24 = TBrandedString();
-var TaskType23 = /* @__PURE__ */ ((TaskType24) => {
-  TaskType24["Command"] = "command";
-  TaskType24["AppInstance"] = "app-instance";
-  TaskType24["Leaf"] = "leaf";
-  TaskType24["EmbeddedRun"] = "embedded-run";
-  TaskType24["LocalPackage"] = "local-package";
-  TaskType24["Parallel"] = "parallel";
-  TaskType24["AmbiguousCall"] = "ambiguous-call";
-  TaskType24["AppConfig"] = "app-config";
-  return TaskType24;
+var TaskType23 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
 })(TaskType23 || {});
-var TaskResultStatus23 = /* @__PURE__ */ ((TaskResultStatus24) => {
-  TaskResultStatus24["Succeeded"] = "succeeded";
-  TaskResultStatus24["Failed"] = "failed";
-  TaskResultStatus24["NoResult"] = "no_result";
-  return TaskResultStatus24;
+var TaskResultStatus23 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
 })(TaskResultStatus23 || {});
-var TaskResultFailedSubStatus23 = /* @__PURE__ */ ((TaskResultFailedSubStatus24) => {
-  TaskResultFailedSubStatus24["ExecutionFailed"] = "execution_failed";
-  TaskResultFailedSubStatus24["Cancelled"] = "cancelled";
-  TaskResultFailedSubStatus24["TimedOut"] = "timed_out";
-  TaskResultFailedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskResultFailedSubStatus24["BackgroundProcessFailed"] = "background_process_failed";
-  TaskResultFailedSubStatus24["BeforeHookFailed"] = "before_hook_failed";
-  TaskResultFailedSubStatus24["AfterHookFailed"] = "after_hook_failed";
-  TaskResultFailedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskResultFailedSubStatus24["AppFailed"] = "app_failed";
-  TaskResultFailedSubStatus24["InternalBug"] = "internal_bug";
-  TaskResultFailedSubStatus24["UserErrorOccurred"] = "user_error_occurred";
-  TaskResultFailedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskResultFailedSubStatus24;
+var TaskResultFailedSubStatus23 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
 })(TaskResultFailedSubStatus23 || {});
-var TaskExecutionStatus23 = /* @__PURE__ */ ((TaskExecutionStatus24) => {
-  TaskExecutionStatus24["NotGenerated"] = "not_generated";
-  TaskExecutionStatus24["Waiting"] = "waiting";
-  TaskExecutionStatus24["Ready"] = "ready";
-  TaskExecutionStatus24["Running"] = "running";
-  TaskExecutionStatus24["Finished"] = "finished";
-  TaskExecutionStatus24["Aborted"] = "aborted";
-  TaskExecutionStatus24["Skipped"] = "skipped";
-  TaskExecutionStatus24["UserError"] = "user_error";
-  return TaskExecutionStatus24;
+var TaskExecutionStatus23 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
 })(TaskExecutionStatus23 || {});
-var TaskExecutionWaitingSubStatus23 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus24) => {
-  TaskExecutionWaitingSubStatus24["NotReady"] = "not_ready";
-  TaskExecutionWaitingSubStatus24["WaitingForApproval"] = "waiting_for_approval";
-  TaskExecutionWaitingSubStatus24["WaitingForApp"] = "waiting_for_app";
-  TaskExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  TaskExecutionWaitingSubStatus24["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
-  TaskExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  TaskExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionWaitingSubStatus24;
+var TaskExecutionWaitingSubStatus23 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
 })(TaskExecutionWaitingSubStatus23 || {});
-var TaskExecutionAbortedSubStatus23 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus24) => {
-  TaskExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  TaskExecutionAbortedSubStatus24["SubtasksRetried"] = "subtasks_retried";
-  TaskExecutionAbortedSubStatus24["Terminated"] = "terminated";
-  TaskExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  TaskExecutionAbortedSubStatus24["ApprovalRequestDenied"] = "approval_request_denied";
-  TaskExecutionAbortedSubStatus24["BackgroundProcessFailure"] = "background_process_failure";
-  TaskExecutionAbortedSubStatus24["BeforeHookFailure"] = "before_hook_failure";
-  TaskExecutionAbortedSubStatus24["AfterHookFailure"] = "after_hook_failure";
-  TaskExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  TaskExecutionAbortedSubStatus24["SpotInterrupted"] = "spot_interrupted";
-  TaskExecutionAbortedSubStatus24["AppFailure"] = "app_failure";
-  TaskExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionAbortedSubStatus24;
+var TaskExecutionAbortedSubStatus23 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
 })(TaskExecutionAbortedSubStatus23 || {});
-var TaskExecutionFinishedSubStatus23 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus24) => {
-  TaskExecutionFinishedSubStatus24["CacheHit"] = "cache_hit";
-  TaskExecutionFinishedSubStatus24["Executed"] = "executed";
-  TaskExecutionFinishedSubStatus24["SandboxClosed"] = "sandbox_closed";
-  TaskExecutionFinishedSubStatus24["AppStopped"] = "app_stopped";
-  TaskExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return TaskExecutionFinishedSubStatus24;
+var TaskExecutionFinishedSubStatus23 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
 })(TaskExecutionFinishedSubStatus23 || {});
-var TaskAttemptReason23 = /* @__PURE__ */ ((TaskAttemptReason24) => {
-  TaskAttemptReason24["Unknown"] = "unknown";
-  TaskAttemptReason24["Initial"] = "initial";
-  TaskAttemptReason24["Retried"] = "retried";
-  TaskAttemptReason24["SubtaskRetried"] = "subtask_retried";
-  TaskAttemptReason24["DependencyRetried"] = "dependency_retried";
-  return TaskAttemptReason24;
+var TaskAttemptReason23 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
 })(TaskAttemptReason23 || {});
-var DebugSessionOrigin23 = /* @__PURE__ */ ((DebugSessionOrigin24) => {
-  DebugSessionOrigin24["RetryStart"] = "retry-start";
-  DebugSessionOrigin24["RetryEnd"] = "retry-end";
-  DebugSessionOrigin24["RwxBreakpoint"] = "rwx-breakpoint";
-  DebugSessionOrigin24["Attached"] = "attached";
-  DebugSessionOrigin24["Legacy"] = "legacy";
-  return DebugSessionOrigin24;
+var DebugSessionOrigin23 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
 })(DebugSessionOrigin23 || {});
-var DebugSessionEndReason23 = /* @__PURE__ */ ((DebugSessionEndReason24) => {
-  DebugSessionEndReason24["Ended"] = "ended";
-  DebugSessionEndReason24["TaskCompleted"] = "task-completed";
-  DebugSessionEndReason24["TaskCancelled"] = "task-cancelled";
-  DebugSessionEndReason24["TaskTimedOut"] = "task-timed-out";
-  return DebugSessionEndReason24;
+var DebugSessionEndReason23 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
 })(DebugSessionEndReason23 || {});
 var TDebugSession23 = Object2({
   id: TDebugSessionId23,
@@ -75709,62 +75711,62 @@ var TDebugSession23 = Object2({
   maxDurationMinutes: Optional(Number2()),
   requestedByName: Optional(String2())
 });
-var BackgroundProcessResultStatus35 = /* @__PURE__ */ ((BackgroundProcessResultStatus36) => {
-  BackgroundProcessResultStatus36["Skipped"] = "skipped";
-  BackgroundProcessResultStatus36["Finished"] = "finished";
-  BackgroundProcessResultStatus36["ReadyCheckTimedOut"] = "ready_check_timed_out";
-  return BackgroundProcessResultStatus36;
+var BackgroundProcessResultStatus35 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
 })(BackgroundProcessResultStatus35 || {});
-var BackgroundProcessResultFinishedSubStatus35 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus36) => {
-  BackgroundProcessResultFinishedSubStatus36["Stopped"] = "stopped";
-  BackgroundProcessResultFinishedSubStatus36["Signaled"] = "signaled";
-  BackgroundProcessResultFinishedSubStatus36["NotApplicable"] = "not_applicable";
-  return BackgroundProcessResultFinishedSubStatus36;
+var BackgroundProcessResultFinishedSubStatus35 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
 })(BackgroundProcessResultFinishedSubStatus35 || {});
-var RunResultStatus23 = /* @__PURE__ */ ((RunResultStatus24) => {
-  RunResultStatus24["Succeeded"] = "succeeded";
-  RunResultStatus24["Failed"] = "failed";
-  RunResultStatus24["Debugged"] = "debugged";
-  RunResultStatus24["Sandboxed"] = "sandboxed";
-  RunResultStatus24["NoResult"] = "no_result";
-  return RunResultStatus24;
+var RunResultStatus23 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
 })(RunResultStatus23 || {});
-var RunExecutionStatus23 = /* @__PURE__ */ ((RunExecutionStatus24) => {
-  RunExecutionStatus24["Waiting"] = "waiting";
-  RunExecutionStatus24["InProgress"] = "in_progress";
-  RunExecutionStatus24["Finished"] = "finished";
-  RunExecutionStatus24["Aborted"] = "aborted";
-  return RunExecutionStatus24;
+var RunExecutionStatus23 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
 })(RunExecutionStatus23 || {});
-var RunExecutionWaitingSubStatus23 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus24) => {
-  RunExecutionWaitingSubStatus24["WaitingForManualStart"] = "waiting_for_manual_start";
-  RunExecutionWaitingSubStatus24["WaitingForLease"] = "waiting_for_lease";
-  RunExecutionWaitingSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionWaitingSubStatus24;
+var RunExecutionWaitingSubStatus23 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
 })(RunExecutionWaitingSubStatus23 || {});
-var RunExecutionAbortedSubStatus23 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus24) => {
-  RunExecutionAbortedSubStatus24["Cancelled"] = "cancelled";
-  RunExecutionAbortedSubStatus24["TimedOut"] = "timed_out";
-  RunExecutionAbortedSubStatus24["InternalFailure"] = "internal_failure";
-  RunExecutionAbortedSubStatus24["InitializationError"] = "initialization_error";
-  RunExecutionAbortedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionAbortedSubStatus24;
+var RunExecutionAbortedSubStatus23 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
 })(RunExecutionAbortedSubStatus23 || {});
-var RunExecutionFinishedSubStatus23 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus24) => {
-  RunExecutionFinishedSubStatus24["NotApplicable"] = "not_applicable";
-  return RunExecutionFinishedSubStatus24;
+var RunExecutionFinishedSubStatus23 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
 })(RunExecutionFinishedSubStatus23 || {});
-var GitClonePatchStatus23 = /* @__PURE__ */ ((GitClonePatchStatus24) => {
-  GitClonePatchStatus24["Pending"] = "pending";
-  GitClonePatchStatus24["Succeeded"] = "succeeded";
-  GitClonePatchStatus24["Failed"] = "failed";
-  return GitClonePatchStatus24;
+var GitClonePatchStatus23 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
 })(GitClonePatchStatus23 || {});
 var TSource23 = Object2({ definition: String2(), start: Number2(), end: Number2() });
-var EnvironmentVariableCacheKey35 = /* @__PURE__ */ ((EnvironmentVariableCacheKey36) => {
-  EnvironmentVariableCacheKey36["Included"] = "included";
-  EnvironmentVariableCacheKey36["Excluded"] = "excluded";
-  return EnvironmentVariableCacheKey36;
+var EnvironmentVariableCacheKey35 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
 })(EnvironmentVariableCacheKey35 || {});
 var TExpandedEnvDescriptor23 = Object2({ value: Optional(TTemplateString24), cacheKey: Enum(EnvironmentVariableCacheKey35) });
 var TEnvMergeStrategy23 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
@@ -75780,11 +75782,11 @@ var TProblemMatcherPattern35 = Object2({
   message: Optional(Integer()),
   loop: Optional(Boolean2())
 });
-var Severity35 = /* @__PURE__ */ ((Severity36) => {
-  Severity36["Error"] = "error";
-  Severity36["Warning"] = "warning";
-  Severity36["Info"] = "info";
-  return Severity36;
+var Severity35 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
 })(Severity35 || {});
 var TProblemMatcher35 = Object2({ owner: String2(), severity: Optional(Enum(Severity35)), pattern: Array2(TProblemMatcherPattern35) });
 var TProblemPath35 = Object2({
@@ -75801,11 +75803,11 @@ var TBackgroundProcess23 = Object2({
   after: Optional(Array2(String2())),
   terminateGracePeriodSeconds: Number2()
 });
-var ParallelismType23 = /* @__PURE__ */ ((ParallelismType24) => {
-  ParallelismType24["Matrix"] = "matrix";
-  ParallelismType24["Total"] = "total";
-  ParallelismType24["Values"] = "values";
-  return ParallelismType24;
+var ParallelismType23 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
 })(ParallelismType23 || {});
 var TParallelismValue23 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
 var TAgentSpecification23 = Object2({
@@ -76165,18 +76167,18 @@ var TCustomStatusCheck23 = Object2({
   computedDescription: Optional(String2())
 });
 var TRunToolCacheConfiguration23 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
-var OnOverflow23 = /* @__PURE__ */ ((OnOverflow24) => {
-  OnOverflow24["CancelWaiting"] = "cancel-waiting";
-  OnOverflow24["CancelRunning"] = "cancel-running";
-  OnOverflow24["Queue"] = "queue";
-  return OnOverflow24;
+var OnOverflow23 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
 })(OnOverflow23 || {});
 var TConcurrencyPool23 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow23) });
-var LeaseState23 = /* @__PURE__ */ ((LeaseState24) => {
-  LeaseState24["Requested"] = "requested";
-  LeaseState24["Acquired"] = "acquired";
-  LeaseState24["Revoked"] = "revoked";
-  return LeaseState24;
+var LeaseState23 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
 })(LeaseState23 || {});
 var TTiming35 = Object2({
   startTimestamp: Optional(Number2()),
@@ -76400,11 +76402,11 @@ var TArchiveStorageEntitlement23 = Object2({
   guaranteedScratchBytes: Number2(),
   minimumScratchBytes: Number2()
 });
-var TTLUnit23 = /* @__PURE__ */ ((TTLUnit24) => {
-  TTLUnit24["Minutes"] = "minutes";
-  TTLUnit24["Hours"] = "hours";
-  TTLUnit24["Days"] = "days";
-  return TTLUnit24;
+var TTLUnit23 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
 })(TTLUnit23 || {});
 var TTTL23 = Object2({
   value: Number2(),
@@ -76654,12 +76656,12 @@ var TConcurrencyPoolState23 = Object2({
   leaseId: Optional(String2()),
   leaseState: Enum(LeaseState23)
 });
-var ApprovalRequestState23 = /* @__PURE__ */ ((ApprovalRequestState24) => {
-  ApprovalRequestState24["Pending"] = "pending";
-  ApprovalRequestState24["Rescinded"] = "rescinded";
-  ApprovalRequestState24["Approved"] = "approved";
-  ApprovalRequestState24["Denied"] = "denied";
-  return ApprovalRequestState24;
+var ApprovalRequestState23 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
 })(ApprovalRequestState23 || {});
 var TApprovalRequest23 = Object2({
   id: String2(),
@@ -76793,9 +76795,2448 @@ var TRun23 = Object2({
   warningMessages: Array2(TUserMessage)
 });
 
+// packages/schema/persisted/versioned/v163.ts
+var ThisSchemaVersion24 = "v163" /* V163 */;
+var TTaskOrGroupId37 = TBrandedString();
+var TGraphNodeId25 = TBrandedString();
+var TDebugSessionId24 = TBrandedString({ pattern: "^[0-9a-f]{32}$" });
+var TTemplateString25 = TBrandedString();
+var TEvaluatedString25 = TBrandedString();
+var TDateString37 = TBrandedString();
+var TEpochSeconds25 = TBrandedNumber();
+var TScopedTaskKey25 = TBrandedString();
+var TaskType24 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
+})(TaskType24 || {});
+var TaskResultStatus24 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
+})(TaskResultStatus24 || {});
+var TaskResultFailedSubStatus24 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
+})(TaskResultFailedSubStatus24 || {});
+var TaskExecutionStatus24 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
+})(TaskExecutionStatus24 || {});
+var TaskExecutionWaitingSubStatus24 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
+})(TaskExecutionWaitingSubStatus24 || {});
+var TaskExecutionAbortedSubStatus24 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
+})(TaskExecutionAbortedSubStatus24 || {});
+var TaskExecutionFinishedSubStatus24 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
+})(TaskExecutionFinishedSubStatus24 || {});
+var TaskAttemptReason24 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
+})(TaskAttemptReason24 || {});
+var DebugSessionOrigin24 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
+})(DebugSessionOrigin24 || {});
+var DebugSessionEndReason24 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
+})(DebugSessionEndReason24 || {});
+var TDebugSession24 = Object2({
+  id: TDebugSessionId24,
+  name: Optional(String2()),
+  origin: Enum(DebugSessionOrigin24),
+  requestedAt: TDateString37,
+  readyAt: Optional(TDateString37),
+  startedAt: Optional(TDateString37),
+  endedAt: Optional(TDateString37),
+  endReason: Optional(Enum(DebugSessionEndReason24)),
+  maxDurationMinutes: Optional(Number2()),
+  requestedByName: Optional(String2())
+});
+var BackgroundProcessResultStatus36 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
+})(BackgroundProcessResultStatus36 || {});
+var BackgroundProcessResultFinishedSubStatus36 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
+})(BackgroundProcessResultFinishedSubStatus36 || {});
+var RunResultStatus24 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
+})(RunResultStatus24 || {});
+var RunExecutionStatus24 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
+})(RunExecutionStatus24 || {});
+var RunExecutionWaitingSubStatus24 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
+})(RunExecutionWaitingSubStatus24 || {});
+var RunExecutionAbortedSubStatus24 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
+})(RunExecutionAbortedSubStatus24 || {});
+var RunExecutionFinishedSubStatus24 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
+})(RunExecutionFinishedSubStatus24 || {});
+var GitClonePatchStatus24 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
+})(GitClonePatchStatus24 || {});
+var TSource24 = Object2({ definition: String2(), start: Number2(), end: Number2() });
+var EnvironmentVariableCacheKey36 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
+})(EnvironmentVariableCacheKey36 || {});
+var TExpandedEnvDescriptor24 = Object2({ value: Optional(TTemplateString25), cacheKey: Enum(EnvironmentVariableCacheKey36) });
+var TEnvMergeStrategy24 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
+var TTestResultsPath36 = Object2({ path: String2(), options: Optional(Object2({ framework: String2(), language: String2() })) });
+var TProblemMatcherPattern36 = Object2({
+  regexp: String2(),
+  file: Optional(Integer()),
+  fromPath: Optional(Integer()),
+  line: Optional(Integer()),
+  column: Optional(Integer()),
+  severity: Optional(Integer()),
+  code: Optional(Integer()),
+  message: Optional(Integer()),
+  loop: Optional(Boolean2())
+});
+var Severity36 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
+})(Severity36 || {});
+var TProblemMatcher36 = Object2({ owner: String2(), severity: Optional(Enum(Severity36)), pattern: Array2(TProblemMatcherPattern36) });
+var TProblemPath36 = Object2({
+  format: TLiteralUnion(["auto", "problem-json", "github-annotation-json", "github-annotations-action-json"]),
+  path: String2()
+});
+var TArtifactPath24 = Object2({ key: String2(), path: TTemplateString25 });
+var TResolvedArtifactPath24 = Object2({ key: String2(), path: String2() });
+var TExpandedReadyCheck24 = Object2({ run: TTemplateString25, timeoutSeconds: Number2(), timeoutUserConfigured: Boolean2() });
+var TBackgroundProcess24 = Object2({
+  key: String2(),
+  command: TTemplateString25,
+  readyCheck: Optional(TExpandedReadyCheck24),
+  after: Optional(Array2(String2())),
+  terminateGracePeriodSeconds: Number2()
+});
+var ParallelismType24 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
+})(ParallelismType24 || {});
+var TParallelismValue24 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
+var TAgentSpecification24 = Object2({
+  cpus: Optional(TTemplateString25),
+  memory: Optional(TTemplateString25),
+  disk: Object2({ size: Optional(TTemplateString25) }),
+  gpu: Optional(TTemplateString25),
+  staticIps: Optional(TTemplateString25),
+  tmpfs: Optional(Boolean2()),
+  placement: Optional(TLiteralUnion(["spot", "standard"])),
+  ipv4: Optional(TTemplateString25),
+  ipv6: Optional(TTemplateString25),
+  nestedVirtualization: Optional(TTemplateString25),
+  selfHosted: Optional(TTemplateString25)
+});
+var TMacosSpecification8 = Object2({
+  version: String2(),
+  cpus: TTemplateString25,
+  memory: TTemplateString25
+});
+var TResolvedMacosSpecification6 = Object2({
+  version: String2(),
+  virtualCpu: Number2(),
+  memoryMegabytes: Number2()
+});
+var TResolvedAgentSpecification24 = Object2({
+  cpus: Number2(),
+  memoryBytes: Number2(),
+  diskSizeGigabytes: Number2(),
+  gpu: Union([Literal(false), String2()]),
+  subnetDefaultRoutes: Optional(Record(String2(), String2())),
+  // Preserve explicit opt-outs through run/package defaults and persistence.
+  staticIpsDisabled: Optional(Literal(true)),
+  tmpfs: Optional(Boolean2()),
+  placement: TLiteralUnion(["spot", "standard"]),
+  architecture: String2(),
+  ipv4: Optional(Boolean2()),
+  ipv6: Optional(Boolean2()),
+  nestedVirtualization: Boolean2(),
+  // Legacy persisted label. Never treat it as a runner UUID or as RWX hosted.
+  selfHosted: Optional(String2()),
+  selfHostedRunnerId: Optional(String2())
+});
+var TPackageOutputs24 = Object2({
+  values: Optional(Record(String2(), TTemplateString25)),
+  valuesFrom: Optional(Array2(String2()))
+});
+var TFilterDescriptor24 = Object2({ path: TTemplateString25, cacheKey: Union([Literal("included"), Literal("excluded")]) });
+var TResolvedFilterDescriptor24 = Object2({ path: String2(), cacheKey: Union([Literal("included"), Literal("excluded")]) });
+var TFilterSet24 = Union([TTemplateString25, Array2(Union([TTemplateString25, TFilterDescriptor24]))]);
+var TInputFilesystemFilter24 = Object2({
+  workspace: Optional(TFilterSet24),
+  artifacts: Optional(Record(TTemplateString25, TFilterSet24))
+});
+var TOutputFilesystemFilter24 = Object2({
+  workspace: Optional(Array2(TTemplateString25)),
+  system: Optional(Array2(TTemplateString25))
+});
+var TResolvedOutputFilesystemFilter9 = Object2({
+  workspace: Optional(Array2(String2())),
+  system: Optional(Array2(String2()))
+});
+var TCacheConfiguration24 = Object2({
+  enabled: TTemplateString25,
+  ttl: Optional(TTemplateString25)
+});
+var TAppConfig24 = Object2({
+  endpoint: TTemplateString25,
+  port: TTemplateString25,
+  startTimeout: TTemplateString25,
+  idleTimeout: TTemplateString25,
+  public: Boolean2()
+});
+var TTaskDefinitionWithoutParallel24 = Object2({
+  key: String2(),
+  scope: Array2(String2()),
+  agentSpecification: Optional(TAgentSpecification24),
+  type: Optional(Enum(TaskType24)),
+  after: Optional(TTemplateString25),
+  if: Optional(TTemplateString25),
+  source: Optional(TSource24),
+  cacheConfiguration: TCacheConfiguration24,
+  docker: Optional(TTemplateString25),
+  dependencyStandardKeys: Optional(Array2(String2())),
+  command: Optional(TTemplateString25),
+  appConfig: Optional(TAppConfig24),
+  filter: Optional(TInputFilesystemFilter24),
+  backgroundProcesses: Optional(Array2(TBackgroundProcess24)),
+  toolCache: Optional(TTemplateString25),
+  envInheritFromTasks: Optional(Array2(String2())),
+  envVars: Optional(Record(String2(), TExpandedEnvDescriptor24)),
+  envMerge: Optional(Array2(TEnvMergeStrategy24)),
+  timeout: Optional(TTemplateString25),
+  healthTimeout: Optional(TTemplateString25),
+  logRetention: Optional(TTemplateString25),
+  terminateGracePeriodSeconds: Optional(Number2()),
+  macos: Optional(TMacosSpecification8),
+  successExitCodes: Optional(Array2(Number2())),
+  testResultsPaths: Optional(Array2(TTestResultsPath36)),
+  artifactPaths: Optional(Array2(TArtifactPath24)),
+  problemMatchers: Optional(Array2(TProblemMatcher36)),
+  problemPaths: Optional(Array2(TProblemPath36)),
+  parallelismType: Optional(Enum(ParallelismType24)),
+  parallelismValue: Optional(TParallelismValue24),
+  package: Optional(TTemplateString25),
+  parameters: Optional(Record(String2(), TTemplateString25)),
+  ambiguousCallTemplate: Optional(TTemplateString25),
+  embeddedRunDefinitionTemplate: Optional(TTemplateString25),
+  embeddedRunDefinitionMintDirPath: Optional(String2()),
+  embeddedRunDefinitionFromRun: Optional(Boolean2()),
+  embeddedRunDefinitionTargets: Optional(Array2(String2())),
+  embeddedRunDefinitionInheritInit: Optional(Boolean2()),
+  localPackageDefinitionTemplate: Optional(TTemplateString25),
+  localPackageDefinitionMintDirPath: Optional(String2()),
+  // Set on leaf tasks when the called package spec resolves: true only when the package
+  // uses `packageSchemaVersion` 1, whose tasks inherit every dependency of the call and
+  // cannot use `package.use`. Any other version gets the local-package `package.use`
+  // semantics. The package's tasks carry nothing themselves; they look this up on their
+  // parent leaf call. The v135 migration marks every persisted leaf call as v1 because
+  // everything persisted before v135 predates v2 packages.
+  isV1PublicPackage: Optional(Boolean2()),
+  warningMessages: Array2(TUserMessage),
+  deduplicateOutputFilesystem: Optional(TTemplateString25),
+  outputFilesystemFilter: Optional(TOutputFilesystemFilter24),
+  bootstrapping: Optional(Boolean2()),
+  baseTask: Optional(Boolean2()),
+  // The task's `start`, which must evaluate to `manually` or `automatically`. A task which evaluates to `manually`
+  // waits for someone to start it once it is otherwise ready.
+  start: Optional(TTemplateString25),
+  automaticRetries: Optional(
+    Object2({
+      count: TTemplateString25,
+      if: Optional(TTemplateString25),
+      action: Optional(TTemplateString25)
+    })
+  ),
+  autoCancel: TTemplateString25
+});
+var TCrossRunSource24 = Union([String2(), Object2({ crossRunIdentifier: String2(), artifactKey: String2() })]);
+var TCrossRunIdentityComponents24 = Object2({
+  ownerScope: String2(),
+  crossRunSource: TCrossRunSource24,
+  relativeScopedKey: String2()
+});
+var TOtelSpanStringArrayValue33 = Array2(Union([String2(), Null()]));
+var TOtelSpanNumberArrayValue33 = Array2(Union([Number2(), Null()]));
+var TOtelSpanBooleanArrayValue33 = Array2(Union([Boolean2(), Null()]));
+var TOtelSpanAttributeValue33 = Union([
+  String2(),
+  Number2(),
+  Boolean2(),
+  TOtelSpanStringArrayValue33,
+  TOtelSpanNumberArrayValue33,
+  TOtelSpanBooleanArrayValue33
+]);
+var TOtelSpanAttributeValues33 = Record(String2(), TOtelSpanAttributeValue33);
+var TTaskDefinition24 = Composite([
+  TTaskDefinitionWithoutParallel24,
+  Object2({
+    parallelTemplateDefinition: Optional(TTaskDefinitionWithoutParallel24),
+    parallelKey: Optional(TTemplateString25),
+    parallelTasksLimit: Optional(Union([Number2(), Null()])),
+    parallelismMatrix: Optional(Record(String2(), Union([Array2(TTemplateString25), TTemplateString25]))),
+    parallelismValues: Optional(Union([Array2(Record(String2(), TTemplateString25)), TTemplateString25])),
+    parallelismTotal: Optional(TTemplateString25)
+  })
+]);
+var TAppInstanceDefinition13 = Composite([TTaskDefinitionWithoutParallel24, Object2({ type: Literal("app-instance" /* AppInstance */) })]);
+var TArchivedLayerWithManifest4 = Object2({
+  layerId: String2(),
+  layerSizeBytes: Number2(),
+  estimatedDiskUsageBytes: Optional(Number2()),
+  layerSha256: String2(),
+  layerKind: Union([
+    Literal("output"),
+    Literal("whiteout"),
+    Literal("tool-cache"),
+    Literal("base"),
+    Literal("base-image"),
+    Literal("docker"),
+    Literal("docker-tool-cache")
+  ]),
+  groupingKey: String2(),
+  manifestId: String2(),
+  manifestCliVersion: String2(),
+  manifestFileName: String2(),
+  manifestSizeBytes: Number2(),
+  associatedWithTaskId: TTaskOrGroupId37,
+  associatedWithTaskKey: String2()
+});
+var TLayerWithManifest36 = Union([
+  TArchivedLayerWithManifest4,
+  Object2({
+    ...TArchivedLayerWithManifest4.properties,
+    layerKind: Literal("whiteout"),
+    layerSha256: Optional(String2())
+  })
+]);
+var TSanitizedResolutionContext24 = Union([String2(), Record(String2(), Any())]);
+var TUsedSecret24 = Object2({
+  vaultId: String2(),
+  secretName: String2()
+});
+var TParameterBinding19 = Recursive(
+  (Binding) => Object2({
+    // Literal parts are never parsed as expressions, including evaluated caller inputs.
+    parts: Array2(Union([String2(), Object2({ expression: TTemplateString25 })])),
+    references: Record(
+      String2(),
+      Union([
+        Object2({ kind: Literal("parameter"), binding: Binding }),
+        Object2({ kind: Literal("github-token"), runId: String2(), accountName: Optional(String2()) }),
+        Object2({ kind: Literal("origin-token"), runId: String2(), owner: Optional(String2()) }),
+        Object2({ kind: Literal("entire-token"), runId: String2(), owner: Optional(String2()), repository: Optional(String2()) }),
+        Object2({
+          kind: Literal("oidc-token"),
+          runId: String2(),
+          taskId: String2(),
+          vaultId: String2(),
+          vaultName: String2(),
+          tokenName: String2(),
+          audience: String2(),
+          property: Optional(Literal("path"))
+        }),
+        Object2({
+          kind: Literal("app-url"),
+          url: String2(),
+          publicApp: Boolean2(),
+          runId: Optional(String2()),
+          taskId: Optional(String2()),
+          cacheKey: Optional(String2())
+        })
+      ])
+    ),
+    sensitiveValues: Array2(String2()),
+    usedSecrets: Array2(TUsedSecret24)
+  }),
+  { $id: "ParameterBinding" }
+);
+var TResolvedBackgroundProcess24 = Object2({
+  id: String2(),
+  logsId: String2(),
+  key: String2(),
+  command: TEvaluatedString25,
+  readyCheck: Optional(
+    Object2({
+      run: TEvaluatedString25,
+      timeoutSeconds: Number2(),
+      timeoutUserConfigured: Boolean2(),
+      logsId: Optional(String2())
+    })
+  ),
+  after: Array2(String2()),
+  terminateGracePeriodSeconds: Number2()
+});
+var TBackgroundProcessResult36 = Object2({
+  key: String2(),
+  id: String2(),
+  logsId: String2(),
+  resultStatus: Enum(BackgroundProcessResultStatus36),
+  resultFinishedSubStatus: Enum(BackgroundProcessResultFinishedSubStatus36),
+  startedAt: Optional(TDateString37),
+  completedAt: Optional(TDateString37),
+  exitCode: Optional(Number2()),
+  signal: Optional(String2()),
+  readyCheckLogsId: Optional(String2())
+});
+var TProblem36 = Object2({
+  owner: String2(),
+  message: String2(),
+  severity: Enum(Severity36),
+  code: Optional(String2()),
+  file: Optional(String2()),
+  fromPath: Optional(String2()),
+  line: Optional(Integer()),
+  column: Optional(Integer()),
+  end_line: Optional(Integer()),
+  end_column: Optional(Integer())
+});
+var TTestResultsSummary36 = Object2({
+  status: Union([
+    Object2({ kind: Literal("canceled") }),
+    Object2({ kind: Literal("failed") }),
+    Object2({ kind: Literal("successful") }),
+    Object2({ kind: Literal("timedOut") })
+  ]),
+  tests: Number2(),
+  otherErrors: Number2(),
+  retries: Number2(),
+  canceled: Number2(),
+  failed: Number2(),
+  pended: Number2(),
+  quarantined: Number2(),
+  skipped: Number2(),
+  successful: Number2(),
+  timedOut: Number2(),
+  todo: Number2(),
+  flaky: Optional(Number2())
+});
+var TTestResults36 = Object2({
+  type: TLiteralUnion(["rwx_v1_json", "opaque_blob", "error"]),
+  originalPath: String2(),
+  outputBlobId: Optional(String2()),
+  summary: Optional(TTestResultsSummary36),
+  artifactOutputBlobIds: Optional(Array2(String2())),
+  errorMessage: Optional(String2())
+});
+var TOutputBlob36 = Object2({
+  kind: TLiteralUnion(["file", "directory", "does-not-exist"]),
+  key: String2(),
+  originalPath: String2(),
+  outputBlobId: Union([String2(), Null()]),
+  sizeInBytes: Number2({ minimum: 0 })
+});
+var TArtifactManifest36 = Object2({
+  id: String2(),
+  cliVersion: String2(),
+  fileName: String2(),
+  sizeInBytes: Number2()
+});
+var TArtifact36 = Composite([
+  TOutputBlob36,
+  Object2({
+    estimatedDiskUsageBytes: Optional(Number2()),
+    manifest: Union([TArtifactManifest36, Null()])
+  })
+]);
+var TReferencedArtifact24 = Object2({
+  kind: TLiteralUnion(["parallel", "file", "directory", "does-not-exist"]),
+  outputBlobId: Union([String2(), Null()]),
+  manifest: Optional(TArtifactManifest36),
+  filterManifest: Optional(TArtifactManifest36),
+  path: String2(),
+  scopedTaskKey: String2(),
+  key: String2(),
+  filter: Optional(Array2(TResolvedFilterDescriptor24)),
+  subtaskArtifacts: Optional(
+    Array2(
+      Object2({
+        kind: TLiteralUnion(["file", "directory", "does-not-exist"]),
+        outputBlobId: Union([String2(), Null()]),
+        manifest: Optional(TArtifactManifest36),
+        filterManifest: Optional(TArtifactManifest36),
+        path: String2(),
+        scopedTaskKey: String2(),
+        key: String2(),
+        filter: Optional(Array2(TResolvedFilterDescriptor24))
+      })
+    )
+  )
+});
+var TDefaultStatusCheck24 = Object2({
+  enabled: Boolean2(),
+  name: Optional(String2()),
+  startManuallyBehavior: Union([Literal("succeeded"), Literal("waiting")])
+});
+var TCustomStatusCheck24 = Object2({
+  tasks: Array2(String2()),
+  name: Optional(String2()),
+  status: Union([Literal("success"), Literal("failure"), Literal("pending")]),
+  computedDescription: Optional(String2())
+});
+var TRunToolCacheConfiguration24 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
+var OnOverflow24 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
+})(OnOverflow24 || {});
+var TConcurrencyPool24 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow24) });
+var LeaseState24 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
+})(LeaseState24 || {});
+var TTiming36 = Object2({
+  startTimestamp: Optional(Number2()),
+  finishTimestamp: Optional(Number2())
+});
+var TTimestamps36 = Object2({
+  // backgroundProcesses contains 1 entry for each background process in the task. If the background process does not have a ready check then `healthyTimestamp` will be undefined. If the background process exits early then `shutdown` will be undefined.
+  backgroundProcesses: Optional(
+    Array2(
+      Object2({
+        backgroundProcessId: String2(),
+        initializationTimestamp: Optional(Number2()),
+        healthyTimestamp: Optional(Number2()),
+        shutdown: Optional(TTiming36)
+      })
+    )
+  ),
+  // taskSetup encompasses all of the time on an agent before a task begins executing background processes and commands in its container.
+  taskSetup: Optional(TTiming36),
+  // containerSetup encompasses just the time it takes to build and start the container.
+  containerSetup: Optional(TTiming36),
+  // layersSetup encompasses all the time it takes to ensure all the layers needed for the task (including the base layer) are on the agent.
+  layersSetup: Optional(
+    Object2({
+      ...TTiming36.properties,
+      pulledSizeBytes: Optional(Number2())
+    })
+  ),
+  // taskExecution encompasses all the time running background processes and the command in the container.
+  taskExecution: Optional(TTiming36),
+  // backgroundProcessesInitialization encompasses just the time to start and verify the readiness of all background processes.
+  backgroundProcessesInitialization: Optional(TTiming36),
+  // commandExecution encompasses just the time to run the task's command in the container.
+  commandExecution: Optional(TTiming36),
+  // taskTeardown encompasses all of the time on an agent after a task finishes execution.
+  taskTeardown: Optional(TTiming36),
+  // backgroundProcessesTeardown encompasses just the time to stop all background processes.
+  backgroundProcessesTeardown: Optional(TTiming36),
+  // containerTeardown encompasses just the time to clean up the container and stop it.
+  containerTeardown: Optional(TTiming36),
+  // outputs encompasses the time to upload the layer and manifest produced by the task.
+  outputs: Optional(
+    Object2({
+      layerSizeBytes: Optional(Number2()),
+      layerUpload: Optional(TTiming36),
+      manifestSizeBytes: Optional(Number2()),
+      manifestUpload: Optional(TTiming36)
+    })
+  ),
+  // dockerLayerUpload encompasses the time it takes to persist the docker layer to S3.
+  dockerLayerUpload: Optional(
+    Object2({
+      ...TTiming36.properties,
+      pushedSizeBytes: Optional(Number2())
+    })
+  )
+});
+var TNetworkTraffic24 = Object2({
+  local: Object2({ ingress: Number2(), egress: Number2() }),
+  regional: Object2({ ingress: Number2(), egress: Number2() }),
+  aws: Object2({ ingress: Number2(), egress: Number2() }),
+  public: Object2({ ingress: Number2(), egress: Number2() })
+});
+var TTaskMetricsSample24 = Object2({
+  timestamp: TDateString37,
+  cpu: Object2({
+    usagePercent: Number2(),
+    userPercent: Number2(),
+    systemPercent: Number2()
+  }),
+  memory: Object2({
+    usedBytes: Number2(),
+    freeBytes: Number2(),
+    cacheBytes: Number2(),
+    anonBytes: Number2(),
+    kernelBytes: Number2(),
+    swapBytes: Number2(),
+    limitBytes: Number2()
+  }),
+  disk: Object2({
+    readBytes: Number2(),
+    writeBytes: Number2(),
+    readOps: Number2(),
+    writeOps: Number2()
+  }),
+  network: Object2({
+    ingressBytes: Number2(),
+    egressBytes: Number2(),
+    ingressPackets: Number2(),
+    egressPackets: Number2()
+  })
+});
+var TTaskMetrics24 = Object2({
+  samples: Array2(TTaskMetricsSample24),
+  summary: Optional(
+    Object2({
+      observationCount: Integer({ minimum: 1 }),
+      coverageMilliseconds: Integer({ minimum: 0 }),
+      cpuUsagePercent: Object2({
+        mean: Number2({ minimum: 0, maximum: 100 }),
+        max: Number2({ minimum: 0, maximum: 100 }),
+        p50: Number2({ minimum: 0, maximum: 100 }),
+        p95: Number2({ minimum: 0, maximum: 100 }),
+        p99: Number2({ minimum: 0, maximum: 100 })
+      }),
+      memoryUsedBytes: Object2({
+        mean: Integer({ minimum: 0 }),
+        max: Integer({ minimum: 0 }),
+        p50: Integer({ minimum: 0 }),
+        p95: Integer({ minimum: 0 }),
+        p99: Integer({ minimum: 0 })
+      })
+    })
+  )
+});
+var TOutputImageConfig24 = Object2({
+  user: Optional(String2()),
+  shell: Optional(String2()),
+  command: Optional(Union([String2(), Array2(String2()), Null()])),
+  entrypoint: Optional(Union([String2(), Array2(String2()), Null()])),
+  labels: Optional(Array2(Object2({ key: String2(), value: String2() }))),
+  os: Optional(String2()),
+  workspace: Optional(String2())
+});
+var TResolvedImageConfig24 = Object2({
+  user: Optional(String2()),
+  shell: Optional(String2()),
+  command: Optional(Union([String2(), Array2(String2()), Null()])),
+  entrypoint: Optional(Union([String2(), Array2(String2()), Null()])),
+  labels: Optional(Array2(Object2({ key: String2(), value: String2() }))),
+  os: Optional(String2()),
+  workspace: String2()
+});
+var TResolvedAppConfig24 = Object2({
+  endpoint: TEvaluatedString25,
+  port: Number2(),
+  startTimeoutSeconds: Number2(),
+  idleTimeoutSeconds: Number2(),
+  public: Boolean2()
+});
+var TResolvedOidcTokenGrant24 = Object2({
+  id: String2(),
+  vaultId: String2(),
+  vaultName: String2(),
+  tokenName: String2(),
+  audience: String2(),
+  path: String2()
+});
+var TRetryAction36 = Object2({
+  key: String2(),
+  label: String2(),
+  description: Optional(String2()),
+  env: Array2(
+    Object2({
+      key: String2(),
+      value: String2()
+    })
+  ),
+  data: Optional(TArtifact36)
+});
+var TBaseLayer24 = Object2({
+  os: String2(),
+  tag: String2(),
+  arch: TLiteralUnion(["x86_64", "arm64"]),
+  layerId: String2(),
+  layerFile: String2(),
+  layerSizeBytes: Number2(),
+  // Older persisted runs reference prebuilt layers without manifests.
+  manifestId: Optional(String2()),
+  manifestCliVersion: Optional(String2()),
+  manifestFileName: Optional(String2()),
+  manifestSizeBytes: Optional(Number2()),
+  estimatedDiskUsageBytes: Optional(Number2()),
+  user: Object2({
+    name: String2()
+  })
+});
+var TResolvedBaseRunConfig24 = Object2({
+  definitionPath: String2(),
+  target: String2(),
+  inheritInit: Boolean2(),
+  parameters: Optional(Record(String2(), String2()))
+});
+var TResolvedBaseConfig24 = Object2({
+  image: Optional(String2()),
+  config: Optional(String2()),
+  baseRun: Optional(TResolvedBaseRunConfig24),
+  prebuiltLayer: TBaseLayer24,
+  bootstrappingKeys: Optional(Array2(String2())),
+  scratch: Boolean2()
+});
+var TExportedImageConfig28 = Object2({
+  user: Optional(String2()),
+  env: Optional(Array2(String2())),
+  entrypoint: Optional(Array2(String2())),
+  cmd: Optional(Array2(String2())),
+  workingDir: Optional(String2()),
+  shell: Optional(Array2(String2())),
+  labels: Optional(Record(String2(), String2()))
+});
+var TExportedImageLayer28 = Object2({
+  layer: TLayerWithManifest36,
+  sourceDiffId: String2(),
+  cacheKey: String2(),
+  reused: Boolean2()
+});
+var TExportedImage28 = Object2({
+  identity: String2(),
+  sourceKind: TLiteralUnion(["local-docker", "registry"]),
+  requestedReference: String2(),
+  resolvedReference: String2(),
+  os: String2(),
+  architecture: String2(),
+  config: TExportedImageConfig28,
+  layers: Array2(TExportedImageLayer28)
+});
+var TArchiveStorageEntitlement24 = Object2({
+  sizingVersion: Union([Literal("archive-sum-v1"), Literal("estimated-disk-usage-v2")]),
+  executionDiskBytes: Number2(),
+  inputEntitlementBytes: Number2(),
+  guaranteedScratchBytes: Number2(),
+  minimumScratchBytes: Number2()
+});
+var TTLUnit24 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
+})(TTLUnit24 || {});
+var TTTL24 = Object2({
+  value: Number2(),
+  unit: Enum(TTLUnit24)
+});
+var TResolvedWriteCacheConfiguration24 = Union([
+  Object2({
+    enabled: Literal(true),
+    ttl: Union([TTTL24, Null()])
+  }),
+  Object2({
+    enabled: Literal(false),
+    ttl: Null()
+  })
+]);
+var TResolvedReadCacheConfiguration24 = Object2({
+  enabled: Boolean2()
+});
+var TPackageIdentifierType24 = Union([Literal("nameAndVersion"), Literal("digest")]);
+var TDigestPackageIdentifier24 = Object2({
+  type: Literal("digest"),
+  name: Optional(String2()),
+  version: Optional(String2()),
+  digest: String2()
+});
+var TNameAndVersionPackageIdentifier24 = Object2({
+  type: Literal("nameAndVersion"),
+  name: String2(),
+  version: String2(),
+  digest: String2()
+});
+var TPackageIdentifier24 = Union([TDigestPackageIdentifier24, TNameAndVersionPackageIdentifier24]);
+var TTip36 = Object2({
+  key: String2(),
+  details: TUserMessage
+});
+var TRetryCategory24 = TLiteralUnion(["user-initiated", "automatic", "spot-interruption", "setup-failure"]);
+var TResolvedEmbeddedRunData24 = Object2({
+  toolCacheConfiguration: Optional(TRunToolCacheConfiguration24),
+  baseConfig: TResolvedBaseConfig24,
+  crossRunSource: Optional(TCrossRunSource24),
+  defaultAgentSpecification: TResolvedAgentSpecification24,
+  defaultLogRetentionDays: Optional(Number2())
+});
+var TResolvedLocalPackageData24 = Object2({
+  toolCacheConfiguration: Optional(TRunToolCacheConfiguration24),
+  crossRunSource: Optional(TCrossRunSource24),
+  defaultAgentSpecification: Optional(TResolvedAgentSpecification24),
+  defaultLogRetentionDays: Optional(Number2())
+});
+var TTask24 = Object2({
+  schemaVersion: Literal(ThisSchemaVersion24),
+  taskId: TTaskOrGroupId37,
+  runId: String2(),
+  graphNodeId: Optional(TGraphNodeId25),
+  generatorTaskId: Optional(TTaskOrGroupId37),
+  definition: TTaskDefinition24,
+  eventNumber: Number2(),
+  executionStatus: Enum(TaskExecutionStatus24),
+  executionAbortedSubStatus: Enum(TaskExecutionAbortedSubStatus24),
+  executionFinishedSubStatus: Enum(TaskExecutionFinishedSubStatus24),
+  executionWaitingSubStatus: Enum(TaskExecutionWaitingSubStatus24),
+  resultStatus: Enum(TaskResultStatus24),
+  resultFailedSubStatus: Enum(TaskResultFailedSubStatus24),
+  sortOrderInRun: Number2(),
+  attemptNumber: Number2(),
+  attemptReason: Optional(Enum(TaskAttemptReason24)),
+  attemptCounts: Record(TRetryCategory24, Number2()),
+  resolvedAt: Optional(TDateString37),
+  agentId: Optional(String2()),
+  startedAt: Optional(TDateString37),
+  debugReadyAt: Optional(TDateString37),
+  debugStartedAt: Optional(TDateString37),
+  debugEndedAt: Optional(TDateString37),
+  debugSessions: Optional(Array2(TDebugSession24)),
+  debugAttachmentClosedAt: Optional(TDateString37),
+  sandboxReadyAt: Optional(TDateString37),
+  sandboxStartedAt: Optional(TDateString37),
+  sandboxEndedAt: Optional(TDateString37),
+  cancellationRequestedAt: Optional(TDateString37),
+  cancellationReasonMessages: Optional(Array2(TUserMessage)),
+  appStopRequestedAt: Optional(TDateString37),
+  completedAt: Optional(TDateString37),
+  cancelledAt: Optional(TDateString37),
+  concurrencyPool: Optional(TConcurrencyPool24),
+  waitingForApprovalOnVaultIds: Optional(Array2(String2())),
+  manuallyStartedAt: Optional(TDateString37),
+  manuallyStartedByName: Optional(String2()),
+  // Data after resolving
+  cacheKey: Optional(String2()),
+  serializedCacheKeyComponents: Optional(String2()),
+  resolvedBootstrapLayer: Optional(TBaseLayer24),
+  parallelGroupCacheKey: Optional(String2()),
+  logsId: Optional(String2()),
+  resolutionContext: Optional(TSanitizedResolutionContext24),
+  usedSecrets: Optional(Array2(TUsedSecret24)),
+  resolvedToolCache: Optional(String2()),
+  resolvedWriteCacheConfiguration: Optional(TResolvedWriteCacheConfiguration24),
+  resolvedReadCacheConfiguration: Optional(TResolvedReadCacheConfiguration24),
+  resolvedPreserveDockerData: Optional(Boolean2()),
+  resolvedUseDocker: Optional(Boolean2()),
+  resolvedEnv: Optional(Record(String2(), Object2({ value: TEvaluatedString25, cacheKey: Enum(EnvironmentVariableCacheKey36) }))),
+  resolvedCommand: Optional(TEvaluatedString25),
+  resolvedBackgroundProcesses: Optional(Array2(TResolvedBackgroundProcess24)),
+  resolvedWithinLeaf: Optional(Object2({ digest: String2(), downloadUrl: String2() })),
+  resolvedReferencedArtifacts: Optional(Array2(TReferencedArtifact24)),
+  artifactFilterManifests: Optional(
+    Array2(
+      Object2({
+        path: String2(),
+        whiteoutEntryCount: Integer({ minimum: 0 }),
+        whiteoutManifestBase64: Optional(String2())
+      })
+    )
+  ),
+  toolCacheLayers: Optional(Array2(TLayerWithManifest36)),
+  previousDockerLayers: Optional(Array2(TLayerWithManifest36)),
+  resolvedImageConfig: Optional(TResolvedImageConfig24),
+  filesystemLayers: Optional(Array2(TLayerWithManifest36)),
+  resolvedParameters: Optional(Record(String2(), TEvaluatedString25)),
+  resolvedParameterBindings: Optional(Record(String2(), TParameterBinding19)),
+  resolvedRun: Optional(TResolvedEmbeddedRunData24),
+  resolvedLocalPackage: Optional(TResolvedLocalPackageData24),
+  resolvedAutomaticRetries: Optional(Number2()),
+  resolvedAutomaticRetryAction: Optional(String2()),
+  resolvedAgentSpecification: Optional(TResolvedAgentSpecification24),
+  resolvedMacosSpecification: Optional(TResolvedMacosSpecification6),
+  resolvedArchiveStorageEntitlement: Optional(TArchiveStorageEntitlement24),
+  accessedVaultIds: Optional(Array2(String2())),
+  resolvedArtifactPaths: Optional(Array2(TResolvedArtifactPath24)),
+  resolvedDeduplicateOutputFilesystem: Optional(Boolean2()),
+  resolvedOutputFilesystemFilter: Optional(TResolvedOutputFilesystemFilter9),
+  resolvedCollectExportedImage: Optional(Boolean2()),
+  resolvedWorkspaceFilter: Optional(Array2(TResolvedFilterDescriptor24)),
+  resolvedOidcTokenGrants: Optional(Array2(TResolvedOidcTokenGrant24)),
+  cacheHit: Optional(Boolean2()),
+  terminated: Optional(Boolean2()),
+  timedOut: Optional(Boolean2()),
+  timedOutMessages: Optional(Array2(TUserMessage)),
+  skipReasonMessages: Optional(Array2(TUserMessage)),
+  userErrorMessages: Optional(Array2(TUserMessage)),
+  approximateLogBytes: Optional(Number2()),
+  timings: Optional(Record(String2(), Number2())),
+  wroteToCache: Optional(Boolean2()),
+  exitCode: Optional(Number2()),
+  exitCodeSuccess: Optional(Boolean2()),
+  signal: Optional(String2()),
+  cacheHitFromTaskId: Optional(String2()),
+  backgroundProcessResults: Optional(Array2(TBackgroundProcessResult36)),
+  whiteoutLayer: Optional(TLayerWithManifest36),
+  outputLayers: Optional(Array2(TLayerWithManifest36)),
+  outputImageConfig: Optional(TOutputImageConfig24),
+  environmentVariables: Optional(Array2(Object2({ name: String2(), value: String2(), cacheKey: Enum(EnvironmentVariableCacheKey36) }))),
+  values: Optional(Array2(Object2({ name: String2(), value: String2() }))),
+  otelSpanAttributes: Optional(Array2(Object2({ name: String2(), value: TOtelSpanAttributeValue33 }))),
+  links: Optional(Array2(Object2({ name: String2(), value: String2() }))),
+  problems: Optional(Array2(TProblem36)),
+  testResults: Optional(Array2(TTestResults36)),
+  artifacts: Optional(Array2(TArtifact36)),
+  outputBlobs: Optional(Array2(TOutputBlob36)),
+  crossRunIdentifier: Optional(String2()),
+  crossRunIdentityComponents: Optional(TCrossRunIdentityComponents24),
+  tips: Array2(TTip36),
+  producedErrorMessages: Optional(Array2(TUserMessage)),
+  invalidDynamicTasksMessages: Optional(Array2(TUserMessage)),
+  warningMessages: Array2(TUserMessage),
+  infoMessages: Array2(TUserMessage),
+  timestamps: TTimestamps36,
+  networkTraffic: TNetworkTraffic24,
+  taskMetrics: Optional(TTaskMetrics24),
+  outputRetryActions: Array2(TRetryAction36),
+  retryAction: Optional(TRetryAction36),
+  retryDebug: Optional(Union([Literal("end"), Literal("start"), Literal(false)])),
+  retryCacheStrategy: Optional(TLiteralUnion(["default", "no-cache"])),
+  retryToolCacheStrategy: TLiteralUnion(["default", "no-cache"]),
+  retryRequestedByName: Optional(String2()),
+  dockerLayer: Optional(TLayerWithManifest36),
+  exportedImage: Optional(TExportedImage28),
+  resolvedTimeoutMinutes: Optional(Union([Number2(), Null()])),
+  resolvedTimeoutUserConfigured: Optional(Boolean2()),
+  packageOutputs: Optional(TPackageOutputs24),
+  resolvedPackageIdentifier: Optional(TPackageIdentifier24),
+  completedRuntimeSeconds: Number2(),
+  oldestRunningTaskStartedAt: Optional(TDateString37),
+  deepRunningExecutableTaskCount: Number2(),
+  resolvedHealthTimeoutMinutes: Optional(Number2()),
+  resolvedAutoCancel: Optional(Boolean2()),
+  resolvedLogRetentionDays: Optional(Number2()),
+  resolvedAppConfig: Optional(TResolvedAppConfig24),
+  resolvedStandaloneDefinition: Optional(TAppInstanceDefinition13),
+  resolvedStandalonePreviewAppHostnames: Optional(Array2(String2())),
+  resolvedStandaloneContext: Optional(
+    Object2({
+      parentEmbeddedRunId: TTaskOrGroupId37,
+      defaultAgentSpecification: TResolvedAgentSpecification24
+    })
+  ),
+  appInstanceId: Optional(String2()),
+  terminationAutomaticallyRetried: Optional(Boolean2())
+});
+var TRetryManifestEntry24 = Object2({
+  type: String2(),
+  originalTaskId: Optional(String2()),
+  taskKey: String2(),
+  taskScope: Array2(String2())
+});
+var TRetry24 = Object2({
+  id: String2(),
+  // state fields
+  state: TLiteralUnion(["waiting", "in-progress", "failed", "succeeded"]),
+  requestedAt: TDateString37,
+  requestedByName: Optional(String2()),
+  startedAt: Optional(TDateString37),
+  mostRecentlyAttemptedAt: Optional(TDateString37),
+  finishedAt: Optional(TDateString37),
+  warningMessages: Array2(TUserMessage),
+  failureMessages: Array2(TUserMessage),
+  eventNumber: Number2(),
+  // request data
+  target: TLiteralUnion(["run", "group", "executable-task"]),
+  targetedTaskId: Optional(String2()),
+  kind: TLiteralUnion(["standard", "failures", "clean", "no-tool-cache", "custom"]),
+  debug: Union([Literal("end"), Literal("start"), Literal(false)]),
+  // must be false unless target == executable-task
+  action: Optional(String2()),
+  // must be undefined when kind != custom, must be defined when kind == custom
+  toolCacheNames: Optional(Array2(String2())),
+  category: TRetryCategory24
+});
+var TGraphRoots24 = Object2({ resolution: Array2(TGraphNodeId25), runtime: Array2(TGraphNodeId25) });
+var TResolutionDependencyReference24 = Object2({
+  dependentNode: TGraphNodeId25,
+  dependencyScope: Array2(String2()),
+  referencedPath: TScopedTaskKey25,
+  resolvedSegments: Number2(),
+  anchorNode: TGraphNodeId25
+});
+var TRunGraph24 = Object2({
+  roots: TGraphRoots24,
+  directDependencies: Object2({
+    resolution: Record(TGraphNodeId25, Array2(TGraphNodeId25)),
+    runtime: Record(TGraphNodeId25, Array2(TGraphNodeId25))
+  }),
+  directDependents: Object2({
+    resolution: Record(TGraphNodeId25, Array2(TGraphNodeId25)),
+    runtime: Record(TGraphNodeId25, Array2(TGraphNodeId25))
+  }),
+  subgraphs: Record(TGraphNodeId25, Object2({ roots: TGraphRoots24 })),
+  parents: Record(TGraphNodeId25, TGraphNodeId25),
+  definitionOrders: Record(TGraphNodeId25, Number2()),
+  resolutionDependencyReferences: Optional(Record(String2(), TResolutionDependencyReference24))
+});
+var TActor24 = Object2({ name: String2(), id: Optional(String2()) });
+var TConcurrencyPoolState24 = Object2({
+  concurrencyPoolId: String2(),
+  leaseId: Optional(String2()),
+  leaseState: Enum(LeaseState24)
+});
+var ApprovalRequestState24 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
+})(ApprovalRequestState24 || {});
+var TApprovalRequest24 = Object2({
+  id: String2(),
+  vaultId: String2(),
+  state: Enum(ApprovalRequestState24)
+});
+var TClaudeSession17 = Object2({
+  sessionId: String2({ minLength: 1 }),
+  environmentId: String2({ minLength: 1 }),
+  workId: String2({ minLength: 1 }),
+  secret: String2({ minLength: 1 })
+});
+var TRun24 = Object2({
+  schemaVersion: Literal(ThisSchemaVersion24),
+  persistenceExpiresAtSeconds: TEpochSeconds25,
+  runId: String2(),
+  createdAt: TDateString37,
+  useCache: Boolean2(),
+  claudeSession: Optional(TClaudeSession17),
+  initializationParameters: TInitializationParameters,
+  actor: Optional(TActor24),
+  mintDirectoryArtifact: Optional(TArtifact36),
+  accessedVaultIds: Optional(Array2(String2())),
+  hasTopLevelEmbeddedRun: Optional(Boolean2()),
+  vcsOpenSource: Optional(Boolean2()),
+  vcsCredentialsExposed: Optional(Boolean2()),
+  vcsFork: Optional(Boolean2()),
+  gitRef: Optional(String2()),
+  gitSha: Optional(String2()),
+  gitBranch: Optional(String2()),
+  gitTag: Optional(String2()),
+  gitCommitMessage: Optional(String2()),
+  gitCommitAuthorName: Optional(String2()),
+  githubActor: Optional(String2()),
+  githubActorId: Optional(String2()),
+  githubRunAttempt: Optional(Number2()),
+  githubRepositoryHtmlUrl: Optional(String2()),
+  githubRepositoryOwner: Optional(String2()),
+  githubRepositoryName: Optional(String2()),
+  githubRepositorySlug: Optional(String2()),
+  githubPullRequestUrl: Optional(String2()),
+  githubPullRequestNumber: Optional(Number2()),
+  githubPullRequestTitle: Optional(String2()),
+  gitlabActor: Optional(String2()),
+  gitlabActorId: Optional(Number2()),
+  gitlabProjectWebUrl: Optional(String2()),
+  gitlabProjectPath: Optional(String2()),
+  gitlabProjectPathWithNamespace: Optional(String2()),
+  gitlabMergeRequestUrl: Optional(String2()),
+  gitlabMergeRequestNumber: Optional(Number2()),
+  gitlabMergeRequestTitle: Optional(String2()),
+  forgejoActor: Optional(String2()),
+  forgejoActorId: Optional(Union([Number2(), String2()])),
+  forgejoRepositoryHtmlUrl: Optional(String2()),
+  forgejoRepositoryOwner: Optional(String2()),
+  forgejoRepositoryName: Optional(String2()),
+  forgejoRepositoryFullName: Optional(String2()),
+  forgejoPullRequestUrl: Optional(String2()),
+  forgejoPullRequestNumber: Optional(Number2()),
+  forgejoPullRequestTitle: Optional(String2()),
+  originActor: Optional(String2()),
+  originActorId: Optional(String2()),
+  originRepositoryHtmlUrl: Optional(String2()),
+  originRepositoryOwner: Optional(String2()),
+  originRepositoryName: Optional(String2()),
+  originRepositoryFullName: Optional(String2()),
+  originPullRequestUrl: Optional(String2()),
+  originPullRequestNumber: Optional(Union([Number2(), String2()])),
+  originPullRequestTitle: Optional(String2()),
+  entireActor: Optional(String2()),
+  entireActorId: Optional(String2()),
+  entireRepositoryId: Optional(String2()),
+  entireRepositoryHtmlUrl: Optional(String2()),
+  entireRepositoryOwner: Optional(String2()),
+  entireRepositoryName: Optional(String2()),
+  entireRepositoryFullName: Optional(String2()),
+  entireTrailId: Optional(String2()),
+  entireTrailNumber: Optional(Number2()),
+  entireTrailTitle: Optional(String2()),
+  entireTrailUrl: Optional(String2()),
+  defaultStatusCheck: TDefaultStatusCheck24,
+  customStatusChecks: Array2(TCustomStatusCheck24),
+  trigger: String2(),
+  concurrencyPool: Optional(TConcurrencyPool24),
+  definition: Object2({
+    path: String2(),
+    contents: String2()
+  }),
+  targetedTaskKeys: Optional(Array2(String2())),
+  title: Optional(String2()),
+  toolCacheConfiguration: Optional(TRunToolCacheConfiguration24),
+  eventNumber: Number2(),
+  retries: Array2(TRetry24),
+  approvalRequests: Array2(TApprovalRequest24),
+  sensitiveValues: Array2(String2()),
+  graph: TRunGraph24,
+  taskIds: Array2(String2()),
+  retryManifest: Optional(Array2(TRetryManifestEntry24)),
+  concurrencyPoolStateByScope: Record(TScopedTaskKey25, TConcurrencyPoolState24),
+  baseConfig: Optional(TResolvedBaseConfig24),
+  crossRunSource: TCrossRunSource24,
+  triggerContextId: String2(),
+  kickoffMetadata: Optional(
+    Object2({
+      kickoffRequestId: String2(),
+      vcsProvider: Optional(String2()),
+      userId: Optional(String2()),
+      identityId: Optional(String2()),
+      billable: Boolean2(),
+      publiclyAccessible: Boolean2(),
+      cronScheduleKey: Optional(String2()),
+      dispatchDefinitionKey: Optional(String2()),
+      webhookDefinitionKey: Optional(String2()),
+      cacheRebuildId: Optional(String2())
+    })
+  ),
+  resetToolCache: Optional(Boolean2()),
+  executionStatus: Enum(RunExecutionStatus24),
+  executionWaitingSubStatus: Enum(RunExecutionWaitingSubStatus24),
+  executionAbortedSubStatus: Enum(RunExecutionAbortedSubStatus24),
+  executionFinishedSubStatus: Enum(RunExecutionFinishedSubStatus24),
+  resultStatus: Enum(RunResultStatus24),
+  gitCloneContext: Optional(Object2({ patchApplied: Enum(GitClonePatchStatus24), patchTaskId: Optional(String2()) })),
+  waitingForLeaseAt: Optional(TDateString37),
+  waitingForManualStartAt: Optional(TDateString37),
+  waitingForManualStartMessages: Array2(TUserMessage),
+  startedAt: Optional(TDateString37),
+  cancellationRequestedAt: Optional(TDateString37),
+  cancellationReasonMessages: Optional(Array2(TUserMessage)),
+  completedAt: Optional(TDateString37),
+  warningMessages: Array2(TUserMessage)
+});
+
+// packages/schema/persisted/versioned/v164.ts
+var ThisSchemaVersion25 = "v164" /* V164 */;
+var TTaskOrGroupId38 = TBrandedString();
+var TGraphNodeId26 = TBrandedString();
+var TDebugSessionId25 = TBrandedString({ pattern: "^[0-9a-f]{32}$" });
+var TTemplateString26 = TBrandedString();
+var TEvaluatedString26 = TBrandedString();
+var TDateString38 = TBrandedString();
+var TEpochSeconds26 = TBrandedNumber();
+var TScopedTaskKey26 = TBrandedString();
+var TaskType25 = /* @__PURE__ */ ((TaskType26) => {
+  TaskType26["Command"] = "command";
+  TaskType26["AppInstance"] = "app-instance";
+  TaskType26["Leaf"] = "leaf";
+  TaskType26["EmbeddedRun"] = "embedded-run";
+  TaskType26["LocalPackage"] = "local-package";
+  TaskType26["Parallel"] = "parallel";
+  TaskType26["AmbiguousCall"] = "ambiguous-call";
+  TaskType26["AppConfig"] = "app-config";
+  return TaskType26;
+})(TaskType25 || {});
+var TaskResultStatus25 = /* @__PURE__ */ ((TaskResultStatus26) => {
+  TaskResultStatus26["Succeeded"] = "succeeded";
+  TaskResultStatus26["Failed"] = "failed";
+  TaskResultStatus26["NoResult"] = "no_result";
+  return TaskResultStatus26;
+})(TaskResultStatus25 || {});
+var TaskResultFailedSubStatus25 = /* @__PURE__ */ ((TaskResultFailedSubStatus26) => {
+  TaskResultFailedSubStatus26["ExecutionFailed"] = "execution_failed";
+  TaskResultFailedSubStatus26["Cancelled"] = "cancelled";
+  TaskResultFailedSubStatus26["TimedOut"] = "timed_out";
+  TaskResultFailedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskResultFailedSubStatus26["BackgroundProcessFailed"] = "background_process_failed";
+  TaskResultFailedSubStatus26["BeforeHookFailed"] = "before_hook_failed";
+  TaskResultFailedSubStatus26["AfterHookFailed"] = "after_hook_failed";
+  TaskResultFailedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskResultFailedSubStatus26["AppFailed"] = "app_failed";
+  TaskResultFailedSubStatus26["InternalBug"] = "internal_bug";
+  TaskResultFailedSubStatus26["UserErrorOccurred"] = "user_error_occurred";
+  TaskResultFailedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskResultFailedSubStatus26;
+})(TaskResultFailedSubStatus25 || {});
+var TaskExecutionStatus25 = /* @__PURE__ */ ((TaskExecutionStatus26) => {
+  TaskExecutionStatus26["NotGenerated"] = "not_generated";
+  TaskExecutionStatus26["Waiting"] = "waiting";
+  TaskExecutionStatus26["Ready"] = "ready";
+  TaskExecutionStatus26["Running"] = "running";
+  TaskExecutionStatus26["Finished"] = "finished";
+  TaskExecutionStatus26["Aborted"] = "aborted";
+  TaskExecutionStatus26["Skipped"] = "skipped";
+  TaskExecutionStatus26["UserError"] = "user_error";
+  return TaskExecutionStatus26;
+})(TaskExecutionStatus25 || {});
+var TaskExecutionWaitingSubStatus25 = /* @__PURE__ */ ((TaskExecutionWaitingSubStatus26) => {
+  TaskExecutionWaitingSubStatus26["NotReady"] = "not_ready";
+  TaskExecutionWaitingSubStatus26["WaitingForApproval"] = "waiting_for_approval";
+  TaskExecutionWaitingSubStatus26["WaitingForApp"] = "waiting_for_app";
+  TaskExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  TaskExecutionWaitingSubStatus26["WaitingForDuplicateTask"] = "waiting_for_duplicate_task";
+  TaskExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  TaskExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionWaitingSubStatus26;
+})(TaskExecutionWaitingSubStatus25 || {});
+var TaskExecutionAbortedSubStatus25 = /* @__PURE__ */ ((TaskExecutionAbortedSubStatus26) => {
+  TaskExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  TaskExecutionAbortedSubStatus26["SubtasksRetried"] = "subtasks_retried";
+  TaskExecutionAbortedSubStatus26["Terminated"] = "terminated";
+  TaskExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  TaskExecutionAbortedSubStatus26["ApprovalRequestDenied"] = "approval_request_denied";
+  TaskExecutionAbortedSubStatus26["BackgroundProcessFailure"] = "background_process_failure";
+  TaskExecutionAbortedSubStatus26["BeforeHookFailure"] = "before_hook_failure";
+  TaskExecutionAbortedSubStatus26["AfterHookFailure"] = "after_hook_failure";
+  TaskExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  TaskExecutionAbortedSubStatus26["SpotInterrupted"] = "spot_interrupted";
+  TaskExecutionAbortedSubStatus26["AppFailure"] = "app_failure";
+  TaskExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionAbortedSubStatus26;
+})(TaskExecutionAbortedSubStatus25 || {});
+var TaskExecutionFinishedSubStatus25 = /* @__PURE__ */ ((TaskExecutionFinishedSubStatus26) => {
+  TaskExecutionFinishedSubStatus26["CacheHit"] = "cache_hit";
+  TaskExecutionFinishedSubStatus26["Executed"] = "executed";
+  TaskExecutionFinishedSubStatus26["SandboxClosed"] = "sandbox_closed";
+  TaskExecutionFinishedSubStatus26["AppStopped"] = "app_stopped";
+  TaskExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return TaskExecutionFinishedSubStatus26;
+})(TaskExecutionFinishedSubStatus25 || {});
+var TaskAttemptReason25 = /* @__PURE__ */ ((TaskAttemptReason26) => {
+  TaskAttemptReason26["Unknown"] = "unknown";
+  TaskAttemptReason26["Initial"] = "initial";
+  TaskAttemptReason26["Retried"] = "retried";
+  TaskAttemptReason26["SubtaskRetried"] = "subtask_retried";
+  TaskAttemptReason26["DependencyRetried"] = "dependency_retried";
+  return TaskAttemptReason26;
+})(TaskAttemptReason25 || {});
+var DebugSessionOrigin25 = /* @__PURE__ */ ((DebugSessionOrigin26) => {
+  DebugSessionOrigin26["RetryStart"] = "retry-start";
+  DebugSessionOrigin26["RetryEnd"] = "retry-end";
+  DebugSessionOrigin26["RwxBreakpoint"] = "rwx-breakpoint";
+  DebugSessionOrigin26["Attached"] = "attached";
+  DebugSessionOrigin26["Legacy"] = "legacy";
+  return DebugSessionOrigin26;
+})(DebugSessionOrigin25 || {});
+var DebugSessionEndReason25 = /* @__PURE__ */ ((DebugSessionEndReason26) => {
+  DebugSessionEndReason26["Ended"] = "ended";
+  DebugSessionEndReason26["TaskCompleted"] = "task-completed";
+  DebugSessionEndReason26["TaskCancelled"] = "task-cancelled";
+  DebugSessionEndReason26["TaskTimedOut"] = "task-timed-out";
+  return DebugSessionEndReason26;
+})(DebugSessionEndReason25 || {});
+var TDebugSession25 = Object2({
+  id: TDebugSessionId25,
+  name: Optional(String2()),
+  origin: Enum(DebugSessionOrigin25),
+  requestedAt: TDateString38,
+  readyAt: Optional(TDateString38),
+  startedAt: Optional(TDateString38),
+  endedAt: Optional(TDateString38),
+  endReason: Optional(Enum(DebugSessionEndReason25)),
+  maxDurationMinutes: Optional(Number2()),
+  requestedByName: Optional(String2())
+});
+var BackgroundProcessResultStatus37 = /* @__PURE__ */ ((BackgroundProcessResultStatus38) => {
+  BackgroundProcessResultStatus38["Skipped"] = "skipped";
+  BackgroundProcessResultStatus38["Finished"] = "finished";
+  BackgroundProcessResultStatus38["ReadyCheckTimedOut"] = "ready_check_timed_out";
+  return BackgroundProcessResultStatus38;
+})(BackgroundProcessResultStatus37 || {});
+var BackgroundProcessResultFinishedSubStatus37 = /* @__PURE__ */ ((BackgroundProcessResultFinishedSubStatus38) => {
+  BackgroundProcessResultFinishedSubStatus38["Stopped"] = "stopped";
+  BackgroundProcessResultFinishedSubStatus38["Signaled"] = "signaled";
+  BackgroundProcessResultFinishedSubStatus38["NotApplicable"] = "not_applicable";
+  return BackgroundProcessResultFinishedSubStatus38;
+})(BackgroundProcessResultFinishedSubStatus37 || {});
+var RunResultStatus25 = /* @__PURE__ */ ((RunResultStatus26) => {
+  RunResultStatus26["Succeeded"] = "succeeded";
+  RunResultStatus26["Failed"] = "failed";
+  RunResultStatus26["Debugged"] = "debugged";
+  RunResultStatus26["Sandboxed"] = "sandboxed";
+  RunResultStatus26["NoResult"] = "no_result";
+  return RunResultStatus26;
+})(RunResultStatus25 || {});
+var RunExecutionStatus25 = /* @__PURE__ */ ((RunExecutionStatus26) => {
+  RunExecutionStatus26["Waiting"] = "waiting";
+  RunExecutionStatus26["InProgress"] = "in_progress";
+  RunExecutionStatus26["Finished"] = "finished";
+  RunExecutionStatus26["Aborted"] = "aborted";
+  return RunExecutionStatus26;
+})(RunExecutionStatus25 || {});
+var RunExecutionWaitingSubStatus25 = /* @__PURE__ */ ((RunExecutionWaitingSubStatus26) => {
+  RunExecutionWaitingSubStatus26["WaitingForManualStart"] = "waiting_for_manual_start";
+  RunExecutionWaitingSubStatus26["WaitingForLease"] = "waiting_for_lease";
+  RunExecutionWaitingSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionWaitingSubStatus26;
+})(RunExecutionWaitingSubStatus25 || {});
+var RunExecutionAbortedSubStatus25 = /* @__PURE__ */ ((RunExecutionAbortedSubStatus26) => {
+  RunExecutionAbortedSubStatus26["Cancelled"] = "cancelled";
+  RunExecutionAbortedSubStatus26["TimedOut"] = "timed_out";
+  RunExecutionAbortedSubStatus26["InternalFailure"] = "internal_failure";
+  RunExecutionAbortedSubStatus26["InitializationError"] = "initialization_error";
+  RunExecutionAbortedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionAbortedSubStatus26;
+})(RunExecutionAbortedSubStatus25 || {});
+var RunExecutionFinishedSubStatus25 = /* @__PURE__ */ ((RunExecutionFinishedSubStatus26) => {
+  RunExecutionFinishedSubStatus26["NotApplicable"] = "not_applicable";
+  return RunExecutionFinishedSubStatus26;
+})(RunExecutionFinishedSubStatus25 || {});
+var GitClonePatchStatus25 = /* @__PURE__ */ ((GitClonePatchStatus26) => {
+  GitClonePatchStatus26["Pending"] = "pending";
+  GitClonePatchStatus26["Succeeded"] = "succeeded";
+  GitClonePatchStatus26["Failed"] = "failed";
+  return GitClonePatchStatus26;
+})(GitClonePatchStatus25 || {});
+var TSource25 = Object2({ definition: String2(), start: Number2(), end: Number2() });
+var EnvironmentVariableCacheKey37 = /* @__PURE__ */ ((EnvironmentVariableCacheKey38) => {
+  EnvironmentVariableCacheKey38["Included"] = "included";
+  EnvironmentVariableCacheKey38["Excluded"] = "excluded";
+  return EnvironmentVariableCacheKey38;
+})(EnvironmentVariableCacheKey37 || {});
+var TExpandedEnvDescriptor25 = Object2({ value: Optional(TTemplateString26), cacheKey: Enum(EnvironmentVariableCacheKey37) });
+var TEnvMergeStrategy25 = Object2({ name: String2(), override: Optional(Literal(true)), joinBy: Optional(String2()) });
+var TTestResultsPath37 = Object2({ path: String2(), options: Optional(Object2({ framework: String2(), language: String2() })) });
+var TProblemMatcherPattern37 = Object2({
+  regexp: String2(),
+  file: Optional(Integer()),
+  fromPath: Optional(Integer()),
+  line: Optional(Integer()),
+  column: Optional(Integer()),
+  severity: Optional(Integer()),
+  code: Optional(Integer()),
+  message: Optional(Integer()),
+  loop: Optional(Boolean2())
+});
+var Severity37 = /* @__PURE__ */ ((Severity38) => {
+  Severity38["Error"] = "error";
+  Severity38["Warning"] = "warning";
+  Severity38["Info"] = "info";
+  return Severity38;
+})(Severity37 || {});
+var TProblemMatcher37 = Object2({ owner: String2(), severity: Optional(Enum(Severity37)), pattern: Array2(TProblemMatcherPattern37) });
+var TProblemPath37 = Object2({
+  format: TLiteralUnion(["auto", "problem-json", "github-annotation-json", "github-annotations-action-json"]),
+  path: String2()
+});
+var TArtifactPath25 = Object2({ key: String2(), path: TTemplateString26 });
+var TResolvedArtifactPath25 = Object2({ key: String2(), path: String2() });
+var TExpandedReadyCheck25 = Object2({ run: TTemplateString26, timeoutSeconds: Number2(), timeoutUserConfigured: Boolean2() });
+var TBackgroundProcess25 = Object2({
+  key: String2(),
+  command: TTemplateString26,
+  readyCheck: Optional(TExpandedReadyCheck25),
+  after: Optional(Array2(String2())),
+  terminateGracePeriodSeconds: Number2()
+});
+var ParallelismType25 = /* @__PURE__ */ ((ParallelismType26) => {
+  ParallelismType26["Matrix"] = "matrix";
+  ParallelismType26["Total"] = "total";
+  ParallelismType26["Values"] = "values";
+  return ParallelismType26;
+})(ParallelismType25 || {});
+var TParallelismValue25 = Record(String2(), Union([String2(), Number2(), Boolean2()]));
+var TAgentSpecification25 = Object2({
+  cpus: Optional(TTemplateString26),
+  memory: Optional(TTemplateString26),
+  disk: Object2({ size: Optional(TTemplateString26) }),
+  gpu: Optional(TTemplateString26),
+  staticIps: Optional(TTemplateString26),
+  tmpfs: Optional(Boolean2()),
+  placement: Optional(TLiteralUnion(["spot", "standard"])),
+  ipv4: Optional(TTemplateString26),
+  ipv6: Optional(TTemplateString26),
+  nestedVirtualization: Optional(TTemplateString26),
+  selfHosted: Optional(TTemplateString26)
+});
+var TMacosSpecification9 = Object2({
+  version: String2(),
+  cpus: TTemplateString26,
+  memory: TTemplateString26
+});
+var TResolvedMacosSpecification7 = Object2({
+  version: String2(),
+  virtualCpu: Number2(),
+  memoryMegabytes: Number2()
+});
+var TResolvedAgentSpecification25 = Object2({
+  cpus: Number2(),
+  memoryBytes: Number2(),
+  diskSizeGigabytes: Number2(),
+  gpu: Union([Literal(false), String2()]),
+  subnetDefaultRoutes: Optional(Record(String2(), String2())),
+  // Preserve explicit opt-outs through run/package defaults and persistence.
+  staticIpsDisabled: Optional(Literal(true)),
+  tmpfs: Optional(Boolean2()),
+  placement: TLiteralUnion(["spot", "standard"]),
+  architecture: String2(),
+  ipv4: Optional(Boolean2()),
+  ipv6: Optional(Boolean2()),
+  nestedVirtualization: Boolean2(),
+  // Legacy persisted label. Never treat it as a runner UUID or as RWX hosted.
+  selfHosted: Optional(String2()),
+  selfHostedRunnerId: Optional(String2())
+});
+var TPackageOutputs25 = Object2({
+  values: Optional(Record(String2(), TTemplateString26)),
+  valuesFrom: Optional(Array2(String2()))
+});
+var TFilterDescriptor25 = Object2({ path: TTemplateString26, cacheKey: Union([Literal("included"), Literal("excluded")]) });
+var TResolvedFilterDescriptor25 = Object2({ path: String2(), cacheKey: Union([Literal("included"), Literal("excluded")]) });
+var TFilterSet25 = Union([TTemplateString26, Array2(Union([TTemplateString26, TFilterDescriptor25]))]);
+var TInputFilesystemFilter25 = Object2({
+  workspace: Optional(TFilterSet25),
+  artifacts: Optional(Record(TTemplateString26, TFilterSet25))
+});
+var TOutputFilesystemFilter25 = Object2({
+  workspace: Optional(Array2(TTemplateString26)),
+  system: Optional(Array2(TTemplateString26))
+});
+var TResolvedOutputFilesystemFilter10 = Object2({
+  workspace: Optional(Array2(String2())),
+  system: Optional(Array2(String2()))
+});
+var TCacheConfiguration25 = Object2({
+  enabled: TTemplateString26,
+  ttl: Optional(TTemplateString26)
+});
+var TAppConfig25 = Object2({
+  endpoint: TTemplateString26,
+  port: TTemplateString26,
+  startTimeout: TTemplateString26,
+  idleTimeout: TTemplateString26,
+  public: Boolean2()
+});
+var TTaskDefinitionWithoutParallel25 = Object2({
+  key: String2(),
+  scope: Array2(String2()),
+  agentSpecification: Optional(TAgentSpecification25),
+  type: Optional(Enum(TaskType25)),
+  after: Optional(TTemplateString26),
+  if: Optional(TTemplateString26),
+  source: Optional(TSource25),
+  cacheConfiguration: TCacheConfiguration25,
+  docker: Optional(TTemplateString26),
+  dependencyStandardKeys: Optional(Array2(String2())),
+  command: Optional(TTemplateString26),
+  appConfig: Optional(TAppConfig25),
+  filter: Optional(TInputFilesystemFilter25),
+  backgroundProcesses: Optional(Array2(TBackgroundProcess25)),
+  toolCache: Optional(TTemplateString26),
+  envInheritFromTasks: Optional(Array2(String2())),
+  envVars: Optional(Record(String2(), TExpandedEnvDescriptor25)),
+  envMerge: Optional(Array2(TEnvMergeStrategy25)),
+  timeout: Optional(TTemplateString26),
+  healthTimeout: Optional(TTemplateString26),
+  logRetention: Optional(TTemplateString26),
+  terminateGracePeriodSeconds: Optional(Number2()),
+  macos: Optional(TMacosSpecification9),
+  successExitCodes: Optional(Array2(Number2())),
+  testResultsPaths: Optional(Array2(TTestResultsPath37)),
+  artifactPaths: Optional(Array2(TArtifactPath25)),
+  problemMatchers: Optional(Array2(TProblemMatcher37)),
+  problemPaths: Optional(Array2(TProblemPath37)),
+  parallelismType: Optional(Enum(ParallelismType25)),
+  parallelismValue: Optional(TParallelismValue25),
+  package: Optional(TTemplateString26),
+  parameters: Optional(Record(String2(), TTemplateString26)),
+  ambiguousCallTemplate: Optional(TTemplateString26),
+  embeddedRunDefinitionTemplate: Optional(TTemplateString26),
+  embeddedRunDefinitionMintDirPath: Optional(String2()),
+  embeddedRunDefinitionFromRun: Optional(Boolean2()),
+  embeddedRunDefinitionTargets: Optional(Array2(String2())),
+  embeddedRunDefinitionInheritInit: Optional(Boolean2()),
+  localPackageDefinitionTemplate: Optional(TTemplateString26),
+  localPackageDefinitionMintDirPath: Optional(String2()),
+  // Set on leaf tasks when the called package spec resolves: true only when the package
+  // uses `packageSchemaVersion` 1, whose tasks inherit every dependency of the call and
+  // cannot use `package.use`. Any other version gets the local-package `package.use`
+  // semantics. The package's tasks carry nothing themselves; they look this up on their
+  // parent leaf call. The v135 migration marks every persisted leaf call as v1 because
+  // everything persisted before v135 predates v2 packages.
+  isV1PublicPackage: Optional(Boolean2()),
+  warningMessages: Array2(TUserMessage),
+  deduplicateOutputFilesystem: Optional(TTemplateString26),
+  outputFilesystemFilter: Optional(TOutputFilesystemFilter25),
+  bootstrapping: Optional(Boolean2()),
+  baseTask: Optional(Boolean2()),
+  // The task's `start`, which must evaluate to `manually` or `automatically`. A task which evaluates to `manually`
+  // waits for someone to start it once it is otherwise ready.
+  start: Optional(TTemplateString26),
+  automaticRetries: Optional(
+    Object2({
+      count: TTemplateString26,
+      if: Optional(TTemplateString26),
+      action: Optional(TTemplateString26)
+    })
+  ),
+  autoCancel: TTemplateString26
+});
+var TCrossRunSource25 = Union([String2(), Object2({ crossRunIdentifier: String2(), artifactKey: String2() })]);
+var TCrossRunIdentityComponents25 = Object2({
+  ownerScope: String2(),
+  crossRunSource: TCrossRunSource25,
+  relativeScopedKey: String2()
+});
+var TOtelSpanStringArrayValue34 = Array2(Union([String2(), Null()]));
+var TOtelSpanNumberArrayValue34 = Array2(Union([Number2(), Null()]));
+var TOtelSpanBooleanArrayValue34 = Array2(Union([Boolean2(), Null()]));
+var TOtelSpanAttributeValue34 = Union([
+  String2(),
+  Number2(),
+  Boolean2(),
+  TOtelSpanStringArrayValue34,
+  TOtelSpanNumberArrayValue34,
+  TOtelSpanBooleanArrayValue34
+]);
+var TOtelSpanAttributeValues34 = Record(String2(), TOtelSpanAttributeValue34);
+var TTaskDefinition25 = Composite([
+  TTaskDefinitionWithoutParallel25,
+  Object2({
+    parallelTemplateDefinition: Optional(TTaskDefinitionWithoutParallel25),
+    parallelKey: Optional(TTemplateString26),
+    parallelTasksLimit: Optional(Union([Number2(), Null()])),
+    parallelismMatrix: Optional(Record(String2(), Union([Array2(TTemplateString26), TTemplateString26]))),
+    parallelismValues: Optional(Union([Array2(Record(String2(), TTemplateString26)), TTemplateString26])),
+    parallelismTotal: Optional(TTemplateString26)
+  })
+]);
+var TAppInstanceDefinition14 = Composite([TTaskDefinitionWithoutParallel25, Object2({ type: Literal("app-instance" /* AppInstance */) })]);
+var TArchivedLayerWithManifest5 = Object2({
+  layerId: String2(),
+  layerSizeBytes: Number2(),
+  estimatedDiskUsageBytes: Optional(Number2()),
+  layerSha256: String2(),
+  layerKind: Union([
+    Literal("output"),
+    Literal("whiteout"),
+    Literal("tool-cache"),
+    Literal("base"),
+    Literal("base-image"),
+    Literal("docker"),
+    Literal("docker-tool-cache")
+  ]),
+  groupingKey: String2(),
+  manifestId: String2(),
+  manifestCliVersion: String2(),
+  manifestFileName: String2(),
+  manifestSizeBytes: Number2(),
+  associatedWithTaskId: TTaskOrGroupId38,
+  associatedWithTaskKey: String2()
+});
+var TLayerWithManifest37 = Union([
+  TArchivedLayerWithManifest5,
+  Object2({
+    ...TArchivedLayerWithManifest5.properties,
+    layerKind: Literal("whiteout"),
+    layerSha256: Optional(String2())
+  })
+]);
+var TSanitizedResolutionContext25 = Union([String2(), Record(String2(), Any())]);
+var TUsedSecret25 = Object2({
+  vaultId: String2(),
+  secretName: String2()
+});
+var TParameterBinding20 = Recursive(
+  (Binding) => Object2({
+    // Literal parts are never parsed as expressions, including evaluated caller inputs.
+    parts: Array2(Union([String2(), Object2({ expression: TTemplateString26 })])),
+    references: Record(
+      String2(),
+      Union([
+        Object2({ kind: Literal("parameter"), binding: Binding }),
+        Object2({ kind: Literal("github-token"), runId: String2(), accountName: Optional(String2()) }),
+        Object2({ kind: Literal("origin-token"), runId: String2(), owner: Optional(String2()) }),
+        Object2({ kind: Literal("entire-token"), runId: String2(), owner: Optional(String2()), repository: Optional(String2()) }),
+        Object2({
+          kind: Literal("oidc-token"),
+          runId: String2(),
+          taskId: String2(),
+          vaultId: String2(),
+          vaultName: String2(),
+          tokenName: String2(),
+          audience: String2(),
+          property: Optional(Literal("path"))
+        }),
+        Object2({
+          kind: Literal("app-url"),
+          url: String2(),
+          publicApp: Boolean2(),
+          runId: Optional(String2()),
+          taskId: Optional(String2()),
+          cacheKey: Optional(String2())
+        })
+      ])
+    ),
+    sensitiveValues: Array2(String2()),
+    usedSecrets: Array2(TUsedSecret25)
+  }),
+  { $id: "ParameterBinding" }
+);
+var TResolvedBackgroundProcess25 = Object2({
+  id: String2(),
+  logsId: String2(),
+  key: String2(),
+  command: TEvaluatedString26,
+  readyCheck: Optional(
+    Object2({
+      run: TEvaluatedString26,
+      timeoutSeconds: Number2(),
+      timeoutUserConfigured: Boolean2(),
+      logsId: Optional(String2())
+    })
+  ),
+  after: Array2(String2()),
+  terminateGracePeriodSeconds: Number2()
+});
+var TBackgroundProcessResult37 = Object2({
+  key: String2(),
+  id: String2(),
+  logsId: String2(),
+  resultStatus: Enum(BackgroundProcessResultStatus37),
+  resultFinishedSubStatus: Enum(BackgroundProcessResultFinishedSubStatus37),
+  startedAt: Optional(TDateString38),
+  completedAt: Optional(TDateString38),
+  exitCode: Optional(Number2()),
+  signal: Optional(String2()),
+  readyCheckLogsId: Optional(String2())
+});
+var TProblem37 = Object2({
+  owner: String2(),
+  message: String2(),
+  severity: Enum(Severity37),
+  code: Optional(String2()),
+  file: Optional(String2()),
+  fromPath: Optional(String2()),
+  line: Optional(Integer()),
+  column: Optional(Integer()),
+  end_line: Optional(Integer()),
+  end_column: Optional(Integer())
+});
+var TTestResultsSummary37 = Object2({
+  status: Union([
+    Object2({ kind: Literal("canceled") }),
+    Object2({ kind: Literal("failed") }),
+    Object2({ kind: Literal("successful") }),
+    Object2({ kind: Literal("timedOut") })
+  ]),
+  tests: Number2(),
+  otherErrors: Number2(),
+  retries: Number2(),
+  canceled: Number2(),
+  failed: Number2(),
+  pended: Number2(),
+  quarantined: Number2(),
+  skipped: Number2(),
+  successful: Number2(),
+  timedOut: Number2(),
+  todo: Number2(),
+  flaky: Optional(Number2())
+});
+var TTestResults37 = Object2({
+  type: TLiteralUnion(["rwx_v1_json", "opaque_blob", "error"]),
+  originalPath: String2(),
+  outputBlobId: Optional(String2()),
+  summary: Optional(TTestResultsSummary37),
+  artifactOutputBlobIds: Optional(Array2(String2())),
+  errorMessage: Optional(String2())
+});
+var TOutputBlob37 = Object2({
+  kind: TLiteralUnion(["file", "directory", "does-not-exist"]),
+  key: String2(),
+  originalPath: String2(),
+  outputBlobId: Union([String2(), Null()]),
+  sizeInBytes: Number2({ minimum: 0 })
+});
+var TArtifactManifest37 = Object2({
+  id: String2(),
+  cliVersion: String2(),
+  fileName: String2(),
+  sizeInBytes: Number2()
+});
+var TArtifact37 = Composite([
+  TOutputBlob37,
+  Object2({
+    estimatedDiskUsageBytes: Optional(Number2()),
+    manifest: Union([TArtifactManifest37, Null()])
+  })
+]);
+var TReferencedArtifact25 = Object2({
+  kind: TLiteralUnion(["parallel", "file", "directory", "does-not-exist"]),
+  outputBlobId: Union([String2(), Null()]),
+  manifest: Optional(TArtifactManifest37),
+  filterManifest: Optional(TArtifactManifest37),
+  path: String2(),
+  scopedTaskKey: String2(),
+  key: String2(),
+  filter: Optional(Array2(TResolvedFilterDescriptor25)),
+  subtaskArtifacts: Optional(
+    Array2(
+      Object2({
+        kind: TLiteralUnion(["file", "directory", "does-not-exist"]),
+        outputBlobId: Union([String2(), Null()]),
+        manifest: Optional(TArtifactManifest37),
+        filterManifest: Optional(TArtifactManifest37),
+        path: String2(),
+        scopedTaskKey: String2(),
+        key: String2(),
+        filter: Optional(Array2(TResolvedFilterDescriptor25))
+      })
+    )
+  )
+});
+var TDefaultStatusCheck25 = Object2({
+  enabled: Boolean2(),
+  name: Optional(String2()),
+  startManuallyBehavior: Union([Literal("succeeded"), Literal("waiting")])
+});
+var TCustomStatusCheck25 = Object2({
+  tasks: Array2(String2()),
+  name: Optional(String2()),
+  status: Union([Literal("success"), Literal("failure"), Literal("pending")]),
+  computedDescription: Optional(String2())
+});
+var TRunToolCacheConfiguration25 = Object2({ vaultId: String2(), shouldReset: Optional(Boolean2()) });
+var OnOverflow25 = /* @__PURE__ */ ((OnOverflow26) => {
+  OnOverflow26["CancelWaiting"] = "cancel-waiting";
+  OnOverflow26["CancelRunning"] = "cancel-running";
+  OnOverflow26["Queue"] = "queue";
+  return OnOverflow26;
+})(OnOverflow25 || {});
+var TConcurrencyPool25 = Object2({ id: String2(), if: Boolean2(), capacity: Number2(), onOverflow: Enum(OnOverflow25) });
+var LeaseState25 = /* @__PURE__ */ ((LeaseState26) => {
+  LeaseState26["Requested"] = "requested";
+  LeaseState26["Acquired"] = "acquired";
+  LeaseState26["Revoked"] = "revoked";
+  return LeaseState26;
+})(LeaseState25 || {});
+var TTiming37 = Object2({
+  startTimestamp: Optional(Number2()),
+  finishTimestamp: Optional(Number2())
+});
+var TTimestamps37 = Object2({
+  // backgroundProcesses contains 1 entry for each background process in the task. If the background process does not have a ready check then `healthyTimestamp` will be undefined. If the background process exits early then `shutdown` will be undefined.
+  backgroundProcesses: Optional(
+    Array2(
+      Object2({
+        backgroundProcessId: String2(),
+        initializationTimestamp: Optional(Number2()),
+        healthyTimestamp: Optional(Number2()),
+        shutdown: Optional(TTiming37)
+      })
+    )
+  ),
+  // taskSetup encompasses all of the time on an agent before a task begins executing background processes and commands in its container.
+  taskSetup: Optional(TTiming37),
+  // containerSetup encompasses just the time it takes to build and start the container.
+  containerSetup: Optional(TTiming37),
+  // layersSetup encompasses all the time it takes to ensure all the layers needed for the task (including the base layer) are on the agent.
+  layersSetup: Optional(
+    Object2({
+      ...TTiming37.properties,
+      pulledSizeBytes: Optional(Number2())
+    })
+  ),
+  // taskExecution encompasses all the time running background processes and the command in the container.
+  taskExecution: Optional(TTiming37),
+  // backgroundProcessesInitialization encompasses just the time to start and verify the readiness of all background processes.
+  backgroundProcessesInitialization: Optional(TTiming37),
+  // commandExecution encompasses just the time to run the task's command in the container.
+  commandExecution: Optional(TTiming37),
+  // taskTeardown encompasses all of the time on an agent after a task finishes execution.
+  taskTeardown: Optional(TTiming37),
+  // backgroundProcessesTeardown encompasses just the time to stop all background processes.
+  backgroundProcessesTeardown: Optional(TTiming37),
+  // containerTeardown encompasses just the time to clean up the container and stop it.
+  containerTeardown: Optional(TTiming37),
+  // outputs encompasses the time to upload the layer and manifest produced by the task.
+  outputs: Optional(
+    Object2({
+      layerSizeBytes: Optional(Number2()),
+      layerUpload: Optional(TTiming37),
+      manifestSizeBytes: Optional(Number2()),
+      manifestUpload: Optional(TTiming37)
+    })
+  ),
+  // dockerLayerUpload encompasses the time it takes to persist the docker layer to S3.
+  dockerLayerUpload: Optional(
+    Object2({
+      ...TTiming37.properties,
+      pushedSizeBytes: Optional(Number2())
+    })
+  )
+});
+var TNetworkTraffic25 = Object2({
+  local: Object2({ ingress: Number2(), egress: Number2() }),
+  regional: Object2({ ingress: Number2(), egress: Number2() }),
+  aws: Object2({ ingress: Number2(), egress: Number2() }),
+  public: Object2({ ingress: Number2(), egress: Number2() })
+});
+var TTaskMetricsSample25 = Object2({
+  timestamp: TDateString38,
+  cpu: Object2({
+    usagePercent: Number2(),
+    userPercent: Number2(),
+    systemPercent: Number2()
+  }),
+  memory: Object2({
+    usedBytes: Number2(),
+    freeBytes: Number2(),
+    cacheBytes: Number2(),
+    anonBytes: Number2(),
+    kernelBytes: Number2(),
+    swapBytes: Number2(),
+    limitBytes: Number2()
+  }),
+  disk: Object2({
+    readBytes: Number2(),
+    writeBytes: Number2(),
+    readOps: Number2(),
+    writeOps: Number2()
+  }),
+  network: Object2({
+    ingressBytes: Number2(),
+    egressBytes: Number2(),
+    ingressPackets: Number2(),
+    egressPackets: Number2()
+  })
+});
+var TTaskMetrics25 = Object2({
+  samples: Array2(TTaskMetricsSample25),
+  summary: Optional(
+    Object2({
+      observationCount: Integer({ minimum: 1 }),
+      coverageMilliseconds: Integer({ minimum: 0 }),
+      cpuUsagePercent: Object2({
+        mean: Number2({ minimum: 0, maximum: 100 }),
+        max: Number2({ minimum: 0, maximum: 100 }),
+        p50: Number2({ minimum: 0, maximum: 100 }),
+        p95: Number2({ minimum: 0, maximum: 100 }),
+        p99: Number2({ minimum: 0, maximum: 100 })
+      }),
+      memoryUsedBytes: Object2({
+        mean: Integer({ minimum: 0 }),
+        max: Integer({ minimum: 0 }),
+        p50: Integer({ minimum: 0 }),
+        p95: Integer({ minimum: 0 }),
+        p99: Integer({ minimum: 0 })
+      })
+    })
+  )
+});
+var TOutputImageConfig25 = Object2({
+  user: Optional(String2()),
+  shell: Optional(String2()),
+  command: Optional(Union([String2(), Array2(String2()), Null()])),
+  entrypoint: Optional(Union([String2(), Array2(String2()), Null()])),
+  labels: Optional(Array2(Object2({ key: String2(), value: String2() }))),
+  os: Optional(String2()),
+  workspace: Optional(String2())
+});
+var TResolvedImageConfig25 = Object2({
+  user: Optional(String2()),
+  shell: Optional(String2()),
+  command: Optional(Union([String2(), Array2(String2()), Null()])),
+  entrypoint: Optional(Union([String2(), Array2(String2()), Null()])),
+  labels: Optional(Array2(Object2({ key: String2(), value: String2() }))),
+  os: Optional(String2()),
+  workspace: String2()
+});
+var TResolvedAppConfig25 = Object2({
+  endpoint: TEvaluatedString26,
+  port: Number2(),
+  startTimeoutSeconds: Number2(),
+  idleTimeoutSeconds: Number2(),
+  public: Boolean2()
+});
+var TResolvedOidcTokenGrant25 = Object2({
+  id: String2(),
+  vaultId: String2(),
+  vaultName: String2(),
+  tokenName: String2(),
+  audience: String2(),
+  path: String2()
+});
+var TRetryAction37 = Object2({
+  key: String2(),
+  label: String2(),
+  description: Optional(String2()),
+  env: Array2(
+    Object2({
+      key: String2(),
+      value: String2()
+    })
+  ),
+  data: Optional(TArtifact37)
+});
+var TBaseLayer25 = Object2({
+  os: String2(),
+  tag: String2(),
+  arch: TLiteralUnion(["x86_64", "arm64"]),
+  layerId: String2(),
+  layerFile: String2(),
+  layerSizeBytes: Number2(),
+  // Older persisted runs reference prebuilt layers without manifests.
+  manifestId: Optional(String2()),
+  manifestCliVersion: Optional(String2()),
+  manifestFileName: Optional(String2()),
+  manifestSizeBytes: Optional(Number2()),
+  estimatedDiskUsageBytes: Optional(Number2()),
+  user: Object2({
+    name: String2()
+  })
+});
+var TResolvedBaseRunConfig25 = Object2({
+  definitionPath: String2(),
+  target: String2(),
+  inheritInit: Boolean2(),
+  parameters: Optional(Record(String2(), String2()))
+});
+var TResolvedBaseConfig25 = Object2({
+  image: Optional(String2()),
+  config: Optional(String2()),
+  baseRun: Optional(TResolvedBaseRunConfig25),
+  prebuiltLayer: TBaseLayer25,
+  bootstrappingKeys: Optional(Array2(String2())),
+  scratch: Boolean2()
+});
+var TExportedImageConfig29 = Object2({
+  user: Optional(String2()),
+  env: Optional(Array2(String2())),
+  entrypoint: Optional(Array2(String2())),
+  cmd: Optional(Array2(String2())),
+  workingDir: Optional(String2()),
+  shell: Optional(Array2(String2())),
+  labels: Optional(Record(String2(), String2()))
+});
+var TExportedImageLayer29 = Object2({
+  layer: TLayerWithManifest37,
+  sourceDiffId: String2(),
+  cacheKey: String2(),
+  reused: Boolean2()
+});
+var TExportedImage29 = Object2({
+  identity: String2(),
+  sourceKind: TLiteralUnion(["local-docker", "registry"]),
+  requestedReference: String2(),
+  resolvedReference: String2(),
+  os: String2(),
+  architecture: String2(),
+  config: TExportedImageConfig29,
+  layers: Array2(TExportedImageLayer29)
+});
+var TArchiveStorageEntitlement25 = Object2({
+  sizingVersion: Union([Literal("archive-sum-v1"), Literal("estimated-disk-usage-v2")]),
+  executionDiskBytes: Number2(),
+  inputEntitlementBytes: Number2(),
+  guaranteedScratchBytes: Number2(),
+  minimumScratchBytes: Number2()
+});
+var TTLUnit25 = /* @__PURE__ */ ((TTLUnit26) => {
+  TTLUnit26["Minutes"] = "minutes";
+  TTLUnit26["Hours"] = "hours";
+  TTLUnit26["Days"] = "days";
+  return TTLUnit26;
+})(TTLUnit25 || {});
+var TTTL25 = Object2({
+  value: Number2(),
+  unit: Enum(TTLUnit25)
+});
+var TResolvedWriteCacheConfiguration25 = Union([
+  Object2({
+    enabled: Literal(true),
+    ttl: Union([TTTL25, Null()])
+  }),
+  Object2({
+    enabled: Literal(false),
+    ttl: Null()
+  })
+]);
+var TResolvedReadCacheConfiguration25 = Object2({
+  enabled: Boolean2()
+});
+var TPackageIdentifierType25 = Union([Literal("nameAndVersion"), Literal("digest")]);
+var TDigestPackageIdentifier25 = Object2({
+  type: Literal("digest"),
+  name: Optional(String2()),
+  version: Optional(String2()),
+  digest: String2()
+});
+var TNameAndVersionPackageIdentifier25 = Object2({
+  type: Literal("nameAndVersion"),
+  name: String2(),
+  version: String2(),
+  digest: String2()
+});
+var TPackageIdentifier25 = Union([TDigestPackageIdentifier25, TNameAndVersionPackageIdentifier25]);
+var TTip37 = Object2({
+  key: String2(),
+  details: TUserMessage
+});
+var TRetryCategory25 = TLiteralUnion(["user-initiated", "automatic", "spot-interruption", "setup-failure"]);
+var TResolvedEmbeddedRunData25 = Object2({
+  toolCacheConfiguration: Optional(TRunToolCacheConfiguration25),
+  baseConfig: TResolvedBaseConfig25,
+  crossRunSource: Optional(TCrossRunSource25),
+  defaultAgentSpecification: TResolvedAgentSpecification25,
+  defaultLogRetentionDays: Optional(Number2())
+});
+var TResolvedLocalPackageData25 = Object2({
+  toolCacheConfiguration: Optional(TRunToolCacheConfiguration25),
+  crossRunSource: Optional(TCrossRunSource25),
+  defaultAgentSpecification: Optional(TResolvedAgentSpecification25),
+  defaultLogRetentionDays: Optional(Number2())
+});
+var TTask25 = Object2({
+  schemaVersion: Literal(ThisSchemaVersion25),
+  taskId: TTaskOrGroupId38,
+  runId: String2(),
+  graphNodeId: Optional(TGraphNodeId26),
+  generatorTaskId: Optional(TTaskOrGroupId38),
+  definition: TTaskDefinition25,
+  eventNumber: Number2(),
+  executionStatus: Enum(TaskExecutionStatus25),
+  executionAbortedSubStatus: Enum(TaskExecutionAbortedSubStatus25),
+  executionFinishedSubStatus: Enum(TaskExecutionFinishedSubStatus25),
+  executionWaitingSubStatus: Enum(TaskExecutionWaitingSubStatus25),
+  resultStatus: Enum(TaskResultStatus25),
+  resultFailedSubStatus: Enum(TaskResultFailedSubStatus25),
+  sortOrderInRun: Number2(),
+  attemptNumber: Number2(),
+  attemptReason: Optional(Enum(TaskAttemptReason25)),
+  attemptCounts: Record(TRetryCategory25, Number2()),
+  resolvedAt: Optional(TDateString38),
+  agentId: Optional(String2()),
+  startedAt: Optional(TDateString38),
+  debugReadyAt: Optional(TDateString38),
+  debugStartedAt: Optional(TDateString38),
+  debugEndedAt: Optional(TDateString38),
+  debugSessions: Optional(Array2(TDebugSession25)),
+  debugAttachmentClosedAt: Optional(TDateString38),
+  sandboxReadyAt: Optional(TDateString38),
+  sandboxStartedAt: Optional(TDateString38),
+  sandboxEndedAt: Optional(TDateString38),
+  cancellationRequestedAt: Optional(TDateString38),
+  cancellationReasonMessages: Optional(Array2(TUserMessage)),
+  appStopRequestedAt: Optional(TDateString38),
+  completedAt: Optional(TDateString38),
+  cancelledAt: Optional(TDateString38),
+  concurrencyPool: Optional(TConcurrencyPool25),
+  waitingForApprovalOnVaultIds: Optional(Array2(String2())),
+  manuallyStartedAt: Optional(TDateString38),
+  manuallyStartedByName: Optional(String2()),
+  // Data after resolving
+  cacheKey: Optional(String2()),
+  serializedCacheKeyComponents: Optional(String2()),
+  resolvedBootstrapLayer: Optional(TBaseLayer25),
+  parallelGroupCacheKey: Optional(String2()),
+  logsId: Optional(String2()),
+  resolutionContext: Optional(TSanitizedResolutionContext25),
+  usedSecrets: Optional(Array2(TUsedSecret25)),
+  resolvedToolCache: Optional(String2()),
+  resolvedWriteCacheConfiguration: Optional(TResolvedWriteCacheConfiguration25),
+  resolvedReadCacheConfiguration: Optional(TResolvedReadCacheConfiguration25),
+  resolvedPreserveDockerData: Optional(Boolean2()),
+  resolvedUseDocker: Optional(Boolean2()),
+  resolvedEnv: Optional(Record(String2(), Object2({ value: TEvaluatedString26, cacheKey: Enum(EnvironmentVariableCacheKey37) }))),
+  resolvedCommand: Optional(TEvaluatedString26),
+  resolvedBackgroundProcesses: Optional(Array2(TResolvedBackgroundProcess25)),
+  resolvedWithinLeaf: Optional(Object2({ digest: String2(), downloadUrl: String2() })),
+  resolvedReferencedArtifacts: Optional(Array2(TReferencedArtifact25)),
+  artifactFilterManifests: Optional(
+    Array2(
+      Object2({
+        path: String2(),
+        whiteoutEntryCount: Integer({ minimum: 0 }),
+        whiteoutManifestBase64: Optional(String2())
+      })
+    )
+  ),
+  toolCacheLayers: Optional(Array2(TLayerWithManifest37)),
+  previousDockerLayers: Optional(Array2(TLayerWithManifest37)),
+  resolvedImageConfig: Optional(TResolvedImageConfig25),
+  filesystemLayers: Optional(Array2(TLayerWithManifest37)),
+  resolvedParameters: Optional(Record(String2(), TEvaluatedString26)),
+  resolvedParameterBindings: Optional(Record(String2(), TParameterBinding20)),
+  resolvedRun: Optional(TResolvedEmbeddedRunData25),
+  resolvedLocalPackage: Optional(TResolvedLocalPackageData25),
+  resolvedAutomaticRetries: Optional(Number2()),
+  resolvedAutomaticRetryAction: Optional(String2()),
+  resolvedAgentSpecification: Optional(TResolvedAgentSpecification25),
+  resolvedMacosSpecification: Optional(TResolvedMacosSpecification7),
+  resolvedArchiveStorageEntitlement: Optional(TArchiveStorageEntitlement25),
+  accessedVaultIds: Optional(Array2(String2())),
+  resolvedArtifactPaths: Optional(Array2(TResolvedArtifactPath25)),
+  resolvedDeduplicateOutputFilesystem: Optional(Boolean2()),
+  resolvedOutputFilesystemFilter: Optional(TResolvedOutputFilesystemFilter10),
+  resolvedCollectExportedImage: Optional(Boolean2()),
+  resolvedWorkspaceFilter: Optional(Array2(TResolvedFilterDescriptor25)),
+  resolvedOidcTokenGrants: Optional(Array2(TResolvedOidcTokenGrant25)),
+  cacheHit: Optional(Boolean2()),
+  terminated: Optional(Boolean2()),
+  timedOut: Optional(Boolean2()),
+  timedOutMessages: Optional(Array2(TUserMessage)),
+  skipReasonMessages: Optional(Array2(TUserMessage)),
+  userErrorMessages: Optional(Array2(TUserMessage)),
+  approximateLogBytes: Optional(Number2()),
+  timings: Optional(Record(String2(), Number2())),
+  wroteToCache: Optional(Boolean2()),
+  exitCode: Optional(Number2()),
+  exitCodeSuccess: Optional(Boolean2()),
+  signal: Optional(String2()),
+  cacheHitFromTaskId: Optional(String2()),
+  backgroundProcessResults: Optional(Array2(TBackgroundProcessResult37)),
+  whiteoutLayer: Optional(TLayerWithManifest37),
+  outputLayers: Optional(Array2(TLayerWithManifest37)),
+  outputImageConfig: Optional(TOutputImageConfig25),
+  environmentVariables: Optional(Array2(Object2({ name: String2(), value: String2(), cacheKey: Enum(EnvironmentVariableCacheKey37) }))),
+  values: Optional(Array2(Object2({ name: String2(), value: String2() }))),
+  otelSpanAttributes: Optional(Array2(Object2({ name: String2(), value: TOtelSpanAttributeValue34 }))),
+  links: Optional(Array2(Object2({ name: String2(), value: String2() }))),
+  problems: Optional(Array2(TProblem37)),
+  testResults: Optional(Array2(TTestResults37)),
+  artifacts: Optional(Array2(TArtifact37)),
+  outputBlobs: Optional(Array2(TOutputBlob37)),
+  crossRunIdentifier: Optional(String2()),
+  crossRunIdentityComponents: Optional(TCrossRunIdentityComponents25),
+  tips: Array2(TTip37),
+  producedErrorMessages: Optional(Array2(TUserMessage)),
+  invalidDynamicTasksMessages: Optional(Array2(TUserMessage)),
+  warningMessages: Array2(TUserMessage),
+  infoMessages: Array2(TUserMessage),
+  timestamps: TTimestamps37,
+  networkTraffic: TNetworkTraffic25,
+  taskMetrics: Optional(TTaskMetrics25),
+  outputRetryActions: Array2(TRetryAction37),
+  retryAction: Optional(TRetryAction37),
+  retryDebug: Optional(Union([Literal("end"), Literal("start"), Literal(false)])),
+  retryCacheStrategy: Optional(TLiteralUnion(["default", "no-cache"])),
+  retryToolCacheStrategy: TLiteralUnion(["default", "no-cache"]),
+  retryRequestedByName: Optional(String2()),
+  dockerLayer: Optional(TLayerWithManifest37),
+  exportedImage: Optional(TExportedImage29),
+  resolvedTimeoutMinutes: Optional(Union([Number2(), Null()])),
+  resolvedTimeoutUserConfigured: Optional(Boolean2()),
+  packageOutputs: Optional(TPackageOutputs25),
+  resolvedPackageIdentifier: Optional(TPackageIdentifier25),
+  completedRuntimeSeconds: Number2(),
+  oldestRunningTaskStartedAt: Optional(TDateString38),
+  deepRunningExecutableTaskCount: Number2(),
+  resolvedHealthTimeoutMinutes: Optional(Number2()),
+  resolvedAutoCancel: Optional(Boolean2()),
+  resolvedLogRetentionDays: Optional(Number2()),
+  resolvedAppConfig: Optional(TResolvedAppConfig25),
+  resolvedStandaloneDefinition: Optional(TAppInstanceDefinition14),
+  resolvedStandalonePreviewAppHostnames: Optional(Array2(String2())),
+  resolvedStandaloneContext: Optional(
+    Object2({
+      parentEmbeddedRunId: TTaskOrGroupId38,
+      defaultAgentSpecification: TResolvedAgentSpecification25
+    })
+  ),
+  appInstanceId: Optional(String2()),
+  terminationAutomaticallyRetried: Optional(Boolean2())
+});
+var TRetryManifestEntry25 = Object2({
+  type: String2(),
+  originalTaskId: Optional(String2()),
+  taskKey: String2(),
+  taskScope: Array2(String2())
+});
+var TRetry25 = Object2({
+  id: String2(),
+  // state fields
+  state: TLiteralUnion(["waiting", "in-progress", "failed", "succeeded"]),
+  requestedAt: TDateString38,
+  requestedByName: Optional(String2()),
+  startedAt: Optional(TDateString38),
+  mostRecentlyAttemptedAt: Optional(TDateString38),
+  finishedAt: Optional(TDateString38),
+  warningMessages: Array2(TUserMessage),
+  failureMessages: Array2(TUserMessage),
+  eventNumber: Number2(),
+  // request data
+  target: TLiteralUnion(["run", "group", "executable-task"]),
+  targetedTaskId: Optional(String2()),
+  kind: TLiteralUnion(["standard", "failures", "clean", "no-tool-cache", "custom"]),
+  debug: Union([Literal("end"), Literal("start"), Literal(false)]),
+  // must be false unless target == executable-task
+  action: Optional(String2()),
+  // must be undefined when kind != custom, must be defined when kind == custom
+  toolCacheNames: Optional(Array2(String2())),
+  category: TRetryCategory25
+});
+var TGraphRoots25 = Object2({ resolution: Array2(TGraphNodeId26), runtime: Array2(TGraphNodeId26) });
+var TResolutionDependencyReference25 = Object2({
+  dependentNode: TGraphNodeId26,
+  dependencyScope: Array2(String2()),
+  referencedPath: TScopedTaskKey26,
+  resolvedSegments: Number2(),
+  anchorNode: TGraphNodeId26
+});
+var TRunGraph25 = Object2({
+  roots: TGraphRoots25,
+  directDependencies: Object2({
+    resolution: Record(TGraphNodeId26, Array2(TGraphNodeId26)),
+    runtime: Record(TGraphNodeId26, Array2(TGraphNodeId26))
+  }),
+  directDependents: Object2({
+    resolution: Record(TGraphNodeId26, Array2(TGraphNodeId26)),
+    runtime: Record(TGraphNodeId26, Array2(TGraphNodeId26))
+  }),
+  subgraphs: Record(TGraphNodeId26, Object2({ roots: TGraphRoots25 })),
+  parents: Record(TGraphNodeId26, TGraphNodeId26),
+  definitionOrders: Record(TGraphNodeId26, Number2()),
+  resolutionDependencyReferences: Optional(Record(String2(), TResolutionDependencyReference25))
+});
+var TActor25 = Object2({ name: String2(), id: Optional(String2()) });
+var TConcurrencyPoolState25 = Object2({
+  concurrencyPoolId: String2(),
+  leaseId: Optional(String2()),
+  leaseState: Enum(LeaseState25)
+});
+var ApprovalRequestState25 = /* @__PURE__ */ ((ApprovalRequestState26) => {
+  ApprovalRequestState26["Pending"] = "pending";
+  ApprovalRequestState26["Rescinded"] = "rescinded";
+  ApprovalRequestState26["Approved"] = "approved";
+  ApprovalRequestState26["Denied"] = "denied";
+  return ApprovalRequestState26;
+})(ApprovalRequestState25 || {});
+var TApprovalRequest25 = Object2({
+  id: String2(),
+  vaultId: String2(),
+  state: Enum(ApprovalRequestState25)
+});
+var TClaudeSession18 = Object2({
+  sessionId: String2({ minLength: 1 }),
+  environmentId: String2({ minLength: 1 }),
+  workId: String2({ minLength: 1 }),
+  secret: String2({ minLength: 1 })
+});
+var TRun25 = Object2({
+  schemaVersion: Literal(ThisSchemaVersion25),
+  persistenceExpiresAtSeconds: TEpochSeconds26,
+  runId: String2(),
+  createdAt: TDateString38,
+  useCache: Boolean2(),
+  claudeSession: Optional(TClaudeSession18),
+  initializationParameters: TInitializationParameters,
+  actor: Optional(TActor25),
+  mintDirectoryArtifact: Optional(TArtifact37),
+  accessedVaultIds: Optional(Array2(String2())),
+  hasTopLevelEmbeddedRun: Optional(Boolean2()),
+  vcsOpenSource: Optional(Boolean2()),
+  vcsCredentialsExposed: Optional(Boolean2()),
+  vcsFork: Optional(Boolean2()),
+  gitRef: Optional(String2()),
+  gitSha: Optional(String2()),
+  gitBranch: Optional(String2()),
+  gitTag: Optional(String2()),
+  gitCommitMessage: Optional(String2()),
+  gitCommitAuthorName: Optional(String2()),
+  githubActor: Optional(String2()),
+  githubActorId: Optional(String2()),
+  githubRunAttempt: Optional(Number2()),
+  githubRepositoryHtmlUrl: Optional(String2()),
+  githubRepositoryOwner: Optional(String2()),
+  githubRepositoryName: Optional(String2()),
+  githubRepositorySlug: Optional(String2()),
+  githubPullRequestUrl: Optional(String2()),
+  githubPullRequestNumber: Optional(Number2()),
+  githubPullRequestTitle: Optional(String2()),
+  gitlabActor: Optional(String2()),
+  gitlabActorId: Optional(Number2()),
+  gitlabProjectWebUrl: Optional(String2()),
+  gitlabProjectPath: Optional(String2()),
+  gitlabProjectPathWithNamespace: Optional(String2()),
+  gitlabMergeRequestUrl: Optional(String2()),
+  gitlabMergeRequestNumber: Optional(Number2()),
+  gitlabMergeRequestTitle: Optional(String2()),
+  forgejoActor: Optional(String2()),
+  forgejoActorId: Optional(Union([Number2(), String2()])),
+  forgejoRepositoryHtmlUrl: Optional(String2()),
+  forgejoRepositoryOwner: Optional(String2()),
+  forgejoRepositoryName: Optional(String2()),
+  forgejoRepositoryFullName: Optional(String2()),
+  forgejoPullRequestUrl: Optional(String2()),
+  forgejoPullRequestNumber: Optional(Number2()),
+  forgejoPullRequestTitle: Optional(String2()),
+  originActor: Optional(String2()),
+  originActorId: Optional(String2()),
+  originRepositoryHtmlUrl: Optional(String2()),
+  originRepositoryOwner: Optional(String2()),
+  originRepositoryName: Optional(String2()),
+  originRepositoryFullName: Optional(String2()),
+  originPullRequestUrl: Optional(String2()),
+  originPullRequestNumber: Optional(Union([Number2(), String2()])),
+  originPullRequestTitle: Optional(String2()),
+  entireActor: Optional(String2()),
+  entireActorId: Optional(String2()),
+  entireRepositoryId: Optional(String2()),
+  entireRepositoryHtmlUrl: Optional(String2()),
+  entireRepositoryOwner: Optional(String2()),
+  entireRepositoryName: Optional(String2()),
+  entireRepositoryFullName: Optional(String2()),
+  entireTrailId: Optional(String2()),
+  entireTrailNumber: Optional(Number2()),
+  entireTrailTitle: Optional(String2()),
+  entireTrailUrl: Optional(String2()),
+  defaultStatusCheck: TDefaultStatusCheck25,
+  customStatusChecks: Array2(TCustomStatusCheck25),
+  trigger: String2(),
+  concurrencyPool: Optional(TConcurrencyPool25),
+  definition: Object2({
+    path: String2(),
+    contents: String2()
+  }),
+  targetedTaskKeys: Optional(Array2(String2())),
+  title: Optional(String2()),
+  toolCacheConfiguration: Optional(TRunToolCacheConfiguration25),
+  eventNumber: Number2(),
+  retries: Array2(TRetry25),
+  approvalRequests: Array2(TApprovalRequest25),
+  sensitiveValues: Array2(String2()),
+  graph: TRunGraph25,
+  taskIds: Array2(String2()),
+  retryManifest: Optional(Array2(TRetryManifestEntry25)),
+  concurrencyPoolStateByScope: Record(TScopedTaskKey26, TConcurrencyPoolState25),
+  baseConfig: Optional(TResolvedBaseConfig25),
+  crossRunSource: TCrossRunSource25,
+  triggerContextId: String2(),
+  sourceRun: Optional(Object2({ runId: String2(), userId: Optional(String2()) })),
+  kickoffMetadata: Optional(
+    Object2({
+      kickoffRequestId: String2(),
+      vcsProvider: Optional(String2()),
+      userId: Optional(String2()),
+      identityId: Optional(String2()),
+      billable: Boolean2(),
+      publiclyAccessible: Boolean2(),
+      cronScheduleKey: Optional(String2()),
+      dispatchDefinitionKey: Optional(String2()),
+      webhookDefinitionKey: Optional(String2()),
+      cacheRebuildId: Optional(String2())
+    })
+  ),
+  resetToolCache: Optional(Boolean2()),
+  executionStatus: Enum(RunExecutionStatus25),
+  executionWaitingSubStatus: Enum(RunExecutionWaitingSubStatus25),
+  executionAbortedSubStatus: Enum(RunExecutionAbortedSubStatus25),
+  executionFinishedSubStatus: Enum(RunExecutionFinishedSubStatus25),
+  resultStatus: Enum(RunResultStatus25),
+  gitCloneContext: Optional(Object2({ patchApplied: Enum(GitClonePatchStatus25), patchTaskId: Optional(String2()) })),
+  waitingForLeaseAt: Optional(TDateString38),
+  waitingForManualStartAt: Optional(TDateString38),
+  waitingForManualStartMessages: Array2(TUserMessage),
+  startedAt: Optional(TDateString38),
+  cancellationRequestedAt: Optional(TDateString38),
+  cancellationReasonMessages: Optional(Array2(TUserMessage)),
+  completedAt: Optional(TDateString38),
+  warningMessages: Array2(TUserMessage)
+});
+
 // packages/schema/persisted/index.ts
 var TVersionedRun = Type.Union([
   TRun,
+  TRun25,
+  TRun24,
   TRun23,
   TRun22,
   TRun21,
@@ -76822,6 +79263,8 @@ var TVersionedRun = Type.Union([
 var TVersionedRunChecker = TypeCompiler.Compile(TVersionedRun);
 var TVersionedTask = Type.Union([
   TTask,
+  TTask25,
+  TTask24,
   TTask23,
   TTask22,
   TTask21,
@@ -76851,7 +79294,7 @@ var TVersionedTaskChecker = TypeCompiler.Compile(TVersionedTask);
 var AppConfigTaskType = "app-config" /* AppConfig */;
 
 // packages/schema/task-definition/task.ts
-var TSource24 = Type.Object({
+var TSource26 = Type.Object({
   definition: Type.String(),
   start: Type.Number(),
   end: Type.Number()
@@ -76865,7 +79308,7 @@ var TEnvJoinMergeStrategy = Type.Object({
 var TEnvOverrideMergeStrategy = Type.Object({
   strategy: Type.Literal("override")
 });
-var TEnvMergeStrategy24 = Type.Union([TEnvJoinMergeStrategy, TEnvOverrideMergeStrategy]);
+var TEnvMergeStrategy26 = Type.Union([TEnvJoinMergeStrategy, TEnvOverrideMergeStrategy]);
 var TEnvInherit = Type.Union([Type.Literal("all-used-tasks"), Type.Array(Type.String())]);
 var TEnvDescriptor = Type.Object({
   value: Type.Optional(TTemplateString2),
@@ -76874,14 +79317,14 @@ var TEnvDescriptor = Type.Object({
 var TTaskDefinitionEnv = Type.Object({
   inherit: Type.Optional(TEnvInherit),
   envVars: Type.Optional(Type.Record(Type.String(), TEnvDescriptor)),
-  merge: Type.Optional(Type.Record(Type.String(), TEnvMergeStrategy24))
+  merge: Type.Optional(Type.Record(Type.String(), TEnvMergeStrategy26))
 });
-var TParallelismValue24 = Type.Record(Type.String(), Type.Union([Type.String(), Type.Number(), Type.Boolean()]));
+var TParallelismValue26 = Type.Record(Type.String(), Type.Union([Type.String(), Type.Number(), Type.Boolean()]));
 var TAfterTask = Type.Object({ type: Type.Literal(0 /* Task */), task: Type.String() });
 var TAfterTaskList = Type.Object({ type: Type.Literal(1 /* TaskList */), tasks: Type.Array(Type.String()) });
 var TAfterTemplate = Type.Object({ type: Type.Literal(2 /* Template */), template: TTemplateString2 });
 var TAfter = Type.Union([TAfterTask, TAfterTaskList, TAfterTemplate]);
-var TCacheConfiguration24 = Type.Object({
+var TCacheConfiguration26 = Type.Object({
   enabled: Type.Union([Type.Boolean(), TTemplateString2]),
   ttl: Type.Optional(TTemplateString2)
 });
@@ -76896,8 +79339,8 @@ var TSharedTaskDefinition = Type.Object({
   dependencies: TDependencies,
   after: Type.Optional(TAfter),
   if: Type.Optional(TTemplateString2),
-  rawSource: Type.Optional(TSource24),
-  cacheConfiguration: Type.Optional(TCacheConfiguration24),
+  rawSource: Type.Optional(TSource26),
+  cacheConfiguration: Type.Optional(TCacheConfiguration26),
   baseTask: Type.Optional(Type.Boolean()),
   start: Type.Optional(TTemplateString2),
   warningMessages: Type.Array(TUserMessage)
@@ -76924,14 +79367,14 @@ var TPartialParallelConfiguration = Type.Object({
   autoCancel: TTemplateString2
 });
 var TBackgroundProcessReadyCheck = Type.Object({ run: TTemplateString2, timeoutSeconds: Type.Optional(Type.Number()) });
-var TBackgroundProcess24 = Type.Object({
+var TBackgroundProcess26 = Type.Object({
   key: Type.String(),
   run: TTemplateString2,
   readyCheck: Type.Optional(TBackgroundProcessReadyCheck),
   terminateGracePeriodSeconds: Type.Optional(Type.Number()),
   after: Type.Optional(Type.Array(Type.String()))
 });
-var TAppConfig24 = Type.Object({
+var TAppConfig26 = Type.Object({
   endpoint: TTemplateString2,
   port: TTemplateString2,
   startTimeout: Type.Optional(TTemplateString2),
@@ -76945,7 +79388,7 @@ var TCommandTaskDefinition = Type.Intersect([
     agent: TAgentSpecification,
     type: Type.Literal("command" /* Command */),
     command: TTemplateString2,
-    backgroundProcesses: Type.Array(TBackgroundProcess24),
+    backgroundProcesses: Type.Array(TBackgroundProcess26),
     successExitCodes: Type.Array(Type.Number()),
     testResultsPaths: Type.Array(TTestResultsPath),
     artifactPaths: Type.Array(TArtifactPath),
@@ -77000,9 +79443,9 @@ var TAppConfigTaskDefinition = Type.Intersect([
   Type.Object({
     type: Type.Literal("app-config" /* AppConfig */),
     agent: Type.Optional(TAgentSpecification),
-    appConfig: TAppConfig24,
+    appConfig: TAppConfig26,
     command: TTemplateString2,
-    backgroundProcesses: Type.Optional(Type.Array(TBackgroundProcess24)),
+    backgroundProcesses: Type.Optional(Type.Array(TBackgroundProcess26)),
     env: Type.Optional(TTaskDefinitionEnv),
     docker: Type.Optional(Type.Union([Type.Boolean(), Type.Literal("preserve-data"), TTemplateString2]))
   })
@@ -77263,6 +79706,9 @@ var TNonEmptyArray = (schema) => Type.Array(schema, { minItems: 1 });
 function isNonEmptyArray(arr) {
   return arr.length > 0;
 }
+
+// packages/schema/base-image.ts
+var SCRATCH_IMAGE = "scratch";
 
 // packages/utils/set.ts
 function setDifference(lhs, rhs) {
@@ -80852,7 +83298,11 @@ var YamlParser = class _YamlParser {
     if (fields.os !== void 0 && fields.tag === void 0) {
       this.error([`A base layer must have a ${codeQuote("tag")} key if it has an ${codeQuote("os")} key`], node);
     }
-    if (fields.image !== void 0 && fields.config === void 0) {
+    if (fields.image === SCRATCH_IMAGE) {
+      if (fields.config === void 0) {
+        fields.config = "none";
+      }
+    } else if (fields.image !== void 0 && fields.config === void 0) {
       this.error([`A base layer must have a ${codeQuote("config")} key if it has an ${codeQuote("image")} key`], node);
     }
     if (fields.tag !== void 0 && /^\d+$/.test(fields.tag)) {
@@ -81869,10 +84319,13 @@ var YamlParser = class _YamlParser {
       },
       warningCollector
     );
-    if (fields.macos !== void 0) {
-      for (const key of ["runner", "agent", "docker"]) {
+    if (fields.macos !== void 0 && (fields.docker === void 0 || fields.docker === false)) {
+      for (const key of ["runner", "agent"]) {
         if (fields[key] !== void 0) {
-          this.error([`Cannot specify both ${codeQuote("macos")} and ${codeQuote(key)}`], keyNodes[key] ?? node);
+          this.error(
+            [`A macOS task can only specify ${codeQuote(key)} with ${codeQuote("docker")}, to size the machine its containers run on`],
+            keyNodes[key] ?? node
+          );
         }
       }
     }
