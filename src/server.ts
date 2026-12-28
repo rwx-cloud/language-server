@@ -2730,8 +2730,11 @@ connection.onCodeAction(
   },
 );
 
-// Register debug command handler
-connection.onRequest("rwx/dumpDebugData", async (params: { uri: string }) => {
+type DebugData =
+  | { fileName: string; isMintFile: true; parseResult: ParsedDefinition }
+  | { error: string; requestedUri?: string; availableDocuments?: string[] };
+
+connection.onRequest<DebugData, unknown>("rwx/dumpDebugData", async (params: { uri: string }) => {
   try {
     const document = documents.get(params.uri);
     if (!document) {
